@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anker Plumbing Ltd. | Muskoka's Reliable Residential & Commercial Plumber</title>
+  <meta name="description" content="Anker Plumbing Ltd. — Muskoka's trusted residential and commercial plumber. Serving Bracebridge, Gravenhurst, Huntsville, Lake of Bays. 18+ years experience. Call 249-487-0353.">
+  <meta name="keywords" content="plumber Muskoka, plumber Bracebridge, residential plumber Ontario, commercial plumber, emergency plumbing, Gravenhurst plumber, Huntsville plumber">
+  <link rel="canonical" href="https://ankerplumbing.ca/">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-dark: #111c33;
+      --blue: #2563eb;
+      --blue-dark: #1d4ed8;
+      --slate: #475569;
+      --slate-light: #94a3b8;
+      --off-white: #f8fafc;
+      --warm-gray: #f1f5f9;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1e293b;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .clamp-hero {
+      font-size: clamp(2.25rem, 5vw + 1rem, 4rem);
+      line-height: 1.05;
+    }
+
+    .clamp-sub {
+      font-size: clamp(1.125rem, 2vw + 0.25rem, 1.5rem);
+      line-height: 1.4;
+    }
+
+    .clamp-heading {
+      font-size: clamp(1.75rem, 3vw + 0.5rem, 2.75rem);
+      line-height: 1.15;
+    }
+
+    .clamp-body {
+      font-size: clamp(1rem, 0.5vw + 0.625rem, 1.125rem);
+      line-height: 1.7;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* AP Monogram */
+    .monogram {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      letter-spacing: -0.05em;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    /* Hero pattern */
+    .hero-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 80%, rgba(37, 99, 235, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(26, 39, 68, 0.03) 0%, transparent 70%);
+    }
+
+    /* Section divider */
+    .section-divider {
+      position: relative;
+    }
+
+    .section-divider::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, #2563eb, #1e40af);
+      border-radius: 2px;
+    }
+
+    /* Sticky call button */
+    .sticky-call {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 100;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(37, 99, 235, 0.4),
+                  0 2px 8px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+
+    .sticky-call:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 40px rgba(37, 99, 235, 0.5),
+                  0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .sticky-call svg {
+      width: 28px;
+      height: 28px;
+      color: white;
+    }
+
+    .sticky-call .pulse-ring {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2px solid rgba(37, 99, 235, 0.4);
+      animation: pulse-ring 2s ease-out infinite;
+    }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    /* Stars */
+    .star-rating {
+      display: inline-flex;
+      gap: 2px;
+    }
+
+    .star-rating svg {
+      width: 18px;
+      height: 18px;
+      fill: #f59e0b;
+    }
+
+    /* Card hover */
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08),
+                  0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    /* Form styles */
+    .form-input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: white;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+    }
+
+    .form-input::placeholder {
+      color: #94a3b8;
+    }
+
+    /* Badge */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    /* Nav */
+    .nav-scrolled {
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 1px 20px rgba(0,0,0,0.06);
+    }
+
+    /* Service area dot */
+    .area-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2563eb;
+      flex-shrink: 0;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    @media (max-width: 768px) {
+      .monogram { width: 48px; height: 48px; font-size: 1.125rem; border-radius: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: transparent;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="monogram" style="background: linear-gradient(135deg, #1a2744, #2563eb);">
+            AP
+          </div>
+          <div>
+            <div class="text-lg font-bold tracking-tight" style="color: #1a2744;">Anker Plumbing</div>
+            <div class="text-xs font-medium tracking-wide uppercase" style="color: #64748b;">Ltd.</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-sm font-medium transition-colors" style="color: #475569;" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">Services</a>
+          <a href="#about" class="text-sm font-medium transition-colors" style="color: #475569;" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">About</a>
+          <a href="#reviews" class="text-sm font-medium transition-colors" style="color: #475569;" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">Reviews</a>
+          <a href="#contact" class="text-sm font-medium transition-colors" style="color: #475569;" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">Contact</a>
+          <a href="tel:2494870353" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white transition-all" style="background: #2563eb;" onmouseover="this.style.background='#1d4ed8'" onmouseout="this.style.background='#2563eb'">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            249-487-0353
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg" style="color: #1a2744;" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden" style="background: white; border-top: 1px solid #e2e8f0;">
+      <div class="px-4 py-6 space-y-3">
+        <a href="#services" class="block py-3 px-4 rounded-lg text-sm font-medium" style="color: #475569;">Services</a>
+        <a href="#about" class="block py-3 px-4 rounded-lg text-sm font-medium" style="color: #475569;">About</a>
+        <a href="#reviews" class="block py-3 px-4 rounded-lg text-sm font-medium" style="color: #475569;">Reviews</a>
+        <a href="#contact" class="block py-3 px-4 rounded-lg text-sm font-medium" style="color: #475569;">Contact</a>
+        <a href="tel:2494870353" class="flex items-center justify-center gap-2 mt-4 py-3 px-5 rounded-full text-sm font-semibold text-white" style="background: #2563eb;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now — 249-487-0353
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero" class="relative min-h-screen flex items-center hero-pattern" style="background: linear-gradient(165deg, rgba(248,250,252,0.88) 0%, rgba(238,242,255,0.82) 40%, rgba(224,231,255,0.85) 100%), url('img-1.jpg'); background-size: cover; background-position: center;">
+    <!-- Decorative elements -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="absolute top-20 right-10 w-96 h-96 rounded-full opacity-10" style="background: #2563eb; filter: blur(80px);"></div>
+      <div class="absolute bottom-20 left-10 w-80 h-80 rounded-full opacity-8" style="background: #1e40af; filter: blur(100px);"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Left Content -->
+        <div class="space-y-8">
+          <div class="space-y-2 reveal">
+            <span class="badge" style="background: #eff6ff; color: #2563eb;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+              4.7 Stars — 32+ Verified Reviews
+            </span>
+          </div>
+
+          <h1 class="clamp-hero font-extrabold reveal reveal-delay-1" style="color: #1a2744;">
+            Muskoka's Reliable<br>
+            <span style="color: #2563eb;">Residential & Commercial</span><br>
+            Plumber
+          </h1>
+
+          <p class="clamp-body max-w-lg reveal reveal-delay-2" style="color: #475569;">
+            From cottage country plumbing to full commercial installations, Anker Plumbing delivers dependable service across Bracebridge, Gravenhurst, Huntsville, and the Lake of Bays region.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 reveal reveal-delay-3">
+            <a href="tel:2494870353" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-base font-semibold text-white shadow-lg transition-all" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); box-shadow: 0 8px 30px rgba(37,99,235,0.35);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 40px rgba(37,99,235,0.45)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 30px rgba(37,99,235,0.35)'">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call 249-487-0353
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold border-2 transition-all" style="color: #1a2744; border-color: #cbd5e1; background: white;" onmouseover="this.style.borderColor='#2563eb'; this.style.color='#2563eb'" onmouseout="this.style.borderColor='#cbd5e1'; this.style.color='#1a2744'">
+              Request Free Quote
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <!-- Trust stats -->
+          <div class="flex flex-wrap gap-8 pt-4 reveal reveal-delay-4">
+            <div>
+              <div class="text-3xl font-extrabold" style="color: #1a2744;">18+</div>
+              <div class="text-sm font-medium" style="color: #64748b;">Years in Muskoka</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold" style="color: #1a2744;">2,800+</div>
+              <div class="text-sm font-medium" style="color: #64748b;">Homes & Businesses</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold" style="color: #1a2744;">100%</div>
+              <div class="text-sm font-medium" style="color: #64748b;">Licensed & Insured</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual -->
+        <div class="relative reveal">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl" style="background: linear-gradient(135deg, #1a2744, #1e3a5f);">
+            <!-- Illustration -->
+            <div class="aspect-[4/3] flex flex-col items-center justify-center p-12 text-white relative">
+              <!-- Background pattern -->
+              <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-8 left-8 w-40 h-40 border-2 border-white rounded-full"></div>
+                <div class="absolute bottom-12 right-12 w-32 h-32 border-2 border-white rounded-full"></div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-60 h-60 border border-white rounded-full"></div>
+              </div>
+
+              <!-- Main graphic -->
+              <div class="relative z-10 text-center space-y-8">
+                <div class="monogram mx-auto" style="background: linear-gradient(135deg, #2563eb, #60a5fa); width: 120px; height: 120px; font-size: 3rem; border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,0.3);">
+                  AP
+                </div>
+                <div>
+                  <div class="text-xl font-bold tracking-tight">Anker Plumbing Ltd.</div>
+                  <div class="text-sm mt-1 opacity-80">Bracebridge, Ontario</div>
+                </div>
+
+                <!-- Service badges -->
+                <div class="flex flex-wrap justify-center gap-3">
+                  <span class="px-4 py-2 rounded-full text-xs font-semibold" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);">
+                    Residential
+                  </span>
+                  <span class="px-4 py-2 rounded-full text-xs font-semibold" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);">
+                    Commercial
+                  </span>
+                  <span class="px-4 py-2 rounded-full text-xs font-semibold" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);">
+                    Renovations
+                  </span>
+                </div>
+              </div>
+
+              <!-- Pine tree silhouettes (Muskoka theme) -->
+              <svg class="absolute bottom-0 left-0 right-0 opacity-20" viewBox="0 0 400 100" fill="white">
+                <polygon points="0,100 20,60 40,100"/>
+                <polygon points="30,100 55,40 80,100"/>
+                <polygon points="70,100 95,50 120,100"/>
+                <polygon points="110,100 130,70 150,100"/>
+                <polygon points="145,100 170,35 195,100"/>
+                <polygon points="185,100 210,55 235,100"/>
+                <polygon points="225,100 245,65 265,100"/>
+                <polygon points="258,100 285,30 312,100"/>
+                <polygon points="302,100 325,60 348,100"/>
+                <polygon points="340,100 365,45 390,100"/>
+                <polygon points="380,100 395,75 410,100"/>
+                <rect x="0" y="95" width="400" height="10" opacity="0.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Floating badge -->
+          <div class="absolute -bottom-6 -left-6 rounded-2xl p-4 shadow-xl" style="background: white; border: 1px solid #e2e8f0;">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-xl flex items-center justify-center" style="background: #ecfdf5;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-bold" style="color: #1a2744;">Licensed & Insured</div>
+                <div class="text-xs" style="color: #64748b;">Fully Certified</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services" class="py-24 lg:py-32" style="background: white;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 section-divider reveal" style="padding-top: 24px;">
+        <span class="badge mb-6 inline-flex" style="background: #eff6ff; color: #2563eb;">What We Do</span>
+        <h2 class="clamp-heading font-extrabold mb-4" style="color: #1a2744;">
+          Professional Plumbing Services
+        </h2>
+        <p class="clamp-body" style="color: #64748b;">
+          Full-service residential and commercial plumbing for homes, cottages, and businesses throughout Muskoka.
+        </p>
+      </div>
+
+      <!-- Service Cards -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Residential -->
+        <div class="service-card rounded-3xl p-8 reveal reveal-delay-1" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-6" style="background: linear-gradient(135deg, #dbeafe, #eff6ff);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: #1a2744; font-family: 'Playfair Display', serif;">Residential Plumbing</h3>
+          <p class="text-sm mb-6" style="color: #64748b; line-height: 1.7;">
+            Complete home plumbing solutions — from drain cleaning and water heater installs to faucet repairs and sump pump service. Cottage country expertise.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Drain cleaning & repair
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Water heater installation & service
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Sump pump systems
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Frozen pipe thawing & prevention
+            </li>
+          </ul>
+        </div>
+
+        <!-- Commercial -->
+        <div class="service-card rounded-3xl p-8 reveal reveal-delay-2" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-6" style="background: linear-gradient(135deg, #dbeafe, #eff6ff);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2" ry="2"/>
+              <path d="M16 8h4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-4"/>
+              <polyline points="8 21 12 17 16 21"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: #1a2744; font-family: 'Playfair Display', serif;">Commercial Plumbing</h3>
+          <p class="text-sm mb-6" style="color: #64748b; line-height: 1.7;">
+            Reliable plumbing for restaurants, retail, offices, and multi-unit properties. Minimal disruption to your operations.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Backflow prevention & testing
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Grease trap installation
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Commercial drain systems
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Water line & sewer connections
+            </li>
+          </ul>
+        </div>
+
+        <!-- Renovations -->
+        <div class="service-card rounded-3xl p-8 reveal reveal-delay-3" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-6" style="background: linear-gradient(135deg, #dbeafe, #eff6ff);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: #1a2744; font-family: 'Playfair Display', serif;">Renovations</h3>
+          <p class="text-sm mb-6" style="color: #64748b; line-height: 1.7;">
+            Expert rough-in and finish plumbing for bathroom and kitchen renovations, cottage upgrades, and new construction projects.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Bathroom & kitchen remodels
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Cottage plumbing upgrades
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              New construction rough-in
+            </li>
+            <li class="flex items-start gap-3 text-sm" style="color: #475569;">
+              <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Fixture & finish selection
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT / TRUST ==================== -->
+  <section id="about" class="py-24 lg:py-32" style="background: #f8fafc;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Visual -->
+        <div class="relative reveal">
+          <div class="rounded-3xl overflow-hidden shadow-xl" style="background: linear-gradient(135deg, #1a2744, #1e3a5f); aspect-ratio: 4/3;">
+            <div class="h-full flex flex-col items-center justify-center p-10 text-white text-center relative">
+              <div class="absolute inset-0 opacity-5">
+                <div class="absolute inset-0" style="background-image: repeating-linear-gradient(0deg, transparent, transparent 30px, rgba(255,255,255,0.3) 30px, rgba(255,255,255,0.3) 31px);"></div>
+              </div>
+              <div class="relative z-10 space-y-8">
+                <div class="grid grid-cols-2 gap-6">
+                  <div class="p-6 rounded-2xl" style="background: rgba(255,255,255,0.1);">
+                    <div class="text-4xl font-extrabold">18+</div>
+                    <div class="text-sm mt-1 opacity-80">Years Serving Muskoka</div>
+                  </div>
+                  <div class="p-6 rounded-2xl" style="background: rgba(255,255,255,0.1);">
+                    <div class="text-4xl font-extrabold">2,800+</div>
+                    <div class="text-sm mt-1 opacity-80">Completed Jobs</div>
+                  </div>
+                  <div class="p-6 rounded-2xl" style="background: rgba(255,255,255,0.1);">
+                    <div class="text-4xl font-extrabold">4.7</div>
+                    <div class="text-sm mt-1 opacity-80">Star Rating</div>
+                  </div>
+                  <div class="p-6 rounded-2xl" style="background: rgba(255,255,255,0.1);">
+                    <div class="text-4xl font-extrabold">100%</div>
+                    <div class="text-sm mt-1 opacity-80">Licensed & Insured</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="space-y-8">
+          <div class="section-divider reveal" style="padding-top: 24px;">
+            <span class="badge mb-6 inline-flex" style="background: #eff6ff; color: #2563eb;">Why Anker</span>
+          </div>
+          <h2 class="clamp-heading font-extrabold reveal" style="color: #1a2744;">
+            Trusted Since 2006 Across Muskoka
+          </h2>
+          <div class="space-y-6 reveal">
+            <p class="clamp-body" style="color: #475569;">
+              Founded in Bracebridge, Anker Plumbing Ltd. has spent nearly two decades earning the trust of homeowners, cottage owners, and businesses across the Muskoka region. Our commitment to honest pricing, quality workmanship, and reliable scheduling sets us apart.
+            </p>
+            <p class="clamp-body" style="color: #475569;">
+              Whether you need an emergency repair on a Saturday morning or a complete plumbing rough-in for a new cottage build, our team delivers prompt, professional service every time.
+            </p>
+          </div>
+
+          <!-- Trust items -->
+          <div class="grid sm:grid-cols-2 gap-4 pt-4 reveal">
+            <div class="flex items-center gap-3 p-4 rounded-xl" style="background: white; border: 1px solid #e2e8f0;">
+              <svg class="flex-shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span class="text-sm font-medium" style="color: #1a2744;">Licensed & Insured</span>
+            </div>
+            <div class="flex items-center gap-3 p-4 rounded-xl" style="background: white; border: 1px solid #e2e8f0;">
+              <svg class="flex-shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span class="text-sm font-medium" style="color: #1a2744;">Same-Day Emergency Service</span>
+            </div>
+            <div class="flex items-center gap-3 p-4 rounded-xl" style="background: white; border: 1px solid #e2e8f0;">
+              <svg class="flex-shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+              <span class="text-sm font-medium" style="color: #1a2744;">Free Over-the-Phone Estimates</span>
+            </div>
+            <div class="flex items-center gap-3 p-4 rounded-xl" style="background: white; border: 1px solid #e2e8f0;">
+              <svg class="flex-shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span class="text-sm font-medium" style="color: #1a2744;">Satisfaction Guaranteed</span>
+            </div>
+          </div>
+
+          <a href="tel:2494870353" class="inline-flex items-center gap-2 pt-4 text-sm font-semibold transition-colors reveal" style="color: #2563eb;" onmouseover="this.style.color='#1d4ed8'" onmouseout="this.style.color='#2563eb'">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Us Today — 249-487-0353
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS ==================== -->
+  <section id="reviews" class="py-24 lg:py-32" style="background: white;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 section-divider reveal" style="padding-top: 24px;">
+        <span class="badge mb-6 inline-flex" style="background: #eff6ff; color: #2563eb;">Testimonials</span>
+        <h2 class="clamp-heading font-extrabold mb-4" style="color: #1a2744;">
+          What Muskoka Says About Us
+        </h2>
+        <p class="clamp-body" style="color: #64748b;">
+          4.7 stars across 32+ verified reviews. Real feedback from real homeowners and businesses.
+        </p>
+      </div>
+
+      <!-- Rating summary -->
+      <div class="flex flex-col items-center mb-12 reveal">
+        <div class="star-rating mb-2">
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#f59e0b" opacity="0.4"/></svg>
+        </div>
+        <span class="text-2xl font-bold" style="color: #1a2744;">4.7</span>
+        <span class="text-sm" style="color: #64748b;">out of 5 from 32+ reviews</span>
+      </div>
+
+      <!-- Review cards -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Review 1 -->
+        <div class="rounded-2xl p-8 reveal reveal-delay-1" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="star-rating mb-4">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          </div>
+          <p class="text-sm mb-6" style="color: #475569; line-height: 1.8;">
+            "Anker Plumbing replaced our water heater at the cottage on a weekend. Showed up on time, explained everything, and cleaned up after. Highly recommend for anyone in Muskoka."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-white" style="background: #2563eb;">M.K.</div>
+            <div>
+              <div class="text-sm font-semibold" style="color: #1a2744;">Muskoka Homeowner</div>
+              <div class="text-xs" style="color: #94a3b8;">Water Heater Replacement</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="rounded-2xl p-8 reveal reveal-delay-2" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="star-rating mb-4">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          </div>
+          <p class="text-sm mb-6" style="color: #475569; line-height: 1.8;">
+            "Great experience with our kitchen renovation plumbing. They coordinated with our contractor perfectly and the work was done ahead of schedule. Fair pricing too."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-white" style="background: #2563eb;">S.D.</div>
+            <div>
+              <div class="text-sm font-semibold" style="color: #1a2744;">Bracebridge Business Owner</div>
+              <div class="text-xs" style="color: #94a3b8;">Kitchen Renovation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="rounded-2xl p-8 reveal reveal-delay-3" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+          <div class="star-rating mb-4">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          </div>
+          <p class="text-sm mb-6" style="color: #475569; line-height: 1.8;">
+            "Called on a Friday afternoon for a burst pipe — they were at our place within an hour. Professional, quick, and didn't try to upsell us on anything we didn't need."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-white" style="background: #2563eb;">J.L.</div>
+            <div>
+              <div class="text-sm font-semibold" style="color: #1a2744;">Gravenhurst Resident</div>
+              <div class="text-xs" style="color: #94a3b8;">Emergency Pipe Repair</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICE AREAS ==================== -->
+  <section class="py-24 lg:py-32" style="background: #f8fafc;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 section-divider reveal" style="padding-top: 24px;">
+        <span class="badge mb-6 inline-flex" style="background: #eff6ff; color: #2563eb;">Coverage</span>
+        <h2 class="clamp-heading font-extrabold mb-4" style="color: #1a2744;">
+          Serving Muskoka & Beyond
+        </h2>
+        <p class="clamp-body" style="color: #64748b;">
+          Local plumbers you can count on across the region. We know Muskoka because we live here.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Bracebridge</span>
+        </div>
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal reveal-delay-1" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Gravenhurst</span>
+        </div>
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal reveal-delay-2" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Huntsville</span>
+        </div>
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal reveal-delay-3" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Lake of Bays</span>
+        </div>
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal reveal-delay-4" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Dorset</span>
+        </div>
+        <div class="flex items-center gap-4 p-5 rounded-xl reveal" style="background: white; border: 1px solid #e2e8f0;">
+          <div class="area-dot"></div>
+          <span class="font-semibold" style="color: #1a2744;">Port Carling</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT / QUOTE FORM ==================== -->
+  <section id="contact" class="py-24 lg:py-32" style="background: white;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <!-- Left: Info -->
+        <div class="space-y-10">
+          <div class="section-divider reveal" style="padding-top: 24px;">
+            <span class="badge mb-6 inline-flex" style="background: #eff6ff; color: #2563eb;">Get in Touch</span>
+          </div>
+          <h2 class="clamp-heading font-extrabold reveal" style="color: #1a2744;">
+            Ready to Get Started?
+          </h2>
+          <p class="clamp-body reveal" style="color: #475569;">
+            Call us for immediate service or fill out the form for a free, no-obligation quote. We typically respond within 2 hours during business hours.
+          </p>
+
+          <!-- Contact details -->
+          <div class="space-y-6 reveal">
+            <a href="tel:2494870353" class="flex items-center gap-4 group" style="text-decoration: none;">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: #eff6ff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium uppercase tracking-wider mb-1" style="color: #94a3b8;">Call Us Directly</div>
+                <div class="text-lg font-bold" style="color: #1a2744;">249-487-0353</div>
+              </div>
+            </a>
+
+            <div class="flex items-start gap-4">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: #eff6ff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium uppercase tracking-wider mb-1" style="color: #94a3b8;">Office Location</div>
+                <div class="text-sm font-semibold" style="color: #1a2744;">1105 Healey Lake Rd<br>Bracebridge, ON P1L 1X3</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: #eff6ff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium uppercase tracking-wider mb-1" style="color: #94a3b8;">Business Hours</div>
+                <div class="text-sm font-semibold" style="color: #1a2744;">Mon–Fri: 7:00 AM – 6:00 PM<br>Emergency: 24/7 Available</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="reveal">
+          <div class="rounded-3xl p-8 lg:p-10" style="background: #f8fafc; border: 1px solid #e2e8f0;">
+            <h3 class="text-xl font-bold mb-6" style="color: #1a2744; font-family: 'Playfair Display', serif;">Request a Free Quote</h3>
+            <form id="quote-form" class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-medium mb-2" style="color: #475569;">First Name</label>
+                  <input type="text" class="form-input" placeholder="John" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2" style="color: #475569;">Last Name</label>
+                  <input type="text" class="form-input" placeholder="Smith" required>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-medium mb-2" style="color: #475569;">Phone</label>
+                  <input type="tel" class="form-input" placeholder="249-000-0000" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2" style="color: #475569;">Email</label>
+                  <input type="email" class="form-input" placeholder="john@email.com">
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-2" style="color: #475569;">Service Type</label>
+                <select class="form-input" style="appearance: none; background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2394a3b8%22 stroke-width=%222%22%3E%3Cpolyline points=%226 9 12 15 18 9%22/%3E%3C/svg%3E'); background-repeat: no-repeat; background-position: right 14px center;">
+                  <option value="">Select a service...</option>
+                  <option>Residential Plumbing</option>
+                  <option>Commercial Plumbing</option>
+                  <option>Bathroom Renovation</option>
+                  <option>Kitchen Renovation</option>
+                  <option>Water Heater</option>
+                  <option>Drain Cleaning</option>
+                  <option>Sump Pump</option>
+                  <option>Emergency Repair</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-2" style="color: #475569;">Tell Us About Your Project</label>
+                <textarea class="form-input" rows="4" placeholder="Describe your plumbing needs, timeline, and any specific concerns..."></textarea>
+              </div>
+              <button type="submit" class="w-full py-4 rounded-xl text-base font-semibold text-white transition-all" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); box-shadow: 0 8px 30px rgba(37,99,235,0.35);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 40px rgba(37,99,235,0.45)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 30px rgba(37,99,235,0.35)'">
+                Request Free Quote
+              </button>
+              <p class="text-xs text-center" style="color: #94a3b8;">No spam. We respond within 2 business hours.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="py-16" style="background: #1a2744;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
+        <!-- Brand -->
+        <div class="sm:col-span-2 lg:col-span-1 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="monogram" style="background: linear-gradient(135deg, #2563eb, #60a5fa); width: 48px; height: 48px; font-size: 1.125rem;">
+              AP
+            </div>
+            <div>
+              <div class="text-base font-bold text-white tracking-tight">Anker Plumbing</div>
+              <div class="text-xs font-medium tracking-wide uppercase" style="color: #64748b;">Ltd.</div>
+            </div>
+          </div>
+          <p class="text-sm" style="color: #94a3b8; line-height: 1.7;">
+            Muskoka's trusted residential and commercial plumber since 2006. Licensed, insured, and committed to quality.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#services" class="text-sm transition-colors" style="color: #94a3b8;" onmouseover="this.style.color='white'" onmouseout="this.style.color='#94a3b8'">Services</a></li>
+            <li><a href="#about" class="text-sm transition-colors" style="color: #94a3b8;" onmouseover="this.style.color='white'" onmouseout="this.style.color='#94a3b8'">About Us</a></li>
+            <li><a href="#reviews" class="text-sm transition-colors" style="color: #94a3b8;" onmouseover="this.style.color='white'" onmouseout="this.style.color='#94a3b8'">Reviews</a></li>
+            <li><a href="#contact" class="text-sm transition-colors" style="color: #94a3b8;" onmouseover="this.style.color='white'" onmouseout="this.style.color='#94a3b8'">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Services</h4>
+          <ul class="space-y-3">
+            <li><span class="text-sm" style="color: #94a3b8;">Residential Plumbing</span></li>
+            <li><span class="text-sm" style="color: #94a3b8;">Commercial Plumbing</span></li>
+            <li><span class="text-sm" style="color: #94a3b8;">Renovations</span></li>
+            <li><span class="text-sm" style="color: #94a3b8;">Emergency Service</span></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="tel:2494870353" class="text-sm font-semibold transition-colors" style="color: white; text-decoration: none;">
+                249-487-0353
+              </a>
+            </li>
+            <li>
+              <span class="text-sm" style="color: #94a3b8;">1105 Healey Lake Rd<br>Bracebridge, ON P1L 1X3</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="mt-12 pt-8" style="border-top: 1px solid rgba(255,255,255,0.1);">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="text-xs" style="color: #64748b;">&copy; 2026 Anker Plumbing Ltd. All rights reserved.</p>
+          <p class="text-xs" style="color: #64748b;">Proudly serving Muskoka, Ontario since 2006.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== STICKY CALL BUTTON ==================== -->
+  <a href="tel:2494870353" class="sticky-call" aria-label="Call Anker Plumbing">
+    <span class="pulse-ring"></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      if (currentScroll > 50) {
+        navbar.classList.add('nav-scrolled');
+        navbar.style.background = 'rgba(255,255,255,0.97)';
+        navbar.style.backdropFilter = 'blur(20px)';
+      } else {
+        navbar.classList.remove('nav-scrolled');
+        navbar.style.background = 'transparent';
+        navbar.style.backdropFilter = 'none';
+      }
+      lastScroll = currentScroll;
+    });
+
+    // Scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const navHeight = navbar.offsetHeight;
+          const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Form submission handler
+    const quoteForm = document.getElementById('quote-form');
+    quoteForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const btn = this.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.style.opacity = '0.7';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.textContent = 'Quote Requested!';
+        btn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
+        btn.style.opacity = '1';
+
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = 'linear-gradient(135deg, #2563eb, #1d4ed8)';
+          btn.disabled = false;
+          this.reset();
+        }, 3000);
+      }, 1500);
+    });
+  </script>
+</body>
+</html>

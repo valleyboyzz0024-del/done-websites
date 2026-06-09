@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot-Rod Roofing | Lethbridge & Southern Alberta Roofing Experts</title>
+    <meta name="description" content="Fast, reliable roofing in Lethbridge & Southern Alberta. Repairs, inspections, storm damage. Call 587-875-5401 for a free quote.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Bebas Neue', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            900: '#1a1a1a',
+                            800: '#2a2a2a',
+                            700: '#3a3a3a',
+                            600: '#d9232e',
+                            500: '#e63946',
+                            400: '#ff4d5a',
+                            300: '#ff6b7a',
+                            gold: '#f5a623',
+                            cream: '#faf7f2',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { scroll-behavior: smooth; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s cubic-bezier(0.4,0,0.2,1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .hero-gradient {
+            background:
+                linear-gradient(135deg, rgba(26,26,26,0.88) 0%, rgba(42,42,42,0.82) 50%, rgba(26,26,26,0.9) 100%),
+                url('img-1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .red-glow { box-shadow: 0 0 60px rgba(217,35,46,0.3); }
+        .monogram { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.05em; }
+        @keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+        .animate-fade { animation: fadeIn 0.8s ease-out forwards; }
+        .animate-fade-delay { animation: fadeIn 0.8s ease-out 0.3s forwards; opacity:0; }
+        .animate-fade-delay-2 { animation: fadeIn 0.8s ease-out 0.6s forwards; opacity:0; }
+        .stat-card:hover { transform: translateY(-4px); }
+        .stat-card { transition: transform 0.3s ease; }
+        html { font-size: 16px; }
+        @media (min-width: 768px) { html { font-size: clamp(16px, 1.2vw, 20px); } }
+    </style>
+</head>
+<body class="bg-white font-body text-brand-900 antialiased overflow-x-hidden">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-brand-900/95 backdrop-blur-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#hero" class="flex items-center gap-2">
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-brand-600 rounded-lg flex items-center justify-center">
+                        <span class="monogram text-white text-lg md:text-xl font-bold">HR</span>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="font-display text-white text-base md:text-lg tracking-wider block leading-none">HOT-ROD</span>
+                        <span class="font-body text-white/60 text-[10px] md:text-xs tracking-widest uppercase">Roofing</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#services" class="text-white/70 hover:text-white text-sm font-medium transition-colors">Services</a>
+                    <a href="#about" class="text-white/70 hover:text-white text-sm font-medium transition-colors">About</a>
+                    <a href="#areas" class="text-white/70 hover:text-white text-sm font-medium transition-colors">Areas</a>
+                    <a href="#quote" class="bg-brand-600 hover:bg-brand-500 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all">Get a Quote</a>
+                    <a href="tel:5878755401" class="text-white font-semibold text-sm flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+                        587-875-5401
+                    </a>
+                </div>
+                <a href="tel:5878755401" class="md:hidden bg-brand-600 text-white p-2.5 rounded-lg">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero-gradient relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 1200 800" fill="none"><pattern id="roof" x="0" y="0" width="120" height="100" patternUnits="userSpaceOnUse"><path d="M0 100 L60 20 L120 100 Z" stroke="#d9232e" stroke-width="1" fill="none"/></pattern><rect width="100%" height="100%" fill="url(#roof)"/></svg>
+        </div>
+        <div class="absolute top-20 right-10 md:right-20 w-72 h-72 md:w-96 md:h-96 bg-brand-600/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 md:left-20 w-60 h-60 md:w-80 md:h-80 bg-brand-600/10 rounded-full blur-3xl"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-20">
+            <div class="max-w-3xl">
+                <div class="animate-fade mb-6">
+                    <span class="inline-flex items-center gap-2 bg-brand-600/10 border border-brand-600/20 rounded-full px-4 py-1.5 text-brand-500 text-sm font-medium">
+                        <span class="w-2 h-2 bg-brand-500 rounded-full animate-pulse"></span>
+                        Lethbridge, Alberta
+                    </span>
+                </div>
+                <h1 class="font-display text-white leading-[0.9] mb-6">
+                    <span class="block animate-fade text-[clamp(3rem,8vw,6rem)]">FAST, RELIABLE</span>
+                    <span class="block animate-fade-delay text-[clamp(3.5rem,10vw,8rem)] text-brand-500">ROOFING</span>
+                    <span class="block animate-fade-delay-2 text-[clamp(1.5rem,4vw,3rem)] text-white/70">Lethbridge &amp; Southern Alberta</span>
+                </h1>
+                <p class="animate-fade-delay-2 text-white/60 text-base md:text-lg max-w-xl mb-10 leading-relaxed">
+                    Professional roofing services you can trust. From emergency repairs to full inspections — we protect what matters most.
+                </p>
+                <div class="animate-fade-delay-2 flex flex-col sm:flex-row gap-4">
+                    <a href="tel:5878755401" class="bg-brand-600 hover:bg-brand-500 text-white px-8 py-4 rounded-xl text-base font-semibold transition-all flex items-center justify-center gap-2 red-glow">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+                        Call 587-875-5401
+                    </a>
+                    <a href="#quote" class="border-2 border-white/20 hover:border-white/40 text-white px-8 py-4 rounded-xl text-base font-semibold transition-all text-center">
+                        Request Free Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-black/40 to-transparent"></div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="bg-brand-900 border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <div class="reveal text-center stat-card p-4">
+                    <div class="text-brand-500 font-display text-4xl md:text-5xl mb-1">12+</div>
+                    <div class="text-white/50 text-sm font-medium">Years in Lethbridge</div>
+                </div>
+                <div class="reveal text-center stat-card p-4" style="transition-delay:0.1s">
+                    <div class="text-brand-500 font-display text-4xl md:text-5xl mb-1">2,500+</div>
+                    <div class="text-white/50 text-sm font-medium">Roofs Completed</div>
+                </div>
+                <div class="reveal text-center stat-card p-4" style="transition-delay:0.2s">
+                    <div class="text-brand-500 font-display text-4xl md:text-5xl mb-1">4.7</div>
+                    <div class="text-white/50 text-sm font-medium">Star Rating</div>
+                </div>
+                <div class="reveal text-center stat-card p-4" style="transition-delay:0.3s">
+                    <div class="text-brand-500 font-display text-4xl md:text-5xl mb-1">28+</div>
+                    <div class="text-white/50 text-sm font-medium">Verified Reviews</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-brand-cream py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal text-center mb-16">
+                <span class="text-brand-600 font-semibold text-sm tracking-widest uppercase">What We Do</span>
+                <h2 class="font-display text-brand-900 text-4xl md:text-5xl lg:text-6xl mt-3 mb-4">OUR SERVICES</h2>
+                <p class="text-brand-700/70 max-w-2xl mx-auto text-base md:text-lg">Complete roofing solutions for homes and businesses across Southern Alberta.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="reveal group bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-900/5">
+                    <div class="w-14 h-14 bg-brand-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-600 transition-colors duration-300">
+                        <svg class="w-7 h-7 text-brand-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h3 class="font-display text-brand-900 text-xl mb-2 tracking-wide">ROOFING</h3>
+                    <p class="text-brand-700/70 text-sm leading-relaxed">Complete roof installation and replacement with premium materials built to withstand Alberta's harsh climate.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="reveal group bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-900/5" style="transition-delay:0.1s">
+                    <div class="w-14 h-14 bg-brand-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-600 transition-colors duration-300">
+                        <svg class="w-7 h-7 text-brand-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                    </div>
+                    <h3 class="font-display text-brand-900 text-xl mb-2 tracking-wide">REPAIRS</h3>
+                    <p class="text-brand-700/70 text-sm leading-relaxed">Fast, effective roof repairs for leaks, damaged shingles, flashing issues, and emergency storm damage.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="reveal group bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-900/5" style="transition-delay:0.2s">
+                    <div class="w-14 h-14 bg-brand-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-600 transition-colors duration-300">
+                        <svg class="w-7 h-7 text-brand-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="font-display text-brand-900 text-xl mb-2 tracking-wide">INSPECTIONS</h3>
+                    <p class="text-brand-700/70 text-sm leading-relaxed">Thorough roof inspections to identify problems early, protect your warranty, and ensure peace of mind.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="reveal group bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-900/5" style="transition-delay:0.3s">
+                    <div class="w-14 h-14 bg-brand-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-600 transition-colors duration-300">
+                        <svg class="w-7 h-7 text-brand-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="font-display text-brand-900 text-xl mb-2 tracking-wide">STORM DAMAGE</h3>
+                    <p class="text-brand-700/70 text-sm leading-relaxed">Emergency response for hail, wind, and storm damage. Insurance claim assistance included.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / TRUST -->
+    <section id="about" class="bg-white py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal">
+                    <span class="text-brand-600 font-semibold text-sm tracking-widest uppercase">About Us</span>
+                    <h2 class="font-display text-brand-900 text-4xl md:text-5xl mt-3 mb-6">BUILT ON TRUST</h2>
+                    <p class="text-brand-700/80 text-base leading-relaxed mb-6">
+                        For over 12 years, Hot-Rod Roofing has been Lethbridge's trusted roofing partner. We started with a simple promise — show up on time, do the job right, and stand behind our work. That hasn't changed.
+                    </p>
+                    <p class="text-brand-700/80 text-base leading-relaxed mb-8">
+                        Our team is fully licensed and insured, and we treat every roof like it's our own home. Whether you're dealing with storm damage or planning a new build, we're the crew your neighbours recommend.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3 bg-brand-cream rounded-xl p-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <span class="text-brand-900 text-sm font-semibold">Licensed &amp; Insured</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-brand-cream rounded-xl p-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <span class="text-brand-900 text-sm font-semibold">Free Estimates</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-brand-cream rounded-xl p-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <span class="text-brand-900 text-sm font-semibold">Fast Response</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-brand-cream rounded-xl p-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <span class="text-brand-900 text-sm font-semibold">Locally Owned</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal" style="transition-delay:0.2s">
+                    <div class="bg-brand-900 rounded-3xl p-8 md:p-10 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-40 h-40 bg-brand-600/20 rounded-full blur-2xl"></div>
+                        <div class="relative">
+                            <div class="flex items-center gap-1 mb-4">
+                                <svg class="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            </div>
+                            <p class="text-white/90 text-base leading-relaxed mb-6 italic">
+                                "Hot-Rod Roofing replaced our entire roof after the August storm. Incredible work, on time, on budget. These guys are the real deal."
+                            </p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-brand-600 rounded-full flex items-center justify-center">
+                                    <span class="monogram text-white text-sm">JD</span>
+                                </div>
+                                <div>
+                                    <div class="text-white font-semibold text-sm">Jake D.</div>
+                                    <div class="text-white/50 text-xs">Lethbridge Homeowner</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE AREAS -->
+    <section id="areas" class="bg-brand-900 py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal text-center mb-16">
+                <span class="text-brand-500 font-semibold text-sm tracking-widest uppercase">Coverage</span>
+                <h2 class="font-display text-white text-4xl md:text-5xl mt-3 mb-4">SERVICE AREAS</h2>
+                <p class="text-white/50 max-w-2xl mx-auto text-base md:text-lg">Proudly serving Southern Alberta communities with reliable roofing services.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6 max-w-4xl mx-auto">
+                <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300">
+                    <svg class="w-8 h-8 text-brand-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="text-white font-semibold text-sm">Lethbridge</span>
+                    <div class="text-brand-500 text-xs mt-1 font-medium">Main Office</div>
+                </div>
+                <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300" style="transition-delay:0.05s">
+                    <svg class="w-6 h-6 text-white/40 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="text-white/80 font-semibold text-sm">Coaldale</span>
+                </div>
+                <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300" style="transition-delay:0.1s">
+                    <svg class="w-6 h-6 text-white/40 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="text-white/80 font-semibold text-sm">Picture Butte</span>
+                </div>
+                <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300" style="transition-delay:0.15s">
+                    <svg class="w-6 h-6 text-white/40 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="text-white/80 font-semibold text-sm">Magrath</span>
+                </div>
+                <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300" style="transition-delay:0.2s">
+                    <svg class="w-6 h-6 text-white/40 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="text-white/80 font-semibold text-sm">Cardston</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE FORM -->
+    <section id="quote" class="bg-brand-cream py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+                <div class="reveal">
+                    <span class="text-brand-600 font-semibold text-sm tracking-widest uppercase">Free Quote</span>
+                    <h2 class="font-display text-brand-900 text-4xl md:text-5xl mt-3 mb-6">GET YOUR FREE ESTIMATE</h2>
+                    <p class="text-brand-700/80 text-base leading-relaxed mb-8">
+                        Tell us about your roofing project and we'll get back to you within 24 hours with a detailed, no-obligation quote. Most estimates are same-day.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-brand-900 font-semibold text-sm">Call Anytime</div>
+                                <div class="text-brand-700/70 text-sm">587-875-5401</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-brand-600/10 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-brand-900 font-semibold text-sm">Visit Us</div>
+                                <div class="text-brand-700/70 text-sm">15 Staffordville Cres N<br>Lethbridge, AB T1H 5R1</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal" style="transition-delay:0.2s">
+                    <form class="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-brand-900/5" onsubmit="event.preventDefault(); document.getElementById('form-success').classList.remove('hidden'); this.reset();">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-brand-900 text-sm font-semibold mb-1.5">First Name</label>
+                                <input type="text" required class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-brand-900 text-sm font-semibold mb-1.5">Last Name</label>
+                                <input type="text" required class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50" placeholder="Smith">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-brand-900 text-sm font-semibold mb-1.5">Phone</label>
+                                <input type="tel" required class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50" placeholder="587-000-0000">
+                            </div>
+                            <div>
+                                <label class="block text-brand-900 text-sm font-semibold mb-1.5">Email</label>
+                                <input type="email" required class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50" placeholder="john@email.com">
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-brand-900 text-sm font-semibold mb-1.5">Service Needed</label>
+                            <select required class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50">
+                                <option value="">Select a service</option>
+                                <option>Roof Installation</option>
+                                <option>Roof Repair</option>
+                                <option>Roof Inspection</option>
+                                <option>Storm Damage</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-brand-900 text-sm font-semibold mb-1.5">Tell Us About Your Project</label>
+                            <textarea rows="3" class="w-full border border-brand-900/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600/30 focus:border-brand-600 transition-all bg-brand-cream/50 resize-none" placeholder="Describe your roofing needs..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-500 text-white py-4 rounded-xl text-base font-semibold transition-all flex items-center justify-center gap-2 red-glow">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                            Send Request
+                        </button>
+                        <div id="form-success" class="hidden mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-green-700 text-sm font-medium text-center">
+                            Thanks! We'll be in touch within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-900 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-brand-600 rounded-lg flex items-center justify-center">
+                            <span class="monogram text-white text-lg font-bold">HR</span>
+                        </div>
+                        <div class="leading-tight">
+                            <span class="font-display text-white text-lg tracking-wider block leading-none">HOT-ROD</span>
+                            <span class="font-body text-white/60 text-[10px] tracking-widest uppercase">Roofing</span>
+                        </div>
+                    </div>
+                    <p class="text-white/50 text-sm leading-relaxed">Lethbridge's trusted roofing professionals. Serving Southern Alberta since 2013.</p>
+                </div>
+                <div>
+                    <h4 class="font-display text-white text-lg tracking-wider mb-4">CONTACT</h4>
+                    <div class="space-y-3">
+                        <a href="tel:5878755401" class="flex items-center gap-2 text-white/60 hover:text-white text-sm transition-colors">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+                            587-875-5401
+                        </a>
+                        <div class="flex items-start gap-2 text-white/60 text-sm">
+                            <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+                            <span>15 Staffordville Cres N<br>Lethbridge, AB T1H 5R1</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-display text-white text-lg tracking-wider mb-4">SERVICES</h4>
+                    <div class="space-y-2 text-white/60 text-sm">
+                        <div>Roofing Installation</div>
+                        <div>Roof Repairs</div>
+                        <div>Roof Inspections</div>
+                        <div>Storm Damage Repair</div>
+                        <div>Emergency Service</div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-white/30 text-xs">&copy; 2026 Hot-Rod Roofing. All rights reserved. Licensed &amp; Insured.</p>
+                <div class="flex items-center gap-1 text-white/30 text-xs">
+                    <span>Lethbridge, Alberta</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-brand-900 border-t border-white/10 p-3 safe-area-bottom">
+        <a href="tel:5878755401" class="flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-500 text-white py-3.5 rounded-xl font-semibold text-sm transition-all w-full red-glow">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+            Call 587-875-5401
+        </a>
+    </div>
+
+    <style>
+        @media (max-width: 767px) {
+            body { padding-bottom: 70px; }
+            .safe-area-bottom { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+        }
+    </style>
+
+    <script>
+        // Scroll reveal
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+﻿﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ottawa Pro Cleaners - Professional Cleaning Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        opc: { 50:'#f4f7fb', 100:'#e8eff6', 200:'#c9dcea', 300:'#a3c3da', 400:'#77a5c6', 500:'#5689b2', 600:'#446f97', 700:'#395b7c', 800:'#324d67', 900:'#2d4257', 950:'#1e2b3a' }
+      },
+      fontFamily: {
+        display: ['"Josefin Sans"', 'sans-serif'],
+        body: ['"Nunito Sans"', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Nunito Sans', sans-serif; }
+  .font-display { font-family: 'Josefin Sans', sans-serif; }
+  .clamp-hero { font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.1; }
+  .clamp-h2 { font-size: clamp(1.75rem, 4vw, 3rem); line-height: 1.2; }
+  .clamp-h3 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); line-height: 1.3; }
+  .clamp-body { font-size: clamp(0.95rem, 1.5vw, 1.1rem); line-height: 1.7; }
+  .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+  .reveal.active { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+  .sticky-call { position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; transform: translateY(100%); transition: transform 0.3s ease; }
+  .sticky-call.visible { transform: translateY(0); }
+  @media (min-width: 768px) { .sticky-call { display: none; } }
+</style>
+</head>
+<body class="bg-opc-950 text-white">
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-40 bg-opc-950/90 backdrop-blur-md border-b border-opc-800/50">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-opc-500 flex items-center justify-center font-display font-bold text-sm tracking-widest">OP</div>
+      <span class="font-display text-lg tracking-wide hidden sm:block">Ottawa Pro Cleaners</span>
+    </div>
+    <div class="flex items-center gap-6 text-sm font-light tracking-wide">
+      <a href="#services" class="hover:text-opc-300 transition hidden sm:block">Services</a>
+      <a href="#about" class="hover:text-opc-300 transition hidden sm:block">About</a>
+      <a href="#contact" class="bg-opc-500 text-white px-5 py-2 font-medium hover:bg-opc-400 transition text-xs tracking-widest uppercase">Get Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center relative overflow-hidden" style="background-image: url('img-1.jpg'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(0,0,0,0.7) 0%,rgba(0,0,0,0.5) 50%,rgba(0,0,0,0.8) 100%)"></div>
+  <div class="absolute inset-0 bg-gradient-to-br from-opc-900 via-opc-950 to-black"></div>
+  <div class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-opc-500/10 rounded-full blur-3xl"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-5 py-32 w-full">
+    <div class="max-w-2xl">
+      <p class="text-opc-400 text-sm tracking-[0.3em] uppercase mb-6 reveal">Ottawa's Professional Cleaners</p>
+      <h1 class="font-display clamp-hero font-bold mb-6 reveal reveal-delay-1">Professional<br>Clean. Done Right.</h1>
+      <p class="clamp-body text-opc-200 mb-10 max-w-lg reveal reveal-delay-2">Commercial and residential cleaning with professional-grade equipment and trained staff. Your space, our expertise.</p>
+      <div class="flex flex-wrap gap-4 reveal reveal-delay-3">
+        <a href="#contact" class="bg-opc-500 text-white px-8 py-4 font-medium tracking-widest text-sm uppercase hover:bg-opc-400 transition">Request Quote</a>
+        <a href="tel:6135550100" class="border border-opc-600 px-8 py-4 font-light tracking-widest text-sm uppercase hover:border-opc-300 transition">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BLOCK -->
+<section class="py-16 border-y border-opc-800/50">
+  <div class="max-w-7xl mx-auto px-5 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div class="reveal">
+      <div class="font-display text-3xl font-bold mb-1 text-opc-300">4.5</div>
+      <div class="text-opc-400 text-sm tracking-wide">Google Rating</div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="font-display text-3xl font-bold mb-1 text-opc-300">30</div>
+      <div class="text-opc-400 text-sm tracking-wide">Reviews</div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="font-display text-3xl font-bold mb-1 text-opc-300">10+</div>
+      <div class="text-opc-400 text-sm tracking-wide">Years in Business</div>
+    </div>
+    <div class="reveal reveal-delay-3">
+      <div class="font-display text-3xl font-bold mb-1 text-opc-300">OTT</div>
+      <div class="text-opc-400 text-sm tracking-wide">Based in Ottawa</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24">
+  <div class="max-w-7xl mx-auto px-5">
+    <p class="text-opc-500 text-sm tracking-[0.3em] uppercase mb-4 reveal">What We Offer</p>
+    <h2 class="font-display clamp-h2 font-bold mb-16 reveal reveal-delay-1">Our Services</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">01</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Office Cleaning</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">Professional workspace maintenance. Desks, floors, restrooms, kitchens. Flexible scheduling for any business.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal reveal-delay-1">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">02</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Retail Cleaning</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">Store, showroom and mall unit cleaning. First impressions matter. Keep your retail space spotless and inviting.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal reveal-delay-2">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">03</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Home Cleaning</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">Residential cleaning for busy families. Regular maintenance or one-time deep cleans. Fully insured team.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">04</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Window Cleaning</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">Interior and exterior window cleaning for residential and commercial properties. Streak-free guaranteed.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal reveal-delay-1">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">05</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Pressure Washing</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">Driveways, sidewalks, building exteriors. Remove years of grime, mold and mildew with professional equipment.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 hover:border-opc-600 transition reveal reveal-delay-2">
+        <div class="w-12 h-12 bg-opc-800/50 flex items-center justify-center mb-6 font-display text-sm text-opc-300">06</div>
+        <h3 class="font-display clamp-h3 font-semibold mb-3">Post-Event Cleanup</h3>
+        <p class="text-opc-400 text-sm leading-relaxed">After-party, wedding or event cleaning. Fast turnaround to restore your venue to pristine condition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-opc-900/30">
+  <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16 items-center">
+    <div class="reveal">
+      <p class="text-opc-500 text-sm tracking-[0.3em] uppercase mb-4">Our Standard</p>
+      <h2 class="font-display clamp-h2 font-bold mb-6">Professionalism You Can See.</h2>
+      <p class="clamp-body text-opc-200 mb-4">Ottawa Pro Cleaners was built on one principle: do it right or don't do it at all. Every surface, every corner, every time.</p>
+      <p class="clamp-body text-opc-400 mb-8">Our team is fully trained, insured, and equipped with commercial-grade tools. We bring the pro standard to every job.</p>
+      <a href="#contact" class="inline-block bg-opc-500 text-white px-8 py-4 font-medium tracking-widest text-sm uppercase hover:bg-opc-400 transition">Get a Free Quote</a>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="aspect-[4/5] bg-opc-900 border border-opc-800 flex items-center justify-center">
+        <div class="text-center">
+          <div class="w-24 h-24 bg-opc-600 flex items-center justify-center mx-auto mb-4 font-display text-3xl tracking-widest">OP</div>
+          <p class="text-opc-500 text-sm tracking-wide">Est. Ottawa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-24">
+  <div class="max-w-7xl mx-auto px-5">
+    <p class="text-opc-500 text-sm tracking-[0.3em] uppercase mb-4 reveal">Client Words</p>
+    <h2 class="font-display clamp-h2 font-bold mb-16 reveal reveal-delay-1">What They Say</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 reveal">
+        <div class="flex gap-1 mb-4 text-opc-300">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-opc-200 text-sm leading-relaxed mb-6">"They've been cleaning our office for 2 years. Always professional, always thorough. Our clients always comment on how clean our space is."</p>
+        <p class="text-opc-500 text-xs tracking-wider uppercase">James P.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 reveal reveal-delay-1">
+        <div class="flex gap-1 mb-4 text-opc-300">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-opc-200 text-sm leading-relaxed mb-6">"The pressure washing transformed our storefront. Years of dirt gone in one afternoon. Highly recommend their commercial services."</p>
+        <p class="text-opc-500 text-xs tracking-wider uppercase">Maria G.</p>
+      </div>
+      <div class="bg-opc-900/50 border border-opc-800/50 p-8 reveal reveal-delay-2">
+        <div class="flex gap-1 mb-4 text-opc-300">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-opc-200 text-sm leading-relaxed mb-6">"Ottawa Pro handled our post-renovation cleanup perfectly. Construction dust everywhere and they made it look brand new. Worth every penny."</p>
+        <p class="text-opc-500 text-xs tracking-wider uppercase">David K.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / QUOTE FORM -->
+<section id="contact" class="py-24 bg-opc-900/30">
+  <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16">
+    <div class="reveal">
+      <p class="text-opc-500 text-sm tracking-[0.3em] uppercase mb-4">Get in Touch</p>
+      <h2 class="font-display clamp-h2 font-bold mb-6">Request a Free Quote</h2>
+      <p class="clamp-body text-opc-200 mb-10">Tell us about your space and cleaning needs. We'll provide a detailed, no-obligation estimate.</p>
+      <div class="space-y-4">
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 bg-opc-800/50 flex items-center justify-center text-opc-400 text-sm">EM</div>
+          <div>
+            <p class="text-opc-200 text-sm">info@ottawaprotcleaners.ca</p>
+            <p class="text-opc-500 text-xs">Response within 24 hours</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 bg-opc-800/50 flex items-center justify-center text-opc-400 text-sm">LOC</div>
+          <div>
+            <p class="text-opc-200 text-sm">Ottawa, ON</p>
+            <p class="text-opc-500 text-xs">Serving Ottawa and surrounding areas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <form class="bg-opc-900/50 border border-opc-800/50 p-8 space-y-5">
+        <div class="grid grid-cols-2 gap-4">
+          <input type="text" placeholder="First Name" class="bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition placeholder:text-opc-600">
+          <input type="text" placeholder="Last Name" class="bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition placeholder:text-opc-600">
+        </div>
+        <input type="email" placeholder="Email" class="w-full bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition placeholder:text-opc-600">
+        <input type="tel" placeholder="Phone" class="w-full bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition placeholder:text-opc-600">
+        <select class="w-full bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition text-opc-400">
+          <option value="">Select Service</option>
+          <option>Office Cleaning</option>
+          <option>Retail Cleaning</option>
+          <option>Home Cleaning</option>
+          <option>Window Cleaning</option>
+          <option>Pressure Washing</option>
+          <option>Post-Event Cleanup</option>
+        </select>
+        <textarea rows="3" placeholder="Tell us about your space..." class="w-full bg-opc-950 border border-opc-800 px-4 py-3 text-sm focus:outline-none focus:border-opc-500 transition placeholder:text-opc-600 resize-none"></textarea>
+        <button type="submit" class="w-full bg-opc-500 text-white py-4 font-medium tracking-widest text-sm uppercase hover:bg-opc-400 transition">Request Free Quote</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-12 border-t border-opc-800/50">
+  <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 bg-opc-600 flex items-center justify-center font-display text-xs tracking-widest">OP</div>
+      <span class="text-opc-400 text-sm">Ottawa Pro Cleaners</span>
+    </div>
+    <p class="text-opc-600 text-xs tracking-wide">&copy; 2026 Ottawa Pro Cleaners. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CALL -->
+<div class="sticky-call" id="stickyCall">
+  <a href="#contact" class="flex items-center justify-center gap-3 bg-opc-500 text-white py-4 font-medium tracking-widest text-sm uppercase">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+    Request Quote
+  </a>
+</div>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+const stickyCall = document.getElementById('stickyCall');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) {
+    stickyCall.classList.add('visible');
+  } else {
+    stickyCall.classList.remove('visible');
+  }
+});
+</script>
+
+</body>
+</html>

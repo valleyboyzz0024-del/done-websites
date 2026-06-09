@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hellam Contracting Inc. | Plumbing & Heating | Chilliwack, BC</title>
+  <meta name="description" content="Hellam Contracting Inc. provides expert plumbing and heating services in Chilliwack, BC. Licensed, bonded, and 5-star rated. Call (604) 991-2235." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: { DEFAULT: '#005fa3', dark: '#003d6b', light: '#e6f2fb', accent: '#f97316' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-overlay { background: linear-gradient(135deg, rgba(0,61,107,0.92) 0%, rgba(0,95,163,0.85) 50%, rgba(0,119,200,0.75) 100%); }
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.12); }
+    .service-card { transition: all 0.3s ease; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,95,163,0.15); }
+    .btn-pulse { animation: pulse-glow 2s infinite; }
+    @keyframes pulse-glow { 0%,100%{box-shadow:0 0 0 0 rgba(249,115,22,0.4)} 50%{box-shadow:0 0 0 12px rgba(249,115,22,0)} }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- Navigation -->
+  <nav id="nav" class="fixed w-full z-50 transition-all duration-500 top-0 py-5">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="hellam-logo.png" alt="Hellam Contracting" class="h-14 w-auto drop-shadow-lg" />
+      </a>
+      <div class="hidden md:flex items-center gap-10">
+        <a href="#services" class="text-white/90 hover:text-brand-accent font-medium text-sm tracking-wide uppercase transition-colors">Services</a>
+        <a href="#about" class="text-white/90 hover:text-brand-accent font-medium text-sm tracking-wide uppercase transition-colors">About</a>
+        <a href="#contact" class="text-white/90 hover:text-brand-accent font-medium text-sm tracking-wide uppercase transition-colors">Contact</a>
+        <a href="tel:6049912235" class="bg-brand-accent hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-bold text-sm transition-all btn-pulse flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          (604) 991-2235
+        </a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-white"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-brand-dark/95 backdrop-blur-xl border-t border-white/10">
+      <div class="px-6 py-4 flex flex-col gap-4">
+        <a href="#services" class="text-white/90 py-2">Services</a>
+        <a href="#about" class="text-white/90 py-2">About</a>
+        <a href="#contact" class="text-white/90 py-2">Contact</a>
+        <a href="tel:6049912235" class="bg-brand-accent text-white px-4 py-3 rounded-lg font-bold text-center">(604) 991-2235</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center">
+    <div class="absolute inset-0">
+      <img src="hellam-hero.jpg" alt="Hellam Contracting Service Van" class="w-full h-full object-cover" />
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 py-32 w-full">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 glass text-white px-5 py-2.5 rounded-full text-sm font-semibold mb-8">
+          <svg class="w-5 h-5 text-yellow-400 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          5.0 Star Rating — Trusted Since 2014
+        </div>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black text-white leading-[1.05] mb-8">
+          Plumbing &<br />Heating <span class="text-brand-accent">Experts</span>
+        </h1>
+        <p class="text-xl text-blue-100 leading-relaxed mb-10 max-w-xl">Licensed, bonded, and proudly serving Chilliwack and the Fraser Valley. From emergency repairs to new installations — we treat every home like it's our own.</p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="tel:6049912235" class="bg-brand-accent hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all btn-pulse flex items-center justify-center gap-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Call (604) 991-2235
+          </a>
+          <a href="#services" class="border-2 border-white/40 hover:border-white text-white px-8 py-4 rounded-xl font-bold text-lg transition-all text-center">Our Services</a>
+        </div>
+        <div class="mt-12 flex flex-wrap gap-8 text-blue-200 text-sm font-medium">
+          <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> Licensed & Bonded</span>
+          <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> 24/7 Emergency</span>
+          <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg> Chilliwack, BC</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="text-brand font-bold text-sm tracking-widest uppercase">What We Do</span>
+        <h2 class="text-4xl sm:text-5xl font-black text-gray-900 mt-3 mb-4">Our Services</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">Complete plumbing and heating solutions for residential and commercial properties throughout the Fraser Valley.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">General Plumbing</h3>
+          <p class="text-gray-600 leading-relaxed">From leaky faucets to pipe replacements, we handle all general plumbing repairs and installations with precision.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Gas Fitting</h3>
+          <p class="text-gray-600 leading-relaxed">Licensed gas fitting services for water heaters, stoves, fireplaces, and outdoor BBQ lines. Safety certified.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Backflow Prevention</h3>
+          <p class="text-gray-600 leading-relaxed">Installation, testing, and certification of backflow prevention devices to protect your water supply.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Backwater Valves</h3>
+          <p class="text-gray-600 leading-relaxed">Protect your basement from sewage backup with professional backwater valve installation.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Water Heaters</h3>
+          <p class="text-gray-600 leading-relaxed">Repair and installation of tank and tankless water heaters. Hot water when you need it.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.065-2.572c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Bathroom Renovations</h3>
+          <p class="text-gray-600 leading-relaxed">Full bathroom plumbing for renovations including fixture installation, rough-ins, and finishing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section id="about" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <span class="text-brand font-bold text-sm tracking-widest uppercase">Why Hellam?</span>
+          <h2 class="text-4xl sm:text-5xl font-black text-gray-900 mt-3 mb-6">Chilliwack's Trusted Plumbing Partner</h2>
+          <p class="text-gray-600 text-lg leading-relaxed mb-8">With a perfect 5.0 rating and years of hands-on experience, Dave Hellam and the team are committed to quality workmanship and honest service. We treat every home like it's our own.</p>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4"><div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><span class="text-gray-700 text-lg">Fully licensed and bonded plumbing contractor</span></div>
+            <div class="flex items-start gap-4"><div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><span class="text-gray-700 text-lg">Emergency services available</span></div>
+            <div class="flex items-start gap-4"><div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><span class="text-gray-700 text-lg">Upfront, transparent pricing</span></div>
+            <div class="flex items-start gap-4"><div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><span class="text-gray-700 text-lg">Clean, respectful service</span></div>
+            <div class="flex items-start gap-4"><div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><span class="text-gray-700 text-lg">Serving Chilliwack and the Fraser Valley</span></div>
+          </div>
+        </div>
+        <div class="bg-brand-light rounded-3xl p-10 border border-brand/10">
+          <div class="text-center mb-8">
+            <img src="hellam-logo.png" alt="Hellam Contracting" class="h-20 mx-auto mb-4" />
+            <h3 class="text-2xl font-bold text-gray-900">Get a Free Quote</h3>
+            <p class="text-gray-500 mt-2">Call or text us for fast, friendly service</p>
+          </div>
+          <a href="tel:6049912235" class="block w-full bg-brand hover:bg-brand-dark text-white text-center py-5 rounded-xl font-bold text-xl transition-all mb-6">(604) 991-2235</a>
+          <div class="text-center text-gray-500 space-y-2 text-sm">
+            <p class="flex items-center justify-center gap-2"><svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg> 48390 Ryder Lake Rd, Chilliwack, BC</p>
+            <p class="flex items-center justify-center gap-2"><svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Mon–Fri: 8AM – 6PM | Emergency Available</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-24 bg-brand-dark text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl sm:text-5xl font-black mb-8">About Hellam Contracting Inc.</h2>
+      <p class="text-blue-100 text-lg leading-relaxed mb-6">Founded by Dave Hellam, Hellam Contracting Inc. has built a reputation as one of Chilliwack's most trusted plumbing and heating contractors. Based in the Ryder Lake area, we bring small-town values — honesty, hard work, and respect — to every job site.</p>
+      <p class="text-blue-100 text-lg leading-relaxed">Whether it's a midnight emergency pipe repair or a planned bathroom renovation, our team arrives on time, communicates clearly, and leaves your space cleaner than we found it. We're not just plumbers — we're your neighbors.</p>
+    </div>
+  </section>
+
+  <!-- Contact / Service Area -->
+  <section id="contact" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <div>
+          <span class="text-brand font-bold text-sm tracking-widest uppercase">Get In Touch</span>
+          <h2 class="text-4xl sm:text-5xl font-black text-gray-900 mt-3 mb-8">Contact Us</h2>
+          <p class="text-gray-600 text-lg leading-relaxed mb-10">Ready to solve your plumbing or heating problem? Call us directly for the fastest response. We serve Chilliwack, Ryder Lake, and the entire Fraser Valley region.</p>
+          <div class="space-y-8">
+            <div class="flex items-start gap-5">
+              <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+              <div><p class="font-bold text-lg text-gray-900">Phone</p><a href="tel:6049912235" class="text-brand hover:text-brand-dark text-xl font-semibold transition-colors">(604) 991-2235</a></div>
+            </div>
+            <div class="flex items-start gap-5">
+              <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg></div>
+              <div><p class="font-bold text-lg text-gray-900">Address</p><p class="text-gray-600">48390 Ryder Lake Rd<br/>Chilliwack, BC V4Z 1E3</p></div>
+            </div>
+            <div class="flex items-start gap-5">
+              <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+              <div><p class="font-bold text-lg text-gray-900">Hours</p><p class="text-gray-600">Monday – Friday: 8:00 AM – 6:00 PM<br/>Emergency Service Available</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-3xl p-10 border border-gray-100 shadow-lg">
+          <h3 class="text-2xl font-bold text-gray-900 mb-2">Service Area</h3>
+          <p class="text-gray-500 mb-8">We proudly serve homeowners and businesses throughout:</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Chilliwack</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Ryder Lake</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Sardis</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Rosedale</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Cultus Lake</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Abbotsford</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Hope</span></div>
+            <div class="flex items-center gap-3 bg-gray-50 px-4 py-3 rounded-xl"><svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span class="font-medium text-gray-700">Yarrow</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#002844] text-white py-14">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-4">
+        <img src="hellam-logo.png" alt="Hellam Contracting" class="h-12 w-auto" />
+        <div>
+          <p class="font-bold text-lg">Hellam Contracting Inc.</p>
+          <p class="text-sm text-gray-400">Licensed Plumbing Contractor • Chilliwack, BC</p>
+        </div>
+      </div>
+      <div class="text-center md:text-right text-sm text-gray-400">
+        <p>© <span id="year"></span> Hellam Contracting Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const nav = document.getElementById('nav');
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) { nav.classList.add('bg-brand-dark/95', 'backdrop-blur-lg', 'shadow-lg', 'py-3'); nav.classList.remove('py-5'); }
+      else { nav.classList.remove('bg-brand-dark/95', 'backdrop-blur-lg', 'shadow-lg', 'py-3'); nav.classList.add('py-5'); }
+    });
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>

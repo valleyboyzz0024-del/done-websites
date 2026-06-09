@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benson Electric | 24-Hour Emergency Electrician — Kaleden, BC</title>
+    <meta name="description" content="24-hour emergency electrician serving Kaleden, Penticton, Okanagan, Summerland & Naramata. Licensed, insured, 15+ years experience. Call 250-487-3431.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            200: '#fef08a',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                            800: '#854d0e',
+                            900: '#713f12',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#111111',
+                            700: '#1a1a1a',
+                            600: '#222222',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { scroll-behavior: smooth; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .sticky-call { position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; transform: translateY(100%); transition: transform 0.3s ease; }
+        .sticky-call.show { transform: translateY(0); }
+        @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.4); } 50% { box-shadow: 0 0 20px 10px rgba(234, 179, 8, 0.15); } }
+        .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        .float { animation: float 3s ease-in-out infinite; }
+        .gradient-text { background: linear-gradient(135deg, #facc15 0%, #fde047 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        input:focus, textarea:focus { outline: 2px solid #eab308; outline-offset: 2px; }
+        .star { color: #eab308; }
+    </style>
+</head>
+<body class="bg-dark-900 text-white font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-40 bg-dark-900/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center font-display font-bold text-dark-900 text-sm tracking-tight group-hover:scale-105 transition-transform">BE</div>
+                <span class="font-display font-semibold text-lg tracking-tight hidden sm:block">Benson Electric</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/70">
+                <a href="#services" class="hover:text-white transition-colors">Services</a>
+                <a href="#areas" class="hover:text-white transition-colors">Areas</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+            <a href="tel:+12504873431" class="flex items-center gap-2 bg-brand-500 hover:bg-brand-400 text-dark-900 font-semibold text-sm px-4 py-2 rounded-lg transition-all hover:scale-105">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                250-487-3431
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-dark-900 via-dark-800 to-dark-700" style="background-image: url('img-1.jpg'); background-size: cover; background-position: center;"></div>
+        <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 30% 50%, rgba(234,179,8,0.15) 0%, transparent 50%), radial-gradient(circle at 70% 80%, rgba(234,179,8,0.1) 0%, transparent 40%);"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-brand-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+            <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-5 py-2 mb-8">
+                <span class="w-2 h-2 bg-brand-400 rounded-full animate-pulse"></span>
+                <span class="text-brand-300 text-sm font-medium tracking-wide">Available 24/7 — Call Now</span>
+            </div>
+
+            <h1 class="font-display font-bold leading-[0.95] tracking-tight mb-8" style="font-size: clamp(2.75rem, 8vw, 7rem);">
+                24-Hour Emergency<br><span class="gradient-text">Electrician</span><br>Okanagan Valley
+            </h1>
+
+            <p class="text-white/60 text-lg sm:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
+                Licensed electrical contractor serving Kaleden, Penticton, Summerland, and Naramata. When the lights go out, we're on our way.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="tel:+12504873431" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-400 text-dark-900 font-bold text-lg px-8 py-4 rounded-xl transition-all hover:scale-105 pulse-glow">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    Call 250-487-3431
+                </a>
+                <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 text-white font-semibold text-lg px-8 py-4 rounded-xl transition-all">
+                    Request a Quote
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white/30" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="relative bg-dark-800 border-y border-white/5 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+                <div class="text-center reveal">
+                    <div class="font-display font-bold text-4xl sm:text-5xl gradient-text mb-2">15+</div>
+                    <div class="text-white/50 text-sm font-medium uppercase tracking-wider">Years in the Okanagan</div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="font-display font-bold text-4xl sm:text-5xl gradient-text mb-2">3,000+</div>
+                    <div class="text-white/50 text-sm font-medium uppercase tracking-wider">Emergency Calls</div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="font-display font-bold text-4xl sm:text-5xl gradient-text mb-2">4.8</div>
+                    <div class="text-white/50 text-sm font-medium uppercase tracking-wider">Star Rating</div>
+                    <div class="flex justify-center gap-1 mt-2">
+                        <span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span>
+                    </div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="font-display font-bold text-4xl sm:text-5xl gradient-text mb-2">35+</div>
+                    <div class="text-white/50 text-sm font-medium uppercase tracking-wider">Google Reviews</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="relative py-20 sm:py-32 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 sm:mb-20 reveal">
+                <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+                    <span class="text-brand-300 text-xs font-semibold uppercase tracking-widest">Our Services</span>
+                </div>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4" style="font-size: clamp(2rem, 5vw, 3.5rem);">Professional Electrical<br>Services</h2>
+                <p class="text-white/50 text-lg max-w-2xl mx-auto">From emergency repairs to full installations, we handle it all across the Okanagan.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Emergency 24h -->
+                <div class="group relative bg-dark-700 hover:bg-dark-600 border border-white/5 hover:border-brand-500/30 rounded-2xl p-8 transition-all duration-300 reveal">
+                    <div class="w-14 h-14 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-xl flex items-center justify-center mb-6 transition-colors">
+                        <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-xl mb-3">24-Hour Emergency</h3>
+                    <p class="text-white/50 leading-relaxed mb-6">Power outages, electrical fires, downed lines — we respond immediately, day or night, weekends and holidays.</p>
+                    <a href="tel:+12504873431" class="inline-flex items-center gap-2 text-brand-400 font-semibold text-sm group-hover:gap-3 transition-all">
+                        Call Now
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+
+                <!-- Residential -->
+                <div class="group relative bg-dark-700 hover:bg-dark-600 border border-white/5 hover:border-brand-500/30 rounded-2xl p-8 transition-all duration-300 reveal">
+                    <div class="w-14 h-14 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-xl flex items-center justify-center mb-6 transition-colors">
+                        <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-xl mb-3">Residential</h3>
+                    <p class="text-white/50 leading-relaxed mb-6">Wiring, panel upgrades, lighting, outlet installation, and home safety inspections for homeowners.</p>
+                    <a href="tel:+12504873431" class="inline-flex items-center gap-2 text-brand-400 font-semibold text-sm group-hover:gap-3 transition-all">
+                        Get a Quote
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+
+                <!-- Commercial -->
+                <div class="group relative bg-dark-700 hover:bg-dark-600 border border-white/5 hover:border-brand-500/30 rounded-2xl p-8 transition-all duration-300 reveal">
+                    <div class="w-14 h-14 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-xl flex items-center justify-center mb-6 transition-colors">
+                        <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-xl mb-3">Commercial</h3>
+                    <p class="text-white/50 leading-relaxed mb-6">Tenant improvements, code compliance, lighting retrofits, and ongoing maintenance for businesses.</p>
+                    <a href="tel:+12504873431" class="inline-flex items-center gap-2 text-brand-400 font-semibold text-sm group-hover:gap-3 transition-all">
+                        Get a Quote
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative py-20 sm:py-32 bg-dark-800 overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal">
+                    <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+                        <span class="text-brand-300 text-xs font-semibold uppercase tracking-widest">About Us</span>
+                    </div>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight mb-6" style="font-size: clamp(2rem, 5vw, 3.25rem);">Trusted by the<br>Okanagan Community</h2>
+                    <p class="text-white/60 text-lg leading-relaxed mb-8">
+                        Benson Electric has been keeping homes and businesses powered safely across the Okanagan Valley for over 15 years. We're locally owned, fully licensed, and insured — committed to fast, reliable service when you need it most.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 bg-brand-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">Licensed</div>
+                                <div class="text-white/40 text-xs">BC Safety Authority</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 bg-brand-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">Insured</div>
+                                <div class="text-white/40 text-xs">Full Coverage</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 bg-brand-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">Red Seal Certified</div>
+                                <div class="text-white/40 text-xs">Journeyman Electrician</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 bg-brand-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">Locally Owned</div>
+                                <div class="text-white/40 text-xs">Kaleden, BC</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative reveal">
+                    <div class="relative bg-dark-700 border border-white/5 rounded-2xl p-8 sm:p-10">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center font-display font-bold text-dark-900 text-xs">BE</div>
+                            <div>
+                                <div class="font-semibold text-sm">Benson Electric</div>
+                                <div class="text-white/40 text-xs">Est. 2011 — Kaleden, BC</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-1 mb-4">
+                            <span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span><span class="star text-lg">&#9733;</span>
+                        </div>
+                        <p class="text-white/60 text-sm leading-relaxed italic mb-4">"Mike and his team responded within 20 minutes of our late-night call. Professional, fast, and fair pricing. Highly recommend to anyone in the Okanagan."</p>
+                        <div class="text-white/40 text-xs">— Verified Google Review</div>
+                    </div>
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-brand-500/10 rounded-full blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section id="areas" class="relative py-20 sm:py-32 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 sm:mb-20 reveal">
+                <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+                    <span class="text-brand-300 text-xs font-semibold uppercase tracking-widest">Service Areas</span>
+                </div>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4" style="font-size: clamp(2rem, 5vw, 3.5rem);">Serving the<br>Okanagan Valley</h2>
+                <p class="text-white/50 text-lg max-w-2xl mx-auto">Fast response times across the South Okanagan. We're based in Kaleden and reach every corner of the valley.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 reveal">
+                <div class="bg-dark-700 border border-white/5 hover:border-brand-500/30 rounded-xl p-6 text-center transition-all group hover:bg-dark-600">
+                    <div class="w-10 h-10 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div class="font-display font-semibold text-sm">Kaleden</div>
+                    <div class="text-brand-400 text-xs mt-1">Home Base</div>
+                </div>
+
+                <div class="bg-dark-700 border border-white/5 hover:border-brand-500/30 rounded-xl p-6 text-center transition-all group hover:bg-dark-600">
+                    <div class="w-10 h-10 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div class="font-display font-semibold text-sm">Penticton</div>
+                    <div class="text-white/30 text-xs mt-1">15 min drive</div>
+                </div>
+
+                <div class="bg-dark-700 border border-white/5 hover:border-brand-500/30 rounded-xl p-6 text-center transition-all group hover:bg-dark-600">
+                    <div class="w-10 h-10 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div class="font-display font-semibold text-sm">Summerland</div>
+                    <div class="text-white/30 text-xs mt-1">20 min drive</div>
+                </div>
+
+                <div class="bg-dark-700 border border-white/5 hover:border-brand-500/30 rounded-xl p-6 text-center transition-all group hover:bg-dark-600">
+                    <div class="w-10 h-10 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div class="font-display font-semibold text-sm">Naramata</div>
+                    <div class="text-white/30 text-xs mt-1">25 min drive</div>
+                </div>
+
+                <div class="bg-dark-700 border border-white/5 hover:border-brand-500/30 rounded-xl p-6 text-center transition-all group hover:bg-dark-600">
+                    <div class="w-10 h-10 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div class="font-display font-semibold text-sm">Okanagan Falls</div>
+                    <div class="text-white/30 text-xs mt-1">20 min drive</div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center reveal">
+                <div class="inline-flex items-center gap-2 text-white/40 text-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                    Also serving the wider Okanagan and Similkameen regions
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-20 sm:py-32 bg-dark-800">
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+                <div class="reveal">
+                    <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+                        <span class="text-brand-300 text-xs font-semibold uppercase tracking-widest">Get in Touch</span>
+                    </div>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight mb-6" style="font-size: clamp(2rem, 5vw, 3.25rem);">Need an Electrician?<br>We're Ready.</h2>
+                    <p class="text-white/60 text-lg leading-relaxed mb-10">
+                        Call now for immediate assistance or fill out the form and we'll get back to you within the hour during business hours.
+                    </p>
+
+                    <div class="space-y-6">
+                        <a href="tel:+12504873431" class="flex items-center gap-4 bg-dark-700 hover:bg-dark-600 border border-white/5 hover:border-brand-500/30 rounded-xl p-5 transition-all group">
+                            <div class="w-12 h-12 bg-brand-500/10 group-hover:bg-brand-500/20 rounded-lg flex items-center justify-center flex-shrink-0 transition-colors">
+                                <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">250-487-3431</div>
+                                <div class="text-white/40 text-xs">24/7 Emergency Line</div>
+                            </div>
+                            <svg class="w-5 h-5 text-white/20 group-hover:text-brand-400 ml-auto transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+
+                        <div class="flex items-center gap-4 bg-dark-700 border border-white/5 rounded-xl p-5">
+                            <div class="w-12 h-12 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-sm">1664 White Lake Rd</div>
+                                <div class="text-white/40 text-xs">Kaleden, BC V0H 1K0</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <form class="bg-dark-700 border border-white/5 rounded-2xl p-8 sm:p-10 space-y-6">
+                        <div class="font-display font-semibold text-lg mb-2">Request a Quote</div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-white/50 text-sm font-medium mb-2">Name</label>
+                                <input type="text" id="name" name="name" required class="w-full bg-dark-800 border border-white/10 rounded-lg px-4 py-3 text-white text-sm placeholder-white/30 focus:border-brand-500 transition-colors" placeholder="Your name">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-white/50 text-sm font-medium mb-2">Phone</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full bg-dark-800 border border-white/10 rounded-lg px-4 py-3 text-white text-sm placeholder-white/30 focus:border-brand-500 transition-colors" placeholder="250-000-0000">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-white/50 text-sm font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full bg-dark-800 border border-white/10 rounded-lg px-4 py-3 text-white text-sm placeholder-white/30 focus:border-brand-500 transition-colors" placeholder="you@example.com">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-white/50 text-sm font-medium mb-2">Service Needed</label>
+                            <select id="service" name="service" required class="w-full bg-dark-800 border border-white/10 rounded-lg px-4 py-3 text-white text-sm focus:border-brand-500 transition-colors appearance-none">
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="emergency">24h Emergency</option>
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="inspection">Safety Inspection</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-white/50 text-sm font-medium mb-2">Details</label>
+                            <textarea id="message" name="message" rows="4" class="w-full bg-dark-800 border border-white/10 rounded-lg px-4 py-3 text-white text-sm placeholder-white/30 focus:border-brand-500 transition-colors resize-none" placeholder="Describe your electrical issue..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-500 hover:bg-brand-400 text-dark-900 font-bold text-sm px-6 py-4 rounded-xl transition-all hover:scale-[1.02]">
+                            Send Request
+                        </button>
+                        <p class="text-white/30 text-xs text-center">We respond within 1 hour during business hours.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 border-t border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-3 gap-8 mb-10">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 bg-brand-500 rounded-md flex items-center justify-center font-display font-bold text-dark-900 text-[10px]">BE</div>
+                        <span class="font-display font-semibold">Benson Electric</span>
+                    </div>
+                    <p class="text-white/40 text-sm leading-relaxed">24-hour emergency electrical service for the Okanagan Valley.</p>
+                </div>
+                <div>
+                    <div class="font-semibold text-sm mb-4">Quick Links</div>
+                    <div class="space-y-2">
+                        <a href="#services" class="block text-white/40 hover:text-white text-sm transition-colors">Services</a>
+                        <a href="#about" class="block text-white/40 hover:text-white text-sm transition-colors">About</a>
+                        <a href="#areas" class="block text-white/40 hover:text-white text-sm transition-colors">Service Areas</a>
+                        <a href="#contact" class="block text-white/40 hover:text-white text-sm transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-semibold text-sm mb-4">Contact</div>
+                    <div class="space-y-2 text-white/40 text-sm">
+                        <a href="tel:+12504873431" class="block hover:text-white transition-colors">250-487-3431</a>
+                        <div>1664 White Lake Rd</div>
+                        <div>Kaleden, BC V0H 1K0</div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-white/30 text-xs">&copy; 2026 Benson Electric. All rights reserved.</div>
+                <div class="text-white/30 text-xs">Licensed & Insured — BC Safety Authority</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Call Bar -->
+    <div class="sticky-call md:hidden" id="stickyCall">
+        <a href="tel:+12504873431" class="flex items-center justify-center gap-3 bg-brand-500 text-dark-900 font-bold py-4 px-6">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            Call 250-487-3431 — 24/7 Emergency
+        </a>
+    </div>
+
+    <script>
+        // Scroll reveal
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        reveals.forEach(el => observer.observe(el));
+
+        // Sticky call bar
+        const stickyCall = document.getElementById('stickyCall');
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 600) {
+                stickyCall.classList.add('show');
+            } else {
+                stickyCall.classList.remove('show');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+
+</body>
+</html>

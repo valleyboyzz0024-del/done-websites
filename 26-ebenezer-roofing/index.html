@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ebenezer Roofing — Family-Run Roofing | Calgary & Surrounding Areas</title>
+  <meta name="description" content="Family-run roofing company in Calgary, AB. Residential roofing, repairs, and inspections. Serving Calgary, Airdrie, Cochrane, Okotoks & High River. Call 403-829-4970.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slate: { 950: '#0a1628' },
+            brand: { DEFAULT: '#b45309', light: '#d97706', dark: '#92400e' },
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['DM Sans', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; }
+    .font-display { font-family: 'Playfair Display', serif; }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    .hero-bg {
+      background:
+        linear-gradient(135deg, rgba(15,23,42,0.88) 0%, rgba(30,41,59,0.82) 50%, rgba(51,65,85,0.85) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(180,83,9,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(217,119,6,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .shingle-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='40' viewBox='0 0 60 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0 L60 20 L30 40 L0 20 Z' fill='none' stroke='rgba(180,83,9,0.06)' stroke-width='1'/%3E%3C/svg%3E");
+      background-size: 60px 40px;
+    }
+
+    .stat-card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .sticky-call {
+      box-shadow: 0 4px 20px rgba(180,83,9,0.4);
+    }
+
+    input:focus, textarea:focus { outline: none; box-shadow: 0 0 0 3px rgba(180,83,9,0.25); }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeInUp 0.8s ease forwards; }
+    .animate-delay-1 { animation-delay: 0.15s; opacity: 0; }
+    .animate-delay-2 { animation-delay: 0.3s; opacity: 0; }
+    .animate-delay-3 { animation-delay: 0.45s; opacity: 0; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <!-- NAVIGATION -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-16 sm:h-20">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand rounded-lg flex items-center justify-center font-display text-white text-lg sm:text-xl font-bold tracking-tight group-hover:bg-brand-light transition-colors">ER</div>
+        <div class="hidden sm:block">
+          <span class="font-display text-white text-lg font-semibold tracking-tight">Ebenezer</span>
+          <span class="block text-brand-light text-[11px] font-medium uppercase tracking-[0.2em] -mt-0.5">Roofing</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white bg-brand hover:bg-brand-light px-5 py-2.5 rounded-lg transition-colors">
+          Get Free Quote
+        </a>
+        <a href="tel:+14038294970" class="flex items-center gap-2 text-white hover:text-brand-light transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span class="text-sm font-semibold">403-829-4970</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-bg shingle-pattern min-h-screen flex items-center pt-16 sm:pt-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 w-full py-20 sm:py-28 lg:py-32 relative z-10">
+      <div class="max-w-3xl">
+        <div class="animate-fade-in">
+          <span class="inline-flex items-center gap-2 text-brand-light text-xs font-semibold uppercase tracking-[0.25em] mb-5">
+            <span class="w-8 h-px bg-brand"></span>
+            Family-Run Since 2009
+          </span>
+        </div>
+        <h1 class="font-display text-white text-[clamp(2.2rem,5.5vw,4.2rem)] leading-[1.1] font-bold mb-6 animate-fade-in animate-delay-1">
+          Family-Run Roofing —<br class="hidden sm:block"> Calgary &amp; Surrounding Areas
+        </h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl mb-10 animate-fade-in animate-delay-2">
+          Trusted residential roofing, repairs, and inspections. Serving Calgary, Airdrie, Cochrane, Okotoks &amp; High River with honest, reliable craftsmanship for over 15 years.
+        </p>
+        <div class="flex flex-wrap gap-4 animate-fade-in animate-delay-3">
+          <a href="#contact" class="inline-flex items-center gap-2.5 bg-brand hover:bg-brand-light text-white font-semibold px-7 py-3.5 rounded-lg transition-all text-sm sm:text-base">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Get Your Free Quote
+          </a>
+          <a href="tel:+14038294970" class="inline-flex items-center gap-2.5 bg-white/10 hover:bg-white/15 text-white font-semibold px-7 py-3.5 rounded-lg transition-all text-sm sm:text-base backdrop-blur-sm border border-white/10">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Call Us Today
+          </a>
+        </div>
+        <div class="mt-12 flex items-center gap-6 text-sm text-slate-400 animate-fade-in animate-delay-3">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span><strong class="text-white">4.6</strong> / 5.0 (30+ reviews)</span>
+          </div>
+          <div class="w-px h-4 bg-slate-700"></div>
+          <span>Licensed &amp; Insured</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STATS -->
+  <section class="bg-slate-950 py-16 sm:py-20 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 reveal">
+        <div class="stat-card rounded-2xl p-6 sm:p-8 text-center">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-brand-light mb-1">15+</div>
+          <div class="text-slate-400 text-sm font-medium">Years Family Service</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 sm:p-8 text-center">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-white mb-1">2,500+</div>
+          <div class="text-slate-400 text-sm font-medium">Homes Served</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 sm:p-8 text-center">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-white mb-1">4.6</div>
+          <div class="text-slate-400 text-sm font-medium">Star Rating</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 sm:p-8 text-center">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-white mb-1">30+</div>
+          <div class="text-slate-400 text-sm font-medium">Happy Reviews</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 sm:py-28 bg-slate-50 shingle-pattern">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14 reveal">
+        <span class="inline-flex items-center gap-2 text-brand text-xs font-semibold uppercase tracking-[0.25em] mb-4">
+          <span class="w-8 h-px bg-brand"></span>
+          What We Do
+          <span class="w-8 h-px bg-brand"></span>
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
+          Our Roofing Services
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">
+          From new installations to emergency repairs, we deliver quality craftsmanship backed by a family name you can trust.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 reveal">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Residential Roofing</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Complete roof installations for homes of every size. We use premium materials and stand behind every project with our family guarantee.</p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 reveal">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Roof Repairs</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Leak detection, shingle replacement, storm damage repair, and maintenance. Fast turnaround so your home stays protected year-round.</p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 reveal">
+          <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Roof Inspections</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Thorough inspections for insurance claims, real estate transactions, or peace of mind. Detailed reports with honest recommendations.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 text-brand text-xs font-semibold uppercase tracking-[0.25em] mb-4">
+            <span class="w-8 h-px bg-brand"></span>
+            Why Choose Us
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-slate-900 mb-6 leading-tight">
+            A Family Name on Every Roof
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
+            We treat every home like our own. As a family-run business, our reputation is built on trust, quality workmanship, and lasting relationships with our neighbours across Calgary.
+          </p>
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-slate-700 text-sm sm:text-base"><strong>Licensed &amp; Insured</strong> — Full protection and peace of mind for every project</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-slate-700 text-sm sm:text-base"><strong>Free Inspections</strong> — Honest assessments with no pressure and no hidden fees</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-slate-700 text-sm sm:text-base"><strong>Quality Materials</strong> — Only top-grade shingles, underlayment, and flashing</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-slate-700 text-sm sm:text-base"><strong>Warranty Backed</strong> — Manufacturer warranties plus our personal craftsmanship guarantee</span>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="bg-slate-100 rounded-3xl p-8 sm:p-10 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-brand/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+            <div class="relative z-10">
+              <div class="flex items-center gap-1 mb-4">
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <blockquote class="text-slate-800 text-base sm:text-lg font-medium leading-relaxed mb-6">
+                &ldquo;Ebenezer Roofing replaced our entire roof in one day. Professional, clean, and the price was fair. Couldn&rsquo;t be happier with the result.&rdquo;
+              </blockquote>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand/20 flex items-center justify-center text-brand font-bold text-sm">MR</div>
+                <div>
+                  <div class="text-slate-900 font-semibold text-sm">Michael R.</div>
+                  <div class="text-slate-500 text-xs">Calgary Homeowner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 bg-slate-50 rounded-2xl p-6 border border-slate-200">
+            <div class="flex items-center gap-2 mb-3">
+              <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span class="font-semibold text-slate-900 text-sm">Service Areas</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-white border border-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-full">Calgary</span>
+              <span class="bg-white border border-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-full">Airdrie</span>
+              <span class="bg-white border border-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-full">Cochrane</span>
+              <span class="bg-white border border-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-full">Okotoks</span>
+              <span class="bg-white border border-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-full">High River</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="contact" class="py-20 sm:py-28 bg-slate-950 shingle-pattern relative">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 text-brand-light text-xs font-semibold uppercase tracking-[0.25em] mb-4">
+            <span class="w-8 h-px bg-brand"></span>
+            Free Quote
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Get Your Free<br>Roofing Quote
+          </h2>
+          <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-10">
+            Tell us about your project and we&rsquo;ll get back to you with a free, no-obligation estimate. Most quotes are returned within 24 hours.
+          </p>
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-brand/15 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wider font-medium">Call Us</div>
+                <a href="tel:+14038294970" class="text-white font-semibold hover:text-brand-light transition-colors">403-829-4970</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-brand/15 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wider font-medium">Alternate</div>
+                <a href="tel:+14039985321" class="text-white font-semibold hover:text-brand-light transition-colors">403-998-5321</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-brand/15 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wider font-medium">Address</div>
+                <span class="text-white font-semibold">138-23 Millrise Dr SW, Calgary, AB T2Y 3V1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <form class="bg-white rounded-3xl p-7 sm:p-10 shadow-2xl" onsubmit="handleSubmit(event)">
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-6">Request a Free Quote</h3>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Full Name</label>
+                <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand transition-colors" placeholder="John Smith">
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Phone</label>
+                  <input type="tel" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand transition-colors" placeholder="403-000-0000">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Email</label>
+                  <input type="email" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand transition-colors" placeholder="you@email.com">
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Address / Area</label>
+                <input type="text" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand transition-colors" placeholder="Property address or neighbourhood">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Service Needed</label>
+                <select class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 focus:border-brand transition-colors appearance-none" style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2394a3b8' d='M6 8L1 3h10z'/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; background-position: right 1rem center;">
+                  <option>Residential Roofing</option>
+                  <option>Roof Repair</option>
+                  <option>Roof Inspection</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Message</label>
+                <textarea rows="3" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand transition-colors resize-none" placeholder="Tell us about your roofing project..."></textarea>
+              </div>
+              <button type="submit" class="w-full bg-brand hover:bg-brand-light text-white font-semibold py-3.5 rounded-xl transition-colors text-sm sm:text-base">
+                Send Quote Request
+              </button>
+              <p class="text-slate-400 text-xs text-center">No spam, ever. We&rsquo;ll respond within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-white/5 py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-brand rounded-lg flex items-center justify-center font-display text-white text-lg font-bold">ER</div>
+            <div>
+              <span class="font-display text-white text-lg font-semibold">Ebenezer</span>
+              <span class="block text-brand-light text-[11px] font-medium uppercase tracking-[0.2em] -mt-0.5">Roofing</span>
+            </div>
+          </div>
+          <p class="text-slate-500 text-sm leading-relaxed max-w-xs">Family-run roofing company proudly serving Calgary and surrounding communities for over 15 years.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Services</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#services" class="text-slate-400 hover:text-white text-sm transition-colors">Residential Roofing</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-white text-sm transition-colors">Roof Repairs</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-white text-sm transition-colors">Roof Inspections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Service Areas</h4>
+          <ul class="space-y-2.5">
+            <li><span class="text-slate-400 text-sm">Calgary</span></li>
+            <li><span class="text-slate-400 text-sm">Airdrie</span></li>
+            <li><span class="text-slate-400 text-sm">Cochrane</span></li>
+            <li><span class="text-slate-400 text-sm">Okotoks</span></li>
+            <li><span class="text-slate-400 text-sm">High River</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Contact</h4>
+          <ul class="space-y-2.5">
+            <li><a href="tel:+14038294970" class="text-slate-400 hover:text-white text-sm transition-colors">403-829-4970</a></li>
+            <li><a href="tel:+14039985321" class="text-slate-400 hover:text-white text-sm transition-colors">403-998-5321</a></li>
+            <li><span class="text-slate-400 text-sm leading-relaxed block">138-23 Millrise Dr SW<br>Calgary, AB T2Y 3V1</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-slate-500 text-xs">&copy; 2026 Ebenezer Roofing. All rights reserved.</p>
+        <p class="text-slate-600 text-xs">Licensed &amp; Insured</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BUTTON -->
+  <a href="tel:+14038294970" class="fixed bottom-5 right-5 z-50 sm:hidden bg-brand hover:bg-brand-light text-white w-14 h-14 rounded-full flex items-center justify-center sticky-call transition-colors" aria-label="Call Ebenezer Roofing">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a1.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+  </a>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Sending...';
+      setTimeout(() => {
+        btn.textContent = 'Quote Request Sent!';
+        btn.classList.add('bg-green-600');
+        e.target.reset();
+        setTimeout(() => {
+          btn.textContent = 'Send Quote Request';
+          btn.classList.remove('bg-green-600');
+        }, 3000);
+      }, 1000);
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

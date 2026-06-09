@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cottage Country Electrical | Muskoka's Trusted Cottage Plumbing & Electrical</title>
+  <meta name="description" content="Serving Muskoka cottage country for 25+ years. Cottage plumbing, water systems, and electrical services. Licensed & insured. Call 249-701-0145.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: { 50:'#f0f7f0', 100:'#dcecdc', 200:'#b8d8b8', 300:'#8cbf8c', 400:'#5fa05f', 500:'#3d7a3d', 600:'#2d5c2d', 700:'#234623', 800:'#1a341a', 900:'#122512' },
+            lake: { 50:'#f0f7fb', 100:'#dbeef6', 200:'#b8dded', 300:'#7cc3dc', 400:'#3da3c7', 500:'#2488ab', 600:'#1d6d8e', 700:'#195772', 800:'#174a5f', 900:'#133d50' },
+            stone: { 50:'#f8f6f4', 100:'#f0ebe5', 200:'#e0d5ca', 300:'#ccbba8', 400:'#b59c82', 500:'#a5856a', 600:'#97725d', 700:'#7e5c4e', 800:'#684d43', 900:'#564139' },
+            cedar: '#2c4a2e',
+            bark: '#3d2b1f',
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Source Sans 3', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.15s; }
+    .reveal-delay-2 { transition-delay: 0.3s; }
+    .reveal-delay-3 { transition-delay: 0.45s; }
+    @keyframes subtleFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .float-anim { animation: subtleFloat 4s ease-in-out infinite; }
+    .hero-bg {
+      background:
+        linear-gradient(135deg, rgba(18,37,18,0.82) 0%, rgba(44,74,46,0.72) 50%, rgba(29,109,142,0.65) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .lake-shine { background: linear-gradient(135deg, #dbeef6 0%, #7cc3dc 50%, #2488ab 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sticky-call { animation: subtleFloat 3s ease-in-out infinite; }
+    @media (max-width: 639px) {
+      .hero-title { font-size: clamp(1.75rem, 6vw, 2.5rem) !important; }
+    }
+  </style>
+</head>
+<body class="font-body text-stone-800 bg-stone-50 antialiased">
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 bg-cedar rounded-lg flex items-center justify-center shadow-md group-hover:shadow-lg transition-shadow">
+            <span class="font-display text-white text-lg sm:text-xl font-bold tracking-tight">CC</span>
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-display text-cedar text-lg font-semibold leading-tight block">Cottage Country</span>
+            <span class="text-stone-500 text-xs font-medium tracking-wider uppercase">Electrical & Plumbing</span>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-sm font-medium text-stone-600 hover:text-cedar transition-colors">Services</a>
+          <a href="#about" class="text-sm font-medium text-stone-600 hover:text-cedar transition-colors">About</a>
+          <a href="#areas" class="text-sm font-medium text-stone-600 hover:text-cedar transition-colors">Service Areas</a>
+          <a href="#reviews" class="text-sm font-medium text-stone-600 hover:text-cedar transition-colors">Reviews</a>
+          <a href="#contact" class="inline-flex items-center gap-2 bg-cedar text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-forest-700 transition-colors shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            249-701-0145
+          </a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-700" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100 shadow-lg">
+      <div class="px-4 py-4 space-y-2">
+        <a href="#services" class="block py-2.5 text-stone-700 font-medium hover:text-cedar transition-colors">Services</a>
+        <a href="#about" class="block py-2.5 text-stone-700 font-medium hover:text-cedar transition-colors">About</a>
+        <a href="#areas" class="block py-2.5 text-stone-700 font-medium hover:text-cedar transition-colors">Service Areas</a>
+        <a href="#reviews" class="block py-2.5 text-stone-700 font-medium hover:text-cedar transition-colors">Reviews</a>
+        <a href="tel:2497010145" class="flex items-center justify-center gap-2 bg-cedar text-white px-5 py-3 rounded-lg font-semibold mt-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          Call 249-701-0145
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="img-2.jpg" alt="Muskoka cottage lake view" class="w-full h-full object-cover" loading="eager">
+      <div class="hero-bg absolute inset-0"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 sm:py-40">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white/90 px-4 py-2 rounded-full text-sm font-medium mb-6 border border-white/10">
+          <svg class="w-4 h-4 text-green-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Licensed &amp; Insured &bull; Serving Muskoka Since 1999
+        </div>
+        <h1 class="hero-title font-display text-white text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          Muskoka's Trusted<br>Cottage <span class="lake-shine">Plumbing</span><br>&amp; Electrical
+        </h1>
+        <p class="text-white/80 text-lg sm:text-xl font-light leading-relaxed mb-8 max-w-lg">
+          From cottage water systems to shoreline wiring — reliable service for the properties that matter most to you.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="tel:2497010145" class="inline-flex items-center justify-center gap-2 bg-cedar text-white px-7 py-4 rounded-xl text-base font-semibold hover:bg-forest-700 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            249-701-0145
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-white/15 backdrop-blur-sm text-white border border-white/20 px-7 py-4 rounded-xl text-base font-semibold hover:bg-white/25 transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Get a Free Quote
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center text-white/50">
+      <span class="text-xs font-medium tracking-widest uppercase mb-2">Scroll</span>
+      <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="bg-white border-b border-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="reveal">
+          <div class="font-display text-cedar text-3xl sm:text-4xl font-bold mb-1">25+</div>
+          <div class="text-stone-500 text-sm font-medium">Years in Muskoka</div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="font-display text-cedar text-3xl sm:text-4xl font-bold mb-1">5,000+</div>
+          <div class="text-stone-500 text-sm font-medium">Cottage Calls Completed</div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="font-display text-cedar text-3xl sm:text-4xl font-bold mb-1">4.7</div>
+          <div class="text-stone-500 text-sm font-medium">Star Rating</div>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <div class="font-display text-cedar text-3xl sm:text-4xl font-bold mb-1">35+</div>
+          <div class="text-stone-500 text-sm font-medium">Five-Star Reviews</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 sm:py-28 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="inline-block text-cedar font-semibold text-sm tracking-widest uppercase mb-3">What We Do</span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-cedar mb-4">Complete Cottage<br>Plumbing &amp; Electrical</h2>
+        <p class="text-stone-500 text-lg max-w-2xl mx-auto">From seasonal maintenance to emergency repairs, we keep your cottage running smoothly through every season.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Cottage Plumbing -->
+        <div class="reveal bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="img-3.jpg" alt="Cottage plumbing service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-cedar/60 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm text-cedar px-3 py-1 rounded-full text-xs font-semibold">Most Popular</div>
+          </div>
+          <div class="p-6">
+            <div class="w-12 h-12 bg-forest-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-cedar" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold text-cedar mb-2">Cottage Plumbing</h3>
+            <p class="text-stone-500 text-sm leading-relaxed mb-4">Pipe repair, fixture installation, winterization, and summerization. We know cottages inside and out.</p>
+            <ul class="space-y-1.5 text-stone-600 text-sm">
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Leak detection &amp; repair</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Well pump installation</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Seasonal start-up &amp; shutdown</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Water Systems -->
+        <div class="reveal reveal-delay-1 bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="img-4.jpg" alt="Clean water systems" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-lake-700/60 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <div class="w-12 h-12 bg-lake-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-lake-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold text-cedar mb-2">Water Systems</h3>
+            <p class="text-stone-500 text-sm leading-relaxed mb-4">Filtration, treatment, and purification for crystal-clear cottage water — even from lake and well sources.</p>
+            <ul class="space-y-1.5 text-stone-600 text-sm">
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Water filtration systems</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>UV sterilization</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Lake &amp; well water treatment</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Electrical -->
+        <div class="reveal reveal-delay-2 bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="img-5.jpg" alt="Cottage electrical service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <div class="w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold text-cedar mb-2">Electrical</h3>
+            <p class="text-stone-500 text-sm leading-relaxed mb-4">Panel upgrades, shoreline wiring, generator installs, and lighting. Safe, code-compliant cottage electrical.</p>
+            <ul class="space-y-1.5 text-stone-600 text-sm">
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Panel upgrades</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Generator installation</li>
+              <li class="flex items-center gap-2"><svg class="w-4 h-4 text-lake-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Shoreline &amp; dock wiring</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / WHY US -->
+  <section id="about" class="py-20 sm:py-28 bg-cedar relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <img src="img-6.jpg" alt="" class="w-full h-full object-cover" aria-hidden="true">
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <span class="inline-block text-lake-200 font-semibold text-sm tracking-widest uppercase mb-3">Why Cottage Country</span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">We Understand<br>Muskoka Properties</h2>
+          <p class="text-white/70 text-lg leading-relaxed mb-8">
+            Cottage country is different. Seasonal water lines freeze. Wells run dry in August. Electrical panels corrode in the humid summer air. We've spent 25 years solving the problems that only exist at the cottage.
+          </p>
+          <div class="grid grid-cols-2 gap-6 mb-8">
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+              <svg class="w-8 h-8 text-lake-200 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              <div class="text-white font-semibold text-sm">Licensed &amp; Insured</div>
+              <div class="text-white/50 text-xs">Full coverage for your peace of mind</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+              <svg class="w-8 h-8 text-lake-200 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <div class="text-white font-semibold text-sm">Year-Round Service</div>
+              <div class="text-white/50 text-xs">Emergency calls 7 days a week</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+              <svg class="w-8 h-8 text-lake-200 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <div class="text-white font-semibold text-sm">Local Knowledge</div>
+              <div class="text-white/50 text-xs">We know the Muskoka terrain</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+              <svg class="w-8 h-8 text-lake-200 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+              <div class="text-white font-semibold text-sm">Transparent Pricing</div>
+              <div class="text-white/50 text-xs">Upfront quotes, no surprises</div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 relative">
+          <div class="rounded-2xl overflow-hidden shadow-2xl">
+            <img src="img-7.jpg" alt="Muskoka cottage exterior" class="w-full h-96 object-cover">
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-xl p-5 shadow-xl max-w-xs">
+            <div class="flex items-center gap-1 text-amber-400 mb-1">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-stone-700 text-sm font-medium">"They saved our cottage weekend. Pump failed Friday night, fixed by Saturday morning."</p>
+            <p class="text-stone-400 text-xs mt-1">- The Morrison Family, Lake of Bays</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas" class="py-20 sm:py-28 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal order-2 lg:order-1 relative">
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img src="img-8.jpg" alt="Muskoka lakes and forests" class="w-full h-80 object-cover">
+          </div>
+          <div class="absolute -top-4 -right-4 bg-lake-500 text-white rounded-xl p-4 shadow-xl text-center float-anim">
+            <div class="text-2xl font-bold">100km</div>
+            <div class="text-xs text-lake-100">Service Radius</div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 order-1 lg:order-2">
+          <span class="inline-block text-cedar font-semibold text-sm tracking-widest uppercase mb-3">Where We Work</span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-cedar mb-6">Serving the Heart<br>of Cottage Country</h2>
+          <p class="text-stone-500 text-lg leading-relaxed mb-8">
+            Based in Parry Sound, we travel throughout the Muskoka region to keep your cottage in peak condition. If your property is within 100km of our shop, we can help.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Parry Sound</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Bracebridge</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Huntsville</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Gravenhurst</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Lake of Bays</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Dorset</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Port Severn</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+              <div class="w-2 h-2 bg-lake-400 rounded-full"></div>
+              <span class="font-medium text-stone-700">Muskoka Lakes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="inline-block text-cedar font-semibold text-sm tracking-widest uppercase mb-3">Testimonials</span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-cedar mb-4">What Cottage Owners Say</h2>
+        <p class="text-stone-500 text-lg max-w-2xl mx-auto">Trusted by hundreds of cottage owners across the Muskoka region.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="reveal bg-stone-50 rounded-2xl p-6 border border-stone-100">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-stone-600 leading-relaxed mb-4">"Our well pump died on a Friday evening. They had someone out first thing Saturday morning. Cottage saved, weekend saved. These folks understand that timing matters at the cottage."</p>
+          <div class="flex items-center gap-3 pt-4 border-t border-stone-100">
+            <div class="w-10 h-10 bg-cedar rounded-full flex items-center justify-center text-white font-semibold text-sm">JM</div>
+            <div>
+              <div class="font-semibold text-stone-700 text-sm">James McAllister</div>
+              <div class="text-stone-400 text-xs">Cottage Owner, Rosseau Lake</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1 bg-stone-50 rounded-2xl p-6 border border-stone-100">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-stone-600 leading-relaxed mb-4">"They installed a full water filtration system at our cottage. The water was brown before — now it's crystal clear. Professional, clean work. Highly recommend for any Muskoka cottage."</p>
+          <div class="flex items-center gap-3 pt-4 border-t border-stone-100">
+            <div class="w-10 h-10 bg-lake-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">SL</div>
+            <div>
+              <div class="font-semibold text-stone-700 text-sm">Sarah &amp; Len Thompson</div>
+              <div class="text-stone-400 text-xs">Cottage Owners, Lake Muskoka</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2 bg-stone-50 rounded-2xl p-6 border border-stone-100">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-stone-600 leading-relaxed mb-4">"Upgraded our 30-year-old panel before the cottage inspection. They handled everything — permits, inspection, the works. Honest pricing and great communication throughout."</p>
+          <div class="flex items-center gap-3 pt-4 border-t border-stone-100">
+            <div class="w-10 h-10 bg-stone-600 rounded-full flex items-center justify-center text-white font-semibold text-sm">RP</div>
+            <div>
+              <div class="font-semibold text-stone-700 text-sm">Robert &amp; Pam Chen</div>
+              <div class="text-stone-400 text-xs">Cottage Owners, Dwight</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA QUOTE FORM -->
+  <section id="contact" class="py-20 sm:py-28 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <div class="reveal">
+          <span class="inline-block text-cedar font-semibold text-sm tracking-widest uppercase mb-3">Get In Touch</span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-cedar mb-6">Request a<br>Free Quote</h2>
+          <p class="text-stone-500 text-lg leading-relaxed mb-8">
+            Tell us about your cottage project and we will get back to you within 24 hours with an estimate. No obligation, no pressure — just honest advice.
+          </p>
+          <div class="space-y-5">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cedar/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-cedar" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="font-semibold text-stone-700">249-701-0145</div>
+                <div class="text-stone-400 text-sm">Call anytime, 7 days a week</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cedar/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-cedar" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="font-semibold text-stone-700">2 Ansley St, Parry Sound, ON</div>
+                <div class="text-stone-400 text-sm">P2A 1L6</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cedar/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-cedar" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <div class="font-semibold text-stone-700">Emergency? Call Now</div>
+                <div class="text-stone-400 text-sm">24/7 emergency service available</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <form class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-stone-100" onsubmit="event.preventDefault(); document.getElementById('form-success').classList.remove('hidden'); this.reset();">
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label for="name" class="block text-sm font-medium text-stone-600 mb-1.5">Full Name</label>
+                <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors" placeholder="John Smith">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-stone-600 mb-1.5">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors" placeholder="(416) 555-1234">
+              </div>
+            </div>
+            <div class="mb-4">
+              <label for="email" class="block text-sm font-medium text-stone-600 mb-1.5">Email Address</label>
+              <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors" placeholder="john@example.com">
+            </div>
+            <div class="mb-4">
+              <label for="service" class="block text-sm font-medium text-stone-600 mb-1.5">Service Needed</label>
+              <select id="service" name="service" required class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors bg-white">
+                <option value="">Select a service...</option>
+                <option value="cottage-plumbing">Cottage Plumbing</option>
+                <option value="water-systems">Water Systems</option>
+                <option value="electrical">Electrical</option>
+                <option value="seasonal">Seasonal Maintenance</option>
+                <option value="emergency">Emergency Repair</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label for="location" class="block text-sm font-medium text-stone-600 mb-1.5">Cottage Location / Lake</label>
+              <input type="text" id="location" name="location" class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors" placeholder="e.g., Lake Muskoka, Rosseau Lake...">
+            </div>
+            <div class="mb-6">
+              <label for="message" class="block text-sm font-medium text-stone-600 mb-1.5">Tell Us About the Job</label>
+              <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-stone-200 text-stone-700 text-sm focus:outline-none focus:ring-2 focus:ring-cedar/30 focus:border-cedar transition-colors resize-none" placeholder="Describe the issue or project..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-cedar text-white py-3.5 rounded-xl font-semibold hover:bg-forest-700 transition-colors shadow-sm hover:shadow-md">
+              Send Quote Request
+            </button>
+            <p id="form-success" class="hidden mt-3 text-center text-forest-500 font-medium text-sm">Thank you! We will be in touch within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-cedar text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white/15 rounded-lg flex items-center justify-center">
+              <span class="font-display text-white text-lg font-bold">CC</span>
+            </div>
+            <div>
+              <span class="font-display text-white text-lg font-semibold leading-tight block">Cottage Country</span>
+              <span class="text-white/50 text-xs font-medium tracking-wider uppercase">Electrical &amp; Plumbing</span>
+            </div>
+          </div>
+          <p class="text-white/60 text-sm leading-relaxed">Serving Muskoka cottage country since 1999. Licensed, insured, and committed to quality workmanship.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Services</h4>
+          <ul class="space-y-2.5 text-white/60 text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Cottage Plumbing</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Water Systems</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Electrical</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Seasonal Maintenance</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Emergency Repairs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Service Areas</h4>
+          <ul class="space-y-2.5 text-white/60 text-sm">
+            <li><a href="#areas" class="hover:text-white transition-colors">Parry Sound</a></li>
+            <li><a href="#areas" class="hover:text-white transition-colors">Bracebridge</a></li>
+            <li><a href="#areas" class="hover:text-white transition-colors">Huntsville</a></li>
+            <li><a href="#areas" class="hover:text-white transition-colors">Gravenhurst</a></li>
+            <li><a href="#areas" class="hover:text-white transition-colors">Muskoka Lakes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <ul class="space-y-3 text-white/60 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-white/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:2497010145" class="hover:text-white transition-colors">249-701-0145</a>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-white/40 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>2 Ansley St<br>Parry Sound, ON P2A 1L6</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-white/40 text-sm">&copy; 2024 Cottage Country Electrical &amp; Plumbing. All rights reserved.</p>
+        <div class="flex items-center gap-2 text-white/40 text-xs">
+          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Licensed &amp; Insured in Ontario
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CALL BUTTON (MOBILE) -->
+  <a href="tel:2497010145" class="md:hidden fixed bottom-5 right-5 z-50 bg-cedar text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl sticky-call hover:bg-forest-700 transition-colors" aria-label="Call us">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+  </a>
+
+  <!-- NAV SCROLL + MOBILE MENU SCRIPT -->
+  <script>
+    // Navbar background on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-white/95', 'backdrop-blur-sm', 'shadow-sm');
+        navbar.classList.remove('bg-white/0');
+      } else {
+        navbar.classList.remove('bg-white/95', 'backdrop-blur-sm', 'shadow-sm');
+        navbar.classList.add('bg-white/0');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

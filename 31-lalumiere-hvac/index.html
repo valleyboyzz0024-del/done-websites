@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plomberie-chauffage R. Lalumière Inc. — Plus de 30 ans d'excellence en CVC/MCV au Grand Montréal. Services résidentiels, commerciaux et industriels.">
+    <meta name="keywords" content="plomberie, chauffage, CVC, climatisation, Montréal, Laval, Longueuil, chauffage résidentiel, HVAC">
+    <title>Plomberie-chauffage R. Lalumière Inc. | CVC & Chauffage Montréal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rl-blue: #0F4C81;
+            --rl-blue-dark: #0A3357;
+            --rl-orange: #E8722A;
+            --rl-orange-dark: #C45D1D;
+            --rl-gray: #F4F5F7;
+            --rl-gray-dark: #E2E4E8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .rl-heading {
+            font-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+        }
+
+        .rl-subheading {
+            font-size: clamp(1.125rem, 1.5vw + 0.5rem, 1.5rem);
+        }
+
+        .rl-hero-title {
+            font-size: clamp(2.75rem, 6vw + 1rem, 5rem);
+            line-height: 1.02;
+            letter-spacing: -0.03em;
+        }
+
+        .section-spacing {
+            padding-top: clamp(5rem, 8vw, 8rem);
+            padding-bottom: clamp(5rem, 8vw, 8rem);
+        }
+
+        /* Monogram */
+        .rl-monogram {
+            width: 64px;
+            height: 64px;
+            background: var(--rl-orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: white;
+            letter-spacing: -0.05em;
+        }
+
+        .rl-monogram-lg {
+            width: 80px;
+            height: 80px;
+            font-size: 2rem;
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--rl-blue);
+            border-radius: 4px;
+        }
+
+        /* Sticky mobile call */
+        .sticky-call {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1000;
+            width: 56px;
+            height: 56px;
+            background: var(--rl-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(232, 114, 42, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .sticky-call:hover {
+            transform: scale(1.1);
+        }
+
+        @media (min-width: 768px) {
+            .sticky-call {
+                display: none;
+            }
+        }
+
+        /* Service cards */
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(15, 76, 129, 0.15);
+        }
+
+        /* Button hover */
+        .btn-primary {
+            background: var(--rl-orange);
+            color: white;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--rl-orange-dark);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--rl-blue);
+            border: 2px solid var(--rl-blue);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--rl-blue);
+            color: white;
+        }
+
+        /* Star rating */
+        .stars {
+            color: #FBBF24;
+        }
+
+        /* Nav */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--rl-orange);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Form input */
+        .form-input {
+            border: 2px solid #e5e7eb;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--rl-blue);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rl: {
+                            blue: '#0F4C81',
+                            'blue-dark': '#0A3357',
+                            orange: '#E8722A',
+                            'orange-dark': '#C45D1D',
+                            gray: '#F4F5F7',
+                            'gray-dark': '#E2E4E8'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-rl-gray-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="rl-monogram">RL</div>
+                    <span class="font-heading font-bold text-rl-blue text-lg hidden sm:block">Lalumière Inc.</span>
+                </a>
+
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#services" class="nav-link text-gray-700 font-medium">Services</a>
+                    <a href="#apropos" class="nav-link text-gray-700 font-medium">À Propos</a>
+                    <a href="#zones" class="nav-link text-gray-700 font-medium">Zones</a>
+                    <a href="#temoignages" class="nav-link text-gray-700 font-medium">Témoignages</a>
+                    <a href="#contact" class="nav-link text-gray-700 font-medium">Contact</a>
+                </div>
+
+                <a href="tel:4386045674" class="hidden md:flex items-center gap-2 btn-primary px-5 py-2.5 rounded-full font-semibold text-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                    438-604-5674
+                </a>
+
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-rl-blue">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-rl-gray-dark">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#services" class="block py-2 text-gray-700 font-medium">Services</a>
+                <a href="#apropos" class="block py-2 text-gray-700 font-medium">À Propos</a>
+                <a href="#zones" class="block py-2 text-gray-700 font-medium">Zones</a>
+                <a href="#temoignages" class="block py-2 text-gray-700 font-medium">Témoignages</a>
+                <a href="#contact" class="block py-2 text-gray-700 font-medium">Contact</a>
+                <a href="tel:4386045674" class="block btn-primary text-center py-3 rounded-full font-semibold">438-604-5674</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden" style="background: linear-gradient(135deg, rgba(10,25,41,0.88) 0%, rgba(26,58,92,0.82) 50%, rgba(10,25,41,0.9) 100%), url('img-1.jpg'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 right-10 w-96 h-96 rounded-full bg-rl-orange blur-3xl"></div>
+            <div class="absolute bottom-20 left-10 w-80 h-80 rounded-full bg-blue-400 blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                        <span class="stars">★★★★★</span>
+                        <span class="text-white/90 text-sm font-medium">4.7/5 — 38+ avis Google</span>
+                    </div>
+
+                    <h1 class="rl-hero-title text-white mb-6">
+                        30+ Ans d'Excellence<br>
+                        <span class="text-rl-orange">CVC/MCV</span> au Grand Montréal
+                    </h1>
+
+                    <p class="text-xl text-white/80 mb-8 max-w-lg leading-relaxed">
+                        Solutions de chauffage, climatisation et plomberie pour résidences, commerces et industries. Depuis 1993, la confiance des Montréalais.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <a href="tel:4386045674" class="btn-primary px-8 py-4 rounded-full font-bold text-lg inline-flex items-center gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            Appelez maintenant
+                        </a>
+                        <a href="#contact" class="btn-secondary px-8 py-4 rounded-full font-bold text-lg">
+                            Demander un devis gratuit
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hidden lg:flex justify-end reveal">
+                    <div class="relative">
+                        <div class="rl-monogram rl-monogram-lg">RL</div>
+                        <div class="absolute -top-4 -right-4 w-full h-full border-2 border-rl-orange/30 rounded-2xl"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="py-16 bg-rl-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center reveal">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-rl-blue mb-2">30+</div>
+                    <div class="text-gray-600 font-medium">Ans à Montréal</div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-rl-blue mb-2">5 000+</div>
+                    <div class="text-gray-600 font-medium">Systèmes Installés</div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-rl-blue mb-2">4.7</div>
+                    <div class="text-gray-600 font-medium">Étoiles Google</div>
+                </div>
+                <div class="text-center reveal">
+                    <div class="text-4xl md:text-5xl font-heading font-bold text-rl-blue mb-2">24/7</div>
+                    <div class="text-gray-600 font-medium">Urgences</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-spacing bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-rl-orange font-semibold tracking-wider uppercase text-sm">Nos Services</span>
+                <h2 class="rl-heading text-rl-blue mt-3 mb-4">Solutions CVC Complètes</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    De l'installation à la maintenance, nous couvrons tous vos besoins en chauffage, climatisation et plomberie.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-rl-blue/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-rl-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Climatisation</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Installation, réparation et entretien de systèmes de climatisation résidentiels et commerciaux. Confort optimal toute l'année.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Split ductless
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Systèmes centraux
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Thermopompes
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-rl-orange/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-rl-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Chauffage</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Entretien et remplacement de fours, chaudières et systèmes de chauffage. Chauffage efficace pour les hivers montréalais.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Fours à gaz/électrique
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Chaudières
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Planchers chauffants
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Plomberie</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Services de plomberie professionnels pour maisons et immeubles. Installation et réparation de systèmes de drainage.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Tuyauterie
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Drainage
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Chauffe-eau
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-green-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Urgences 24/7</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Service d'urgence disponible 24 heures sur 24, 7 jours sur 7. Intervention rapide pour les situations critiques.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Fuite d'eau
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Panne de chauffage
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Dégât d'eau
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Commercial & Industriel</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Solutions sur mesure pour entreprises, centres d'entrepôt et bâtiments industriels. Performance et fiabilité.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Entretien préventif
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Contrats de service
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Mise à niveau énergétique
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-white p-8 rounded-2xl border border-rl-gray-dark reveal">
+                    <div class="w-14 h-14 bg-amber-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-3">Entretien & Maintenance</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Programmes d'entretien réguliers pour prolonger la durée de vie de vos équipements et optimiser leur performance.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Inspection annuelle
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Nettoyage professionnel
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-rl-orange rounded-full"></span>
+                            Rapports détaillés
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="section-spacing bg-rl-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <span class="text-rl-orange font-semibold tracking-wider uppercase text-sm">À Propos</span>
+                    <h2 class="rl-heading text-rl-blue mt-3 mb-6">La Confiance<br>depuis 1993</h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        Fondée il y a plus de 30 ans, Plomberie-chauffage R. Lalumière Inc. s'est imposée comme un leader dans le domaine CVC/MCV au Québec. Notre engagement envers l'excellence et la satisfaction client nous a valu la confiance de milliers de familles et d'entreprises montréalaises.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Équipe de techniciens certifiés, équipements de pointe et service client irréprochable — voilà ce qui nous distingue.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-rl-blue">Licencié</div>
+                                <div class="text-sm text-gray-500">CQB, CCQ</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-rl-blue">Assuré</div>
+                                <div class="text-sm text-gray-500">RC complète</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-rl-blue">Certifié</div>
+                                <div class="text-sm text-gray-500">Techniciens qualifiés</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-rl-blue">Garantie</div>
+                                <div class="text-sm text-gray-500">Travaux garantis</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <div class="relative">
+                        <div class="bg-white rounded-2xl p-8 shadow-xl">
+                            <div class="rl-monogram rl-monogram-lg mx-auto mb-6">RL</div>
+                            <div class="text-center">
+                                <div class="font-heading font-bold text-2xl text-rl-blue mb-2">R. Lalumière</div>
+                                <div class="text-gray-500 mb-4">Fondateur & Président</div>
+                                <p class="text-gray-600 italic">
+                                    « Notre réputation se bâtit sur chaque chantier. La qualité et l'honnêteté sont nos valeurs fondamentales depuis le premier jour. »
+                                </p>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -left-4 w-24 h-24 bg-rl-orange/10 rounded-2xl -z-10"></div>
+                        <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-rl-blue/10 rounded-2xl -z-10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section id="zones" class="section-spacing bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-rl-orange font-semibold tracking-wider uppercase text-sm">Zones de Service</span>
+                <h2 class="rl-heading text-rl-blue mt-3 mb-4">Le Grand Montréal</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Service rapide et fiable dans la région métropolitaine de Montréal et les environs.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-rl-blue/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-rl-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">Montréal</h3>
+                    <p class="text-gray-500">Île de Montréal</p>
+                </div>
+
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-rl-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-rl-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">Laval</h3>
+                    <p class="text-gray-500">Rive-Nord</p>
+                </div>
+
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">Longueuil</h3>
+                    <p class="text-gray-500">Rive-Sud</p>
+                </div>
+
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">Terrebonne</h3>
+                    <p class="text-gray-500">Les Moulins</p>
+                </div>
+
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">Brossard</h3>
+                    <p class="text-gray-500">Rive-Sud</p>
+                </div>
+
+                <div class="bg-rl-gray rounded-2xl p-8 text-center reveal">
+                    <div class="w-16 h-16 bg-amber-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-rl-blue mb-2">L'Île-Perrot</h3>
+                    <p class="text-gray-500">Ouest de l'île</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="temoignages" class="section-spacing bg-rl-blue">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-rl-orange font-semibold tracking-wider uppercase text-sm">Témoignages</span>
+                <h2 class="rl-heading text-white mt-3 mb-4">Ce que disent nos clients</h2>
+                <p class="text-white/70 text-lg max-w-2xl mx-auto">
+                    La satisfaction de nos clients est notre priorité depuis plus de 30 ans.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-2xl p-8 reveal">
+                    <div class="stars text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        « Excellent service! L'équipe est arrivée à l'heure, a expliqué clairement le problème et a offert un prix très raisonnable. Je recommande vivement. »
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-rl-blue rounded-full flex items-center justify-center text-white font-bold">
+                            ML
+                        </div>
+                        <div>
+                            <div class="font-semibold text-rl-blue">Marie L.</div>
+                            <div class="text-sm text-gray-500">Montréal — Avis Google</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-2xl p-8 reveal">
+                    <div class="stars text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        « Notre thermopompe a cessé de fonctionner en plein hiver. R. Lalumière est venu le jour même et nous a remis en chaleur rapidement. Merci! »
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-rl-orange rounded-full flex items-center justify-center text-white font-bold">
+                            JP
+                        </div>
+                        <div>
+                            <div class="font-semibold text-rl-blue">Jean-Pierre D.</div>
+                            <div class="text-sm text-gray-500">Laval — Avis Google</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-2xl p-8 reveal">
+                    <div class="stars text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        « Contrat d'entretien pour notre commerce depuis 5 ans. Service toujours professionnel et ponctuel. Un partenaire de confiance. »
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">
+                            SG
+                        </div>
+                        <div>
+                            <div class="font-semibold text-rl-blue">Sylvie G.</div>
+                            <div class="text-sm text-gray-500">Longueuil — Avis Google</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12 reveal">
+                <a href="https://g.page/r/rlalumiere/review" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-full font-medium transition-colors">
+                    <span class="stars">★★★★★</span>
+                    4.7/5 sur Google — 38+ avis
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Quote Form -->
+    <section id="contact" class="section-spacing bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Left side - Info -->
+                <div class="reveal">
+                    <span class="text-rl-orange font-semibold tracking-wider uppercase text-sm">Contact</span>
+                    <h2 class="rl-heading text-rl-blue mt-3 mb-6">Demandez votre<br>devis gratuit</h2>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Contactez-nous pour une estimation gratuite ou pour planifier une visite de technicien. Nous répondons rapidement à toutes les demandes.
+                    </p>
+
+                    <div class="space-y-6">
+                        <a href="tel:4386045674" class="flex items-center gap-4 group">
+                            <div class="w-14 h-14 bg-rl-orange rounded-xl flex items-center justify-center group-hover:bg-rl-orange-dark transition-colors">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500">Téléphone</div>
+                                <div class="font-semibold text-rl-blue text-lg">438-604-5674</div>
+                            </div>
+                        </a>
+
+                        <a href="tel:5147284435" class="flex items-center gap-4 group">
+                            <div class="w-14 h-14 bg-rl-blue rounded-xl flex items-center justify-center group-hover:bg-rl-blue-dark transition-colors">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500">Téléphone 2</div>
+                                <div class="font-semibold text-rl-blue text-lg">514-728-4435</div>
+                            </div>
+                        </a>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-gray-100 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500">Adresse</div>
+                                <div class="font-semibold text-rl-blue">3611 rue Fénelon, Montréal, QC H2A 1M9</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500">Heures d'ouverture</div>
+                                <div class="font-semibold text-rl-blue">Lun-Ven 7h-18h | Urgences 24/7</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right side - Form -->
+                <div class="reveal">
+                    <form id="quote-form" class="bg-rl-gray rounded-2xl p-8 md:p-10">
+                        <h3 class="font-heading font-bold text-2xl text-rl-blue mb-6">Demandez une soumission</h3>
+
+                        <div class="space-y-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Nom complet *</label>
+                                <input type="text" name="name" required class="form-input w-full px-4 py-3 rounded-lg bg-white" placeholder="Votre nom">
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Téléphone *</label>
+                                    <input type="tel" name="phone" required class="form-input w-full px-4 py-3 rounded-lg bg-white" placeholder="438-xxx-xxxx">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Courriel</label>
+                                    <input type="email" name="email" class="form-input w-full px-4 py-3 rounded-lg bg-white" placeholder="votre@courriel.com">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Service recherché *</label>
+                                <select name="service" required class="form-input w-full px-4 py-3 rounded-lg bg-white">
+                                    <option value="">Sélectionnez un service</option>
+                                    <option value="climatisation">Climatisation</option>
+                                    <option value="chauffage">Chauffage</option>
+                                    <option value="plomberie">Plomberie</option>
+                                    <option value="urgence">Urgence 24/7</option>
+                                    <option value="commercial">Commercial/Industriel</option>
+                                    <option value="entretien">Entretien & Maintenance</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Description du projet</label>
+                                <textarea name="message" rows="4" class="form-input w-full px-4 py-3 rounded-lg bg-white resize-none" placeholder="Décrivez brièvement votre besoin..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full btn-primary py-4 rounded-lg font-bold text-lg">
+                                Envoyer la demande
+                            </button>
+
+                            <p class="text-center text-sm text-gray-500">
+                                Nous vous répondrons dans les 24 heures ouvrables.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-rl-blue-dark py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="rl-monogram">RL</div>
+                        <span class="font-heading font-bold text-white text-xl">Lalumière Inc.</span>
+                    </div>
+                    <p class="text-white/60 leading-relaxed">
+                        Plus de 30 ans d'excellence en plomberie, chauffage et CVC au Grand Montréal. Service résidentiel, commercial et industriel.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold text-white mb-4">Liens rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#services" class="text-white/60 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#apropos" class="text-white/60 hover:text-white transition-colors">À Propos</a></li>
+                        <li><a href="#zones" class="text-white/60 hover:text-white transition-colors">Zones de service</a></li>
+                        <li><a href="#temoignages" class="text-white/60 hover:text-white transition-colors">Témoignages</a></li>
+                        <li><a href="#contact" class="text-white/60 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold text-white mb-4">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="text-white/60">
+                            <span class="text-white/40">Tél:</span>
+                            <a href="tel:4386045674" class="hover:text-white transition-colors">438-604-5674</a>
+                        </li>
+                        <li class="text-white/60">
+                            <span class="text-white/40">Tél:</span>
+                            <a href="tel:5147284435" class="hover:text-white transition-colors">514-728-4435</a>
+                        </li>
+                        <li class="text-white/60">
+                            3611 rue Fénelon<br>
+                            Montréal, QC H2A 1M9
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-white/40 text-sm">
+                        © 2024 Plomberie-chauffage R. Lalumière Inc. Tous droits réservés.
+                    </p>
+                    <div class="flex items-center gap-6">
+                        <span class="text-white/40 text-sm">Licencié CQB</span>
+                        <span class="text-white/40 text-sm">Assuré RC</span>
+                        <span class="text-white/40 text-sm">Certifié CCQ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky mobile call button -->
+    <a href="tel:4386045674" class="sticky-call" aria-label="Appelez-nous">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+        </svg>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll reveal
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            revealElements.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+
+                if (elementTop < windowHeight - 100) {
+                    el.classList.add('visible');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission (placeholder)
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const name = formData.get('name');
+
+            // Show confirmation
+            alert(`Merci ${name}! Votre demande a été envoyée. Nous vous contacterons dans les 24 heures.`);
+
+            // Reset form
+            this.reset();
+        });
+
+        // Navbar background on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>

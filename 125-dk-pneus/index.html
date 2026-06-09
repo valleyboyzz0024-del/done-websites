@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DK Pneus & Services  Pneu & Service Auto Laval QC</title>
+<meta name="description" content="DK Pneus & Services  Pneu, alignement, quilibrage  Laval. Note parfaite 5.0. Service professionnel pour Laval, Montral, Sainte-Rose, Chomedey, Auteuil.">
+<meta name="keywords" content="pneus Laval, service pneu Laval, alignement Laval, quilibrage Laval, pneu Montral, DK Pneus">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dkpneus.ca/">
+<meta property="og:title" content="DK Pneus & Services  Pneu & Service Auto Laval QC">
+<meta property="og:description" content="Note parfaite 5.0. Pneu, alignement, quilibrage. Service professionnel  Laval.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dkpneus.ca/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['Space Grotesk', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+      },
+      colors: {
+        brand: { 50:'#f0fdf4', 100:'#dcfce7', 200:'#bbf7d0', 300:'#86efac', 400:'#4ade80', 500:'#22c55e', 600:'#16a34a', 700:'#15803d', 800:'#166534', 900:'#14532d', 950:'#052e16' },
+        dark: { 50:'#f8fafc', 100:'#f1f5f9', 200:'#e2e8f0', 300:'#cbd5e1', 400:'#94a3b8', 500:'#64748b', 600:'#475569', 700:'#334155', 800:'#1e293b', 900:'#0f172a', 950:'#020617' },
+      },
+    },
+  },
+};
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{margin:0;padding:0;overflow-x:hidden;background:#020617;color:#f8fafc}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* Star rating */
+.stars{display:inline-flex;gap:2px}
+.star{width:20px;height:20px;fill:#22c55e}
+
+/* Monogram */
+.monogram{display:inline-flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:800;color:#020617;background:linear-gradient(135deg,#22c55e,#16a34a);border-radius:12px;letter-spacing:-1px}
+
+/* Gradient line */
+.line-gradient{height:3px;background:linear-gradient(90deg,#22c55e,#4ade80,#22c55e);border-radius:999px}
+
+/* Sticky call bar */
+.sticky-call{position:fixed;bottom:0;left:0;right:0;z-index:50;transform:translateY(100%);transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.sticky-call.visible{transform:translateY(0)}
+
+/* Focus ring */
+:focus-visible{outline:2px solid #22c55e;outline-offset:2px;border-radius:4px}
+
+/* Smooth number animation */
+@keyframes countUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* Form focus */
+input:focus,textarea:focus,select:focus{box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+</style>
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- NAVIGATION -->
+<!-- ============================================ -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-dark-950/80 backdrop-blur-xl border-b border-white/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-16">
+    <a href="#" class="flex items-center gap-3">
+      <span class="monogram w-10 h-10 text-sm">DK</span>
+      <span class="font-display font-bold text-lg tracking-tight">DK Pneus</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-dark-300">
+      <a href="#services" class="hover:text-white transition-colors">Services</a>
+      <a href="#about" class="hover:text-white transition-colors"> propos</a>
+      <a href="#reviews" class="hover:text-white transition-colors">Avis</a>
+      <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+    </div>
+    <a href="tel:450XXX0000" class="hidden md:inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-all duration-200 hover:shadow-lg hover:shadow-brand-600/25">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+      450-XXX-XXXX
+    </a>
+  </div>
+</nav>
+
+<!-- ============================================ -->
+<!-- HERO SECTION -->
+<!-- ============================================ -->
+<section id="hero" class="relative min-h-screen flex items-center overflow-hidden" style="background-image: url('img-1.jpg'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(0,0,0,0.7) 0%,rgba(0,0,0,0.5) 50%,rgba(0,0,0,0.8) 100%)"></div>
+  <!-- Background -->
+  <div class="absolute inset-0 bg-dark-950">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(34,197,94,.12),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(34,197,94,.06),transparent_50%)]"></div>
+    <!-- Grid pattern -->
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image:url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 w-full pt-32 pb-20">
+    <div class="max-w-3xl">
+      <!-- Badge -->
+      <div class="reveal inline-flex items-center gap-2 bg-brand-600/10 border border-brand-600/20 rounded-full px-4 py-1.5 mb-8">
+        <div class="flex gap-0.5">
+          <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        </div>
+        <span class="text-brand-300 text-xs font-semibold tracking-wide uppercase">Note parfaite 5.0 / 5</span>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="reveal font-display font-extrabold leading-[0.95] tracking-tight mb-6" style="font-size:clamp(2.5rem,6vw,5rem)">
+        <span class="text-white">DK Pneus</span><br>
+        <span class="text-brand-400">&</span><br>
+        <span class="text-white">Services</span>
+      </h1>
+
+      <!-- Sub -->
+      <p class="reveal text-dark-300 text-lg sm:text-xl max-w-xl mb-10 leading-relaxed" style="font-size:clamp(1rem,2.2vw,1.25rem)">
+        Service pneu professionnel de confiance. Alignement, quilibrage et pneus au meilleur prix pour la rgion de Laval et ses environs.
+      </p>
+
+      <!-- CTAs -->
+      <div class="reveal flex flex-col sm:flex-row gap-4">
+        <a href="tel:450XXX0000" class="inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-500 text-white font-semibold text-base px-8 py-4 rounded-full transition-all duration-200 hover:shadow-xl hover:shadow-brand-600/30 hover:-translate-y-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+          Appeler maintenant
+        </a>
+        <a href="#contact" class="inline-flex items-center justify-center gap-2.5 border border-white/15 hover:border-brand-500/50 bg-white/5 hover:bg-brand-600/10 text-white font-semibold text-base px-8 py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          Rserver un service
+        </a>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="reveal flex flex-wrap gap-8 mt-14 pt-8 border-t border-white/10">
+        <div>
+          <div class="font-display font-bold text-3xl text-brand-400">5.0</div>
+          <div class="text-dark-400 text-sm mt-0.5">Note Google</div>
+        </div>
+        <div>
+          <div class="font-display font-bold text-3xl text-white">+15</div>
+          <div class="text-dark-400 text-sm mt-0.5">Annes d'exprience</div>
+        </div>
+        <div>
+          <div class="font-display font-bold text-3xl text-white">24h</div>
+          <div class="text-dark-400 text-sm mt-0.5">Service rapide</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative wheel -->
+  <div class="absolute -right-32 top-1/2 -translate-y-1/2 w-[600px] h-[600px] opacity-[0.04] pointer-events-none">
+    <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="200" cy="200" r="190" stroke="white" stroke-width="8"/>
+      <circle cx="200" cy="200" r="60" stroke="white" stroke-width="8"/>
+      <circle cx="200" cy="200" r="20" fill="white"/>
+      <line x1="200" y1="10" x2="200" y2="140" stroke="white" stroke-width="4"/>
+      <line x1="200" y1="260" x2="200" y2="390" stroke="white" stroke-width="4"/>
+      <line x1="10" y1="200" x2="140" y2="200" stroke="white" stroke-width="4"/>
+      <line x1="260" y1="200" x2="390" y2="200" stroke="white" stroke-width="4"/>
+      <line x1="66" y1="66" x2="157" y2="157" stroke="white" stroke-width="4"/>
+      <line x1="243" y1="243" x2="334" y2="334" stroke="white" stroke-width="4"/>
+      <line x1="66" y1="334" x2="157" y2="243" stroke="white" stroke-width="4"/>
+      <line x1="243" y1="157" x2="334" y2="66" stroke="white" stroke-width="4"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SERVICES -->
+<!-- ============================================ -->
+<section id="services" class="py-24 sm:py-32 relative">
+  <div class="absolute inset-0 bg-dark-950"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-brand-400 text-sm font-semibold tracking-widest uppercase mb-4">Ce que nous offrons</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">Nos Services</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Service 1 -->
+      <div class="reveal group bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-brand-600/5">
+        <div class="w-14 h-14 rounded-xl bg-brand-600/10 flex items-center justify-center mb-6 group-hover:bg-brand-600/20 transition-colors">
+          <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke-width="1.5"/><line x1="12" y1="2" x2="12" y2="6" stroke-width="1.5"/><line x1="12" y1="18" x2="12" y2="22" stroke-width="1.5"/><line x1="2" y1="12" x2="6" y2="12" stroke-width="1.5"/><line x1="18" y1="12" x2="22" y2="12" stroke-width="1.5"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-3">Pneus</h3>
+        <p class="text-dark-400 leading-relaxed">Vente, installation et remplacement de pneus toutes saisons, hiver et t pour voitures, camions et VUS.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="reveal group bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-brand-600/5">
+        <div class="w-14 h-14 rounded-xl bg-brand-600/10 flex items-center justify-center mb-6 group-hover:bg-brand-600/20 transition-colors">
+          <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><circle cx="12" cy="12" r="3" stroke-width="1.5"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-3">Alignement</h3>
+        <p class="text-dark-400 leading-relaxed">Alignement de roues prcis  4 roues pour une usure uniforme et une conduite sre et confortable.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="reveal group bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-brand-600/5">
+        <div class="w-14 h-14 rounded-xl bg-brand-600/10 flex items-center justify-center mb-6 group-hover:bg-brand-600/20 transition-colors">
+          <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-3">quilibrage</h3>
+        <p class="text-dark-400 leading-relaxed">quilibrage numrique de prcision pour liminer vibrations et assurer une conduite optimale.</p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="reveal group bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-brand-600/5">
+        <div class="w-14 h-14 rounded-xl bg-brand-600/10 flex items-center justify-center mb-6 group-hover:bg-brand-600/20 transition-colors">
+          <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-3">Services gnraux</h3>
+        <p class="text-dark-400 leading-relaxed">Services complets d'entretien automobile : freins, batterie, suspension et plus encore.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- ABOUT / WHY US -->
+<!-- ============================================ -->
+<section id="about" class="py-24 sm:py-32 relative bg-dark-900/30">
+  <div class="absolute inset-0 bg-dark-950/80"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <!-- Left -->
+      <div class="reveal">
+        <span class="inline-block text-brand-400 text-sm font-semibold tracking-widest uppercase mb-4">Pourquoi DK Pneus</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-8 leading-tight">Le service que vos pneus mritent</h2>
+        <p class="text-dark-300 text-lg leading-relaxed mb-10">
+          Chez DK Pneus & Services, chaque client est trait avec respect et professionnalisme. Notre quipe qualifie vous offre un service rapide et fiable,  des prix honntes. Notre rputation de 5.0 parle d'elle-mme.
+        </p>
+
+        <div class="space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-600/15 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white mb-1">Travail garanti</div>
+              <div class="text-dark-400 text-sm">Chaque service est couvert par notre garantie de satisfaction.</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-600/15 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white mb-1">Prix honntes</div>
+              <div class="text-dark-400 text-sm">Estimation transparente sans frais cachs ni surprises.</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-600/15 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white mb-1">Service rapide</div>
+              <div class="text-dark-400 text-sm">La plupart des services termins en 30 minutes ou moins.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right - Monogram card -->
+      <div class="reveal flex justify-center lg:justify-end">
+        <div class="relative">
+          <!-- Glow -->
+          <div class="absolute inset-0 bg-brand-600/10 blur-[80px] rounded-full"></div>
+          <div class="relative bg-dark-900 border border-white/5 rounded-3xl p-12 sm:p-16 text-center">
+            <div class="monogram w-32 h-32 text-5xl mx-auto mb-8 shadow-2xl shadow-brand-600/20">DK</div>
+            <div class="font-display font-bold text-2xl mb-2">DK Pneus & Services</div>
+            <div class="text-dark-400 mb-6">Laval, QC</div>
+            <div class="flex justify-center gap-1 mb-4">
+              <svg class="w-5 h-5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              <svg class="w-5 h-5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              <svg class="w-5 h-5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              <svg class="w-5 h-5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              <svg class="w-5 h-5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            </div>
+            <div class="text-brand-300 font-semibold">5.0 / 5</div>
+            <div class="text-dark-500 text-sm mt-1">Note parfaite Google</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- REVIEWS -->
+<!-- ============================================ -->
+<section id="reviews" class="py-24 sm:py-32 relative">
+  <div class="absolute inset-0 bg-dark-950"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-brand-400 text-sm font-semibold tracking-widest uppercase mb-4">Avis clients</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">Ce que disent nos clients</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Review 1 -->
+      <div class="reveal bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/20 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        </div>
+        <p class="text-dark-300 leading-relaxed mb-6">"Service excellent! Mon alignement est parfait depuis ma visite. L'quipe est professionnelle et les prix sont trs raisonnables. Je recommande vivement!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600/20 flex items-center justify-center text-brand-400 font-bold text-sm">M.L</div>
+          <div>
+            <div class="font-semibold text-sm">Marc L.</div>
+            <div class="text-dark-500 text-xs">Client rgulier</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="reveal bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/20 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        </div>
+        <p class="text-dark-300 leading-relaxed mb-6">"J'ai chang mes 4 pneus ici. Prix imbattable et service rapide. L'endroit est propre et le personnel est sympathique. Merci DK Pneus!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600/20 flex items-center justify-center text-brand-400 font-bold text-sm">S.T</div>
+          <div>
+            <div class="font-semibold text-sm">Sophie T.</div>
+            <div class="text-dark-500 text-xs">Google Avis</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="reveal bg-dark-900/50 border border-white/5 rounded-2xl p-8 hover:border-brand-500/20 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        </div>
+        <p class="text-dark-300 leading-relaxed mb-6">"Service d'quilibrage rapide et efficace. DK Pneus mrite sa note de 5.0. Je suis trs satisfait du travail effectu sur mon vhicule."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600/20 flex items-center justify-center text-brand-400 font-bold text-sm">J.P</div>
+          <div>
+            <div class="font-semibold text-sm">Jean-Pierre D.</div>
+            <div class="text-dark-500 text-xs">Google Avis</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating badge -->
+    <div class="reveal mt-12 text-center">
+      <div class="inline-flex items-center gap-3 bg-dark-900/60 border border-white/5 rounded-full px-6 py-3">
+        <div class="flex gap-0.5">
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <svg class="w-4 h-4 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        </div>
+        <span class="text-white font-semibold">5.0 / 5</span>
+        <span class="text-dark-400 text-sm">Note Google parfaite</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SERVICE AREAS -->
+<!-- ============================================ -->
+<section class="py-24 sm:py-32 relative bg-dark-900/30">
+  <div class="absolute inset-0 bg-dark-950/80"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-brand-400 text-sm font-semibold tracking-widest uppercase mb-4">Zones de service</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">Nous servons la rgion</h2>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 max-w-3xl mx-auto">
+      <div class="reveal text-center bg-dark-900/50 border border-white/5 rounded-xl px-4 py-6 hover:border-brand-500/30 transition-colors">
+        <div class="font-display font-bold text-lg text-white">Laval</div>
+      </div>
+      <div class="reveal text-center bg-dark-900/50 border border-white/5 rounded-xl px-4 py-6 hover:border-brand-500/30 transition-colors">
+        <div class="font-display font-bold text-lg text-white">Montral</div>
+      </div>
+      <div class="reveal text-center bg-dark-900/50 border border-white/5 rounded-xl px-4 py-6 hover:border-brand-500/30 transition-colors">
+        <div class="font-display font-bold text-lg text-white">Sainte-Rose</div>
+      </div>
+      <div class="reveal text-center bg-dark-900/50 border border-white/5 rounded-xl px-4 py-6 hover:border-brand-500/30 transition-colors">
+        <div class="font-display font-bold text-lg text-white">Chomedey</div>
+      </div>
+      <div class="reveal text-center bg-dark-900/50 border border-white/5 rounded-xl px-4 py-6 hover:border-brand-500/30 transition-colors">
+        <div class="font-display font-bold text-lg text-white">Auteuil</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- CONTACT / QUOTE FORM -->
+<!-- ============================================ -->
+<section id="contact" class="py-24 sm:py-32 relative">
+  <div class="absolute inset-0 bg-dark-950"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <!-- Left - Info -->
+      <div class="reveal">
+        <span class="inline-block text-brand-400 text-sm font-semibold tracking-widest uppercase mb-4">Contactez-nous</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-8 leading-tight">Demandez votre devis gratuit</h2>
+        <p class="text-dark-300 text-lg leading-relaxed mb-10">
+          Remplissez le formulaire et nous vous rpondrons dans les meilleurs dlais. Pour un service urgent, appelez-nous directement.
+        </p>
+
+        <div class="space-y-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-600/10 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            </div>
+            <div>
+              <div class="text-sm text-dark-400">Tlphone</div>
+              <a href="tel:450XXX0000" class="font-semibold text-white hover:text-brand-400 transition-colors">450-XXX-XXXX</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-600/10 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            </div>
+            <div>
+              <div class="text-sm text-dark-400">Adresse</div>
+              <div class="font-semibold text-white">1495 Boulevard des Laurentides, Laval</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-600/10 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <div>
+              <div class="text-sm text-dark-400">Heures</div>
+              <div class="font-semibold text-white">Lun-Sam: 8h - 18h</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right - Form -->
+      <div class="reveal">
+        <form id="quoteForm" class="bg-dark-900/50 border border-white/5 rounded-2xl p-8 sm:p-10 space-y-6" onsubmit="return handleSubmit(event)">
+          <div>
+            <label for="name" class="block text-sm font-medium text-dark-300 mb-2">Nom complet</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom" class="w-full bg-dark-800/50 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-dark-500 focus:outline-none focus:border-brand-500 transition-colors">
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-medium text-dark-300 mb-2">Tlphone</label>
+            <input type="tel" id="phone" name="phone" required placeholder="450-XXX-XXXX" class="w-full bg-dark-800/50 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-dark-500 focus:outline-none focus:border-brand-500 transition-colors">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-dark-300 mb-2">Courriel</label>
+            <input type="email" id="email" name="email" required placeholder="votre@courriel.com" class="w-full bg-dark-800/50 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-dark-500 focus:outline-none focus:border-brand-500 transition-colors">
+          </div>
+          <div>
+            <label for="service" class="block text-sm font-medium text-dark-300 mb-2">Service dsir</label>
+            <select id="service" name="service" required class="w-full bg-dark-800/50 border border-white/10 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-500 transition-colors appearance-none" style="background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 fill=%22none%22 viewBox=%220 0 24 24%22 stroke=%22%2394a3b8%22 stroke-width=%222%22%3E%3Cpath stroke-linecap=%22round%22 stroke-linejoin=%22round%22 d=%22M19 9l-7 7-7-7%22/%3E%3C/svg%3E');background-repeat:no-repeat;background-position:right 12px center;background-size:20px">
+              <option value="">Slectionnez un service</option>
+              <option value="pneus">Pneus (vente/installation)</option>
+              <option value="alignement">Alignement de roues</option>
+              <option value="equilibrage">quilibrage</option>
+              <option value="services">Services gnraux</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-dark-300 mb-2">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Dcrivez votre besoin..." class="w-full bg-dark-800/50 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder:text-dark-500 focus:outline-none focus:border-brand-500 transition-colors resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-brand-600 hover:bg-brand-500 text-white font-semibold text-base px-8 py-4 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-brand-600/25">
+            Envoyer la demande
+          </button>
+        </form>
+        <div id="formSuccess" class="hidden bg-brand-600/10 border border-brand-600/20 rounded-2xl p-8 text-center mt-6">
+          <div class="font-display font-bold text-xl text-brand-400 mb-2">Demande envoye</div>
+          <p class="text-dark-300">Nous vous contacterons dans les meilleurs dlais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- MAP -->
+<!-- ============================================ -->
+<section class="relative h-80 sm:h-96 bg-dark-900">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.5!2d-73.75!3d45.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMzJzAwLjAiTiA3M8KwNDUnMDAuMCJX!5e0!3m2!1sfr!2sca!4v1" width="100%" height="100%" style="border:0;filter:grayscale(0.6) contrast(1.1) brightness(0.6) saturate(0.8);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="DK Pneus & Services - Laval"></iframe>
+  <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent pointer-events-none"></div>
+</section>
+
+<!-- ============================================ -->
+<!-- FOOTER -->
+<!-- ============================================ -->
+<footer class="py-16 border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <a href="#" class="flex items-center gap-3 mb-5">
+          <span class="monogram w-10 h-10 text-sm">DK</span>
+          <span class="font-display font-bold text-lg">DK Pneus & Services</span>
+        </a>
+        <p class="text-dark-400 leading-relaxed">Service pneu professionnel de confiance  Laval. Pneu, alignement, quilibrage et services gnraux.</p>
+      </div>
+      <div>
+        <div class="font-display font-bold text-sm uppercase tracking-widest text-dark-300 mb-5">Liens</div>
+        <div class="space-y-3">
+          <a href="#services" class="block text-dark-400 hover:text-brand-400 transition-colors text-sm">Services</a>
+          <a href="#about" class="block text-dark-400 hover:text-brand-400 transition-colors text-sm"> propos</a>
+          <a href="#reviews" class="block text-dark-400 hover:text-brand-400 transition-colors text-sm">Avis</a>
+          <a href="#contact" class="block text-dark-400 hover:text-brand-400 transition-colors text-sm">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="font-display font-bold text-sm uppercase tracking-widest text-dark-300 mb-5">Contact</div>
+        <div class="space-y-3 text-dark-400 text-sm">
+          <div>1495 Boulevard des Laurentides</div>
+          <div>Laval, QC</div>
+          <a href="tel:450XXX0000" class="block hover:text-brand-400 transition-colors font-semibold text-white">450-XXX-XXXX</a>
+        </div>
+      </div>
+    </div>
+    <div class="line-gradient mb-8"></div>
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-dark-500 text-sm">
+      <div>&copy; 2024 DK Pneus & Services. Tous droits rservs.</div>
+      <div class="flex items-center gap-1">
+        <svg class="w-3.5 h-3.5 fill-brand-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+        Note parfaite 5.0 / 5
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================ -->
+<!-- STICKY CALL BAR (MOBILE) -->
+<!-- ============================================ -->
+<div id="stickyCall" class="sticky-call md:hidden">
+  <div class="bg-dark-900/95 backdrop-blur-xl border-t border-white/5 px-5 py-3">
+    <a href="tel:450XXX0000" class="flex items-center justify-center gap-3 bg-brand-600 hover:bg-brand-500 text-white font-semibold py-3.5 rounded-xl transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+      Appeler DK Pneus  450-XXX-XXXX
+    </a>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- SCROLL REVEAL + STICKY BAR JS -->
+<!-- ============================================ -->
+<script>
+(function(){
+  // Reveal on scroll
+  const reveals=document.querySelectorAll('.reveal');
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  },{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  reveals.forEach(el=>observer.observe(el));
+
+  // Sticky call bar
+  const sticky=document.getElementById('stickyCall');
+  const hero=document.getElementById('hero');
+  const heroObs=new IntersectionObserver(([e])=>{
+    if(e.isIntersecting){sticky.classList.remove('visible')}
+    else{sticky.classList.add('visible')}
+  },{threshold:0.1});
+  heroObs.observe(hero);
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      e.preventDefault();
+      const t=document.querySelector(a.getAttribute('href'));
+      if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+})();
+
+// Form handler
+function handleSubmit(e){
+  e.preventDefault();
+  const form=document.getElementById('quoteForm');
+  const success=document.getElementById('formSuccess');
+  form.classList.add('hidden');
+  success.classList.remove('hidden');
+  success.classList.add('visible');
+  return false;
+}
+</script>
+
+</body>
+</html>

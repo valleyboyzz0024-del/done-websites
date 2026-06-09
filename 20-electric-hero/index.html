@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electric HERO Inc. — Solar, EV & 24/7 Electrical Service | BC</title>
+<meta name="description" content="Electric HERO Inc. provides 24-hour electrical service, solar panel installation, and EV charger installation across British Columbia. Licensed, insured, and trusted by 2,000+ homeowners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['Outfit', 'system-ui', 'sans-serif'],
+        body: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        brand: {
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
+          950: '#052e16',
+        },
+        dark: {
+          900: '#0a0f0d',
+          800: '#111916',
+          700: '#1a2420',
+          600: '#243329',
+        },
+      },
+    },
+  },
+}
+</script>
+<style>
+  :root {
+    --clamp-hero: clamp(2.5rem, 5vw + 1rem, 5rem);
+    --clamp-h2: clamp(1.75rem, 3vw + 0.5rem, 3rem);
+    --clamp-h3: clamp(1.25rem, 2vw + 0.25rem, 1.75rem);
+    --clamp-body: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);
+    --clamp-small: clamp(0.8125rem, 0.3vw + 0.75rem, 0.9375rem);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #0a0f0d;
+    color: #e2e8e5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  h1 { font-size: var(--clamp-hero); font-weight: 800; }
+  h2 { font-size: var(--clamp-h2); }
+  h3 { font-size: var(--clamp-h3); }
+  p, li, span, label, input, textarea, button { font-size: var(--clamp-body); }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  .glow-green {
+    box-shadow: 0 0 40px rgba(34, 197, 94, 0.15), 0 0 80px rgba(34, 197, 94, 0.05);
+  }
+
+  .card-surface {
+    background: linear-gradient(145deg, rgba(26, 36, 32, 0.7), rgba(17, 25, 22, 0.9));
+    border: 1px solid rgba(34, 197, 94, 0.08);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 30px rgba(34, 197, 94, 0.3);
+  }
+
+  .star-rating { letter-spacing: 2px; }
+
+  .hero-gradient {
+    background:
+      linear-gradient(135deg, rgba(15,23,42,0.85) 0%, rgba(20,83,45,0.78) 50%, rgba(22,163,74,0.82) 100%),
+      url('img-1.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .sticky-call {
+    position: fixed;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    z-index: 50;
+    display: none;
+  }
+  @media (max-width: 768px) {
+    .sticky-call { display: flex; }
+  }
+
+  .service-card:hover {
+    border-color: rgba(34, 197, 94, 0.25);
+    transform: translateY(-2px);
+  }
+
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(34, 197, 94, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34, 197, 94, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+  .pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
+</style>
+</head>
+
+<body class="grid-bg">
+
+<!-- ═══════════════ NAVIGATION ═══════════════ -->
+<nav class="fixed top-0 left-0 right-0 z-40 bg-dark-900/80 backdrop-blur-xl border-b border-brand-500/10">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between h-16">
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-3 group">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-300 group-hover:scale-105">
+        <rect width="36" height="36" rx="8" fill="#22c55e"/>
+        <text x="18" y="25" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="18" fill="#0a0f0d">EH</text>
+      </svg>
+      <span class="font-display font-bold text-lg text-white tracking-tight">Electric HERO</span>
+    </a>
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#services" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Services</a>
+      <a href="#about" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">About</a>
+      <a href="#areas" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Service Areas</a>
+      <a href="#contact" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Contact</a>
+      <a href="tel:2363123547" class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-dark-900">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        236-312-3547
+      </a>
+    </div>
+    <!-- Mobile Phone -->
+    <a href="tel:2363123547" class="md:hidden btn-primary flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold text-dark-900">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+  </div>
+</nav>
+
+
+<!-- ═══════════════ 01 — HERO ═══════════════ -->
+<section class="hero-gradient relative min-h-screen flex items-center pt-20 pb-16 md:pt-24 md:pb-20 overflow-hidden">
+  <!-- Background decorative elements -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-brand-500/5 blur-3xl"></div>
+    <div class="absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-brand-600/4 blur-3xl"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 w-full">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <!-- Left: Copy -->
+      <div>
+        <!-- Badge -->
+        <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/20 bg-brand-500/5 mb-8">
+          <span class="w-2 h-2 rounded-full bg-brand-400 pulse-slow"></span>
+          <span class="text-sm font-medium text-brand-400">24/7 Emergency Service Available</span>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="reveal reveal-delay-1 text-white mb-6">
+          Your Electrical<br>
+          <span class="text-brand-400">Hero</span> — Solar,<br>
+          EV &amp; 24/7 Service
+        </h1>
+
+        <!-- Sub-copy -->
+        <p class="reveal reveal-delay-2 text-gray-400 text-lg md:text-xl max-w-lg mb-10 leading-relaxed">
+          British Columbia's trusted partner for solar panel installation, EV charger setup, and round-the-clock electrical service. Licensed, insured, and ready.
+        </p>
+
+        <!-- CTAs -->
+        <div class="reveal reveal-delay-3 flex flex-wrap gap-4">
+          <a href="#contact" class="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-dark-900 text-base">
+            Get a Free Quote
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="tel:2363123547" class="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-white border border-white/15 hover:border-white/30 hover:bg-white/5 transition-all duration-300 text-base">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            236-312-3547
+          </a>
+        </div>
+
+        <!-- Trust line -->
+        <div class="reveal reveal-delay-3 mt-10 flex items-center gap-6 text-sm text-gray-500">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-brand-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l3.09 6.26L22 8.27l-5 4.87 1.18 6.88L12 16.77l-6.18 3.25L7 13.14 2 8.27l6.91-1.01L12 1z"/></svg>
+            <span>4.5 stars</span>
+          </div>
+          <span class="text-gray-700">|</span>
+          <span>26+ verified reviews</span>
+          <span class="text-gray-700">|</span>
+          <span>Licensed &amp; Insured</span>
+        </div>
+      </div>
+
+      <!-- Right: EH Monogram + Solar Illustration -->
+      <div class="reveal relative flex items-center justify-center">
+        <div class="relative w-72 h-72 md:w-96 md:h-96">
+          <!-- Outer ring -->
+          <div class="absolute inset-0 rounded-full border border-brand-500/15"></div>
+          <div class="absolute inset-4 rounded-full border border-brand-500/10"></div>
+
+          <!-- EH Monogram -->
+          <div class="absolute inset-0 flex items-center justify-center">
+            <svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="md:w-[200px] md:h-[200px]">
+              <rect x="10" y="10" width="140" height="140" rx="32" fill="#22c55e" fill-opacity="0.1" stroke="#22c55e" stroke-width="1.5" stroke-opacity="0.3"/>
+              <text x="80" y="105" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="72" fill="#22c55e" fill-opacity="0.9">EH</text>
+            </svg>
+          </div>
+
+          <!-- Solar rays decorative -->
+          <svg class="absolute -top-6 -right-6 w-20 h-20 text-brand-400/20" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="40" cy="40" r="12"/>
+            <line x1="40" y1="4" x2="40" y2="16"/>
+            <line x1="40" y1="64" x2="40" y2="76"/>
+            <line x1="4" y1="40" x2="16" y2="40"/>
+            <line x1="64" y1="40" x2="76" y2="40"/>
+            <line x1="14.4" y1="14.4" x2="22.9" y2="22.9"/>
+            <line x1="57.1" y1="57.1" x2="65.6" y2="65.6"/>
+            <line x1="14.4" y1="65.6" x2="22.9" y2="57.1"/>
+            <line x1="57.1" y1="22.9" x2="65.6" y2="14.4"/>
+          </svg>
+
+          <!-- EV plug decorative -->
+          <svg class="absolute -bottom-4 -left-4 w-16 h-16 text-brand-400/15" viewBox="0 0 64 64" fill="currentColor">
+            <path d="M32 4C18.7 4 8 14.7 8 28v8c0 2.2 1.8 4 4 4h4v16c0 2.2 1.8 4 4 4h24c2.2 0 4-1.8 4-4V40h4c2.2 0 4-1.8 4-4v-8C56 14.7 45.3 4 32 4zm-4 28v-8h-4v8h-4v4h4v8h4v-8h4v-4h-4z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ 02 — STATS BAR ═══════════════ -->
+<section class="relative py-12 border-y border-brand-500/10 bg-dark-800/50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center">
+      <div class="reveal">
+        <div class="font-display text-3xl md:text-4xl font-bold text-brand-400 mb-1">10+</div>
+        <div class="text-sm text-gray-500">Years in BC</div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="font-display text-3xl md:text-4xl font-bold text-brand-400 mb-1">2,000+</div>
+        <div class="text-sm text-gray-500">Solar &amp; EV Installs</div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="font-display text-3xl md:text-4xl font-bold text-brand-400 mb-1">24/7</div>
+        <div class="text-sm text-gray-500">Emergency Service</div>
+      </div>
+      <div class="reveal reveal-delay-3">
+        <div class="font-display text-3xl md:text-4xl font-bold text-brand-400 mb-1">4.5</div>
+        <div class="text-sm text-gray-500">Star Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ 03 — SERVICES ═══════════════ -->
+<section id="services" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+
+    <div class="text-center mb-16">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/20 bg-brand-500/5 mb-6">
+        <span class="text-sm font-medium text-brand-400">What We Do</span>
+      </div>
+      <h2 class="reveal reveal-delay-1 text-white mb-4">Complete Electrical Solutions</h2>
+      <p class="reveal reveal-delay-2 text-gray-400 max-w-2xl mx-auto text-lg">
+        From emergency repairs to full solar installations, we handle it all with certified expertise.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Service 1: 24-Hour Electrical -->
+      <div class="reveal card-surface service-card rounded-2xl p-8 transition-all duration-300">
+        <div class="w-14 h-14 rounded-xl bg-brand-500/10 flex items-center justify-center mb-6">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3 class="text-white mb-3">24-Hour Electrical Service</h3>
+        <p class="text-gray-400 leading-relaxed mb-6">
+          Electrical emergencies don't wait — neither do we. Our licensed electricians are on call around the clock for panel upgrades, wiring repairs, and emergency restorations across BC.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Emergency response
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Panel upgrades &amp; rewiring
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Safety inspections
+          </li>
+        </ul>
+      </div>
+
+      <!-- Service 2: Solar Panels -->
+      <div class="reveal reveal-delay-1 card-surface service-card rounded-2xl p-8 transition-all duration-300">
+        <div class="w-14 h-14 rounded-xl bg-brand-500/10 flex items-center justify-center mb-6">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </div>
+        <h3 class="text-white mb-3">Solar Panel Installation</h3>
+        <p class="text-gray-400 leading-relaxed mb-6">
+          Reduce your electricity bills and carbon footprint with custom-designed solar systems. We handle everything from site assessment to BC Hydro net metering applications.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Custom system design
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Net metering setup
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Battery storage options
+          </li>
+        </ul>
+      </div>
+
+      <!-- Service 3: EV Chargers -->
+      <div class="reveal reveal-delay-2 card-surface service-card rounded-2xl p-8 transition-all duration-300">
+        <div class="w-14 h-14 rounded-xl bg-brand-500/10 flex items-center justify-center mb-6">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <h3 class="text-white mb-3">EV Charger Installation</h3>
+        <p class="text-gray-400 leading-relaxed mb-6">
+          Ready for electric? We install Level 2 home chargers and commercial EV stations. Fast, reliable, and code-compliant — so you can charge with confidence.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Level 2 home chargers
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Commercial stations
+          </li>
+          <li class="flex items-center gap-2 text-sm text-gray-500">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Permit &amp; inspection handling
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ 04 — WHY HERO / TRUST ═══════════════ -->
+<section id="about" class="py-20 md:py-28 bg-dark-800/30">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+
+    <div class="text-center mb-16">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/20 bg-brand-500/5 mb-6">
+        <span class="text-sm font-medium text-brand-400">Why Choose Us</span>
+      </div>
+      <h2 class="reveal reveal-delay-1 text-white mb-4">10+ Years Saving BC Homes Money</h2>
+      <p class="reveal reveal-delay-2 text-gray-400 max-w-2xl mx-auto text-lg">
+        Electric HERO Inc. has been British Columbia's go-to electrical team for over a decade — combining expertise with genuine care for every customer.
+      </p>
+    </div>
+
+    <!-- Trust Features Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+
+      <div class="reveal card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">Licensed &amp; Insured</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">Fully licensed with WorkSafeBC and comprehensive liability insurance for your peace of mind.</p>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1 card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">24/7 Emergency Response</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">Electrical emergencies happen at the worst times. We answer the call — day, night, weekends, holidays.</p>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2 card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">Trusted by 2,000+ Homeowners</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">Our reputation is built on honest pricing, clean work, and standing behind every job we complete.</p>
+        </div>
+      </div>
+
+      <div class="reveal card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+            <line x1="1" y1="10" x2="23" y2="10"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">Transparent Pricing</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">No hidden fees or surprise charges. You approve the quote before we start — that's the deal.</p>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1 card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">Top-Rated Service</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">4.5-star rating across 26+ verified reviews. Customers love our professionalism and results.</p>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2 card-surface rounded-2xl p-7 flex gap-5">
+        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-1">Province-Wide Coverage</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">Serving communities across British Columbia — from the Lower Mainland to the Island and beyond.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review Spotlight -->
+    <div class="reveal card-surface glow-green rounded-2xl p-8 md:p-12 max-w-3xl mx-auto text-center">
+      <div class="star-rating text-brand-400 text-2xl mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <blockquote class="text-white text-lg md:text-xl font-medium leading-relaxed mb-6">
+        "Electric HERO installed our solar panels and EV charger. Professional from start to finish — the quote was clear, the crew was on time, and the system has been running perfectly. Couldn't ask for more."
+      </blockquote>
+      <div class="text-sm text-gray-500">
+        <span class="text-white font-medium">Verified Customer</span> — British Columbia
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ 05 — SERVICE AREAS ═══════════════ -->
+<section id="areas" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+
+    <div class="text-center mb-16">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/20 bg-brand-500/5 mb-6">
+        <span class="text-sm font-medium text-brand-400">Coverage</span>
+      </div>
+      <h2 class="reveal reveal-delay-1 text-white mb-4">Serving All of British Columbia</h2>
+      <p class="reveal reveal-delay-2 text-gray-400 max-w-2xl mx-auto text-lg">
+        From the Lower Mainland to Northern BC, our team covers the province. No matter where you are, we'll get to you.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+      <div class="reveal card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Vancouver</div>
+        <div class="text-sm text-gray-500">Metro &amp; Downtown</div>
+      </div>
+      <div class="reveal reveal-delay-1 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Surrey</div>
+        <div class="text-sm text-gray-500">All Neighbourhoods</div>
+      </div>
+      <div class="reveal reveal-delay-2 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Victoria</div>
+        <div class="text-sm text-gray-500">Capital Region</div>
+      </div>
+      <div class="reveal reveal-delay-3 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Burnaby</div>
+        <div class="text-sm text-gray-500">Full Coverage</div>
+      </div>
+      <div class="reveal card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Richmond</div>
+        <div class="text-sm text-gray-500">All Areas</div>
+      </div>
+      <div class="reveal reveal-delay-1 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Kelowna</div>
+        <div class="text-sm text-gray-500">Okanagan Valley</div>
+      </div>
+      <div class="reveal reveal-delay-2 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white mb-1">Kamloops</div>
+        <div class="text-sm text-gray-500">Thompson Region</div>
+      </div>
+      <div class="reveal reveal-delay-3 card-surface rounded-xl p-5 text-center">
+        <div class="font-display font-bold text-white text-brand-400 mb-1">+ More</div>
+        <div class="text-sm text-gray-500">Province-Wide</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ 06 — QUOTE FORM ═══════════════ -->
+<section id="contact" class="py-20 md:py-28 bg-dark-800/30">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+
+      <!-- Left: Copy -->
+      <div>
+        <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/20 bg-brand-500/5 mb-6">
+          <span class="text-sm font-medium text-brand-400">Get Started</span>
+        </div>
+        <h2 class="reveal reveal-delay-1 text-white mb-4">Request a Free Quote</h2>
+        <p class="reveal reveal-delay-2 text-gray-400 text-lg leading-relaxed mb-8">
+          Tell us about your project and we'll get back to you within one business day with a detailed estimate. No pressure, no obligation.
+        </p>
+
+        <div class="reveal reveal-delay-3 space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="text-white font-medium mb-1">Call Us Directly</div>
+              <a href="tel:2363123547" class="text-brand-400 hover:text-brand-300 transition-colors">236-312-3547</a>
+              <div class="text-sm text-gray-500 mt-0.5">Available 24/7 for emergencies</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="text-white font-medium mb-1">Email Us</div>
+              <div class="text-brand-400">info@electrichero.ca</div>
+              <div class="text-sm text-gray-500 mt-0.5">Response within one business day</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="text-white font-medium mb-1">Service Area</div>
+              <div class="text-gray-400">British Columbia, Province-Wide</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="reveal card-surface rounded-2xl p-8">
+        <form id="quoteForm" class="space-y-5" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="firstName" class="block text-sm font-medium text-gray-400 mb-2">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required
+                class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white placeholder-gray-600 transition-all duration-200"
+                placeholder="Your first name">
+            </div>
+            <div>
+              <label for="lastName" class="block text-sm font-medium text-gray-400 mb-2">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required
+                class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white placeholder-gray-600 transition-all duration-200"
+                placeholder="Your last name">
+            </div>
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email *</label>
+            <input type="email" id="email" name="email" required
+              class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white placeholder-gray-600 transition-all duration-200"
+              placeholder="you@example.com">
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-medium text-gray-400 mb-2">Phone</label>
+            <input type="tel" id="phone" name="phone"
+              class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white placeholder-gray-600 transition-all duration-200"
+              placeholder="236-000-0000">
+          </div>
+
+          <div>
+            <label for="service" class="block text-sm font-medium text-gray-400 mb-2">Service Needed *</label>
+            <select id="service" name="service" required
+              class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white transition-all duration-200 appearance-none"
+              style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; background-position: right 1rem center;">
+              <option value="" disabled selected class="text-gray-600">Select a service</option>
+              <option value="electrical">24-Hour Electrical Service</option>
+              <option value="solar">Solar Panel Installation</option>
+              <option value="ev">EV Charger Installation</option>
+              <option value="inspection">Electrical Inspection</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Project Details *</label>
+            <textarea id="message" name="message" rows="4" required
+              class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-white/10 text-white placeholder-gray-600 transition-all duration-200 resize-none"
+              placeholder="Tell us about your project — location, timeline, any specifics..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary w-full py-4 rounded-xl font-semibold text-dark-900 text-base flex items-center justify-center gap-2">
+            Request Free Quote
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+
+          <p class="text-center text-sm text-gray-600">
+            We'll respond within one business day. No spam, ever.
+          </p>
+        </form>
+
+        <!-- Success Message (hidden by default) -->
+        <div id="formSuccess" class="hidden text-center py-12">
+          <div class="w-16 h-16 rounded-full bg-brand-500/10 flex items-center justify-center mx-auto mb-6">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="text-white text-xl font-display font-bold mb-2">Quote Request Sent</h3>
+          <p class="text-gray-400">We'll be in touch within one business day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="border-t border-brand-500/10 py-12">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid md:grid-cols-3 gap-10 mb-10">
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="8" fill="#22c55e"/>
+            <text x="18" y="25" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="18" fill="#0a0f0d">EH</text>
+          </svg>
+          <span class="font-display font-bold text-lg text-white">Electric HERO Inc.</span>
+        </div>
+        <p class="text-sm text-gray-500 leading-relaxed max-w-xs">
+          British Columbia's trusted electrical, solar, and EV charging experts. Licensed, insured, and available 24/7.
+        </p>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-display font-bold text-white text-sm mb-4 uppercase tracking-wider">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-500">
+          <li><a href="#services" class="hover:text-white transition-colors">24-Hour Electrical</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Solar Panel Installation</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">EV Charger Installation</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Electrical Inspections</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-display font-bold text-white text-sm mb-4 uppercase tracking-wider">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-500">
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:2363123547" class="hover:text-white transition-colors">236-312-3547</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>info@electrichero.ca</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-brand-500 flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>British Columbia, Canada</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-gray-600">
+        &copy; 2026 Electric HERO Inc. All rights reserved.
+      </div>
+      <div class="flex items-center gap-6 text-sm text-gray-600">
+        <span>Licensed &amp; Insured</span>
+        <span class="text-gray-800">|</span>
+        <span>WorkSafeBC</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════ MOBILE STICKY CALL ═══════════════ -->
+<a href="tel:2363123547" class="sticky-call btn-primary items-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-dark-900 shadow-lg shadow-brand-500/20" aria-label="Call Electric HERO">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call Now
+</a>
+
+
+<!-- ═══════════════ SCRIPTS ═══════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ── Scroll Reveal ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ── Form Handling ── */
+  const form = document.getElementById('quoteForm');
+  const success = document.getElementById('formSuccess');
+
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Basic validation
+      const required = form.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(field => {
+        if (!field.value.trim()) {
+          field.style.borderColor = '#ef4444';
+          valid = false;
+        } else {
+          field.style.borderColor = '';
+        }
+      });
+
+      if (!valid) return;
+
+      // Simulate submission
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.innerHTML = '<svg class="animate-spin w-5 h-5" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-dasharray="32" stroke-linecap="round"/></svg> Sending...';
+
+      setTimeout(() => {
+        form.classList.add('hidden');
+        success.classList.remove('hidden');
+      }, 1200);
+    });
+
+    // Clear error state on input
+    form.querySelectorAll('input, textarea, select').forEach(field => {
+      field.addEventListener('input', () => {
+        field.style.borderColor = '';
+      });
+    });
+  }
+
+  /* ── Smooth scroll offset for fixed nav ── */
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>

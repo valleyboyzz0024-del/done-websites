@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotless Solutions Cleaning — Ottawa's Trusted Cleaners | 5.0 Rating</title>
+  <meta name="description" content="Spotless Solutions Cleaning — 5.0 rated residential cleaning, deep cleaning, and move-in/out services in Ottawa, Kanata, Barrhaven, Nepean, and Orleans. Call 613-555-0151.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            clean: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              200: '#b9dffd',
+              300: '#7cc6fb',
+              400: '#36a9f7',
+              500: '#0c8ce8',
+              600: '#006ec6',
+              700: '#0158a1',
+              800: '#064b84',
+              900: '#0b3f6d',
+            },
+            mint: {
+              50: '#f0fdf6',
+              100: '#dcfce9',
+              200: '#bbf7d4',
+              300: '#86efb2',
+              400: '#4ade87',
+              500: '#22c564',
+              600: '#16a34d',
+              700: '#15803e',
+              800: '#166534',
+              900: '#14532d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
+
+    .hero-gradient {
+      background: url('img-1.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 100%), linear-gradient(135deg, #0b3f6d 0%, #006ec6 40%, #22c564 100%);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .scroll-reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .star-glow { filter: drop-shadow(0 0 4px rgba(250, 204, 21, 0.6)); }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .float { animation: float 4s ease-in-out infinite; }
+
+    .sticky-call {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 50;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .sticky-call.hidden-mobile { opacity: 0; pointer-events: none; transform: translateY(20px); }
+
+    .quote-input:focus { box-shadow: 0 0 0 3px rgba(34, 197, 100, 0.3); }
+
+    @media (max-width: 390px) {
+      .hero-title { font-size: clamp(1.75rem, 7vw, 2.25rem) !important; }
+      .hero-sub { font-size: clamp(0.875rem, 3.5vw, 1rem) !important; }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-body">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-40 transition-all duration-300" id="nav">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 md:w-12 md:h-12 bg-white rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow">
+          <span class="font-heading font-extrabold text-clean-700 text-lg md:text-xl">SS</span>
+        </div>
+        <div class="hidden sm:block">
+          <span class="font-heading font-bold text-white text-sm leading-none block">Spotless</span>
+          <span class="font-heading font-medium text-white/80 text-xs leading-none">Solutions</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-white/80 hover:text-white text-sm font-medium transition">Services</a>
+        <a href="#areas" class="text-white/80 hover:text-white text-sm font-medium transition">Areas</a>
+        <a href="#reviews" class="text-white/80 hover:text-white text-sm font-medium transition">Reviews</a>
+        <a href="#quote" class="bg-mint-500 hover:bg-mint-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition shadow-lg hover:shadow-xl">Get a Quote</a>
+      </div>
+      <a href="tel:6135550151" class="md:hidden flex items-center gap-2 bg-mint-500 hover:bg-mint-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition shadow-lg">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+        Call
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-gradient relative min-h-screen flex items-center overflow-hidden">
+    <!-- Decorative circles -->
+    <div class="absolute top-20 right-10 w-72 h-72 bg-white/5 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-20 left-10 w-96 h-96 bg-mint-500/10 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 w-full">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6">
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <span class="text-white text-sm font-medium">Perfect 5.0 Rating — 15 Reviews</span>
+          </div>
+
+          <h1 class="hero-title font-heading font-extrabold text-white leading-tight" style="font-size: clamp(2rem, 5vw, 3.5rem);">
+            Spotless Solutions<br>
+            <span class="text-mint-300">Cleaning</span>
+          </h1>
+
+          <p class="hero-sub text-white/80 mt-4 text-lg md:text-xl max-w-lg">
+            Ottawa's trusted cleaners. Residential cleaning, deep cleaning, and move-in/out services with a perfect 5.0 rating.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mt-8">
+            <a href="tel:6135550151" class="inline-flex items-center justify-center gap-3 bg-mint-500 hover:bg-mint-600 text-white px-8 py-4 rounded-xl text-base font-bold transition shadow-xl hover:shadow-2xl transform hover:-translate-y-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+              613-555-0151
+            </a>
+            <a href="#quote" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-4 rounded-xl text-base font-semibold transition backdrop-blur-sm">
+              Get a Free Quote
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- SS Monogram Card -->
+        <div class="hidden md:flex justify-center">
+          <div class="glass-card rounded-3xl p-12 float">
+            <div class="w-48 h-48 bg-white rounded-2xl flex items-center justify-center shadow-2xl">
+              <span class="font-heading font-extrabold text-clean-700 text-7xl tracking-tighter">SS</span>
+            </div>
+            <p class="text-center text-white/70 text-sm mt-6 font-medium">Spotless Solutions</p>
+            <p class="text-center text-white/50 text-xs mt-1">Est. Ottawa, Ontario</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="bg-clean-800 py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <div class="flex justify-center gap-0.5 mb-1">
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-4 h-4 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          </div>
+          <p class="text-white font-heading font-bold text-sm">Perfect 5.0</p>
+          <p class="text-white/60 text-xs">Google Rating</p>
+        </div>
+        <div>
+          <p class="text-mint-300 font-heading font-bold text-2xl">15</p>
+          <p class="text-white/70 text-xs mt-1">5-Star Reviews</p>
+        </div>
+        <div>
+          <p class="text-mint-300 font-heading font-bold text-2xl">5+</p>
+          <p class="text-white/70 text-xs mt-1">Service Areas</p>
+        </div>
+        <div>
+          <p class="text-mint-300 font-heading font-bold text-2xl">100%</p>
+          <p class="text-white/70 text-xs mt-1">Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 md:py-28 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center scroll-reveal">
+        <span class="text-mint-600 font-heading font-semibold text-sm uppercase tracking-wider">What We Do</span>
+        <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-gray-900 mt-2">Our Cleaning Services</h2>
+        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Professional, thorough, and reliable. Every clean is backed by our 5.0-rated satisfaction guarantee.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 mt-14">
+        <!-- Residential -->
+        <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+          <div class="w-14 h-14 bg-clean-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-clean-100 transition">
+            <svg class="w-7 h-7 text-clean-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900">Residential Cleaning</h3>
+          <p class="text-gray-500 mt-3 text-sm leading-relaxed">Complete home cleaning tailored to your needs. Regular maintenance keeps your home spotless week after week.</p>
+          <div class="mt-6 pt-4 border-t border-gray-100">
+            <p class="text-clean-600 font-semibold text-sm flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Weekly & Bi-weekly Plans
+            </p>
+          </div>
+        </div>
+
+        <!-- Deep Cleaning -->
+        <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group" style="transition-delay: 0.1s;">
+          <div class="w-14 h-14 bg-mint-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-mint-100 transition">
+            <svg class="w-7 h-7 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900">Deep Cleaning</h3>
+          <p class="text-gray-500 mt-3 text-sm leading-relaxed">Intensive top-to-bottom clean. Perfect for seasonal refreshes or when your home needs extra attention.</p>
+          <div class="mt-6 pt-4 border-t border-gray-100">
+            <p class="text-mint-600 font-semibold text-sm flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Every Nook & Cranny
+            </p>
+          </div>
+        </div>
+
+        <!-- Move In/Out -->
+        <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group" style="transition-delay: 0.2s;">
+          <div class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-purple-100 transition">
+            <svg class="w-7 h-7 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900">Move-In / Move-Out</h3>
+          <p class="text-gray-500 mt-3 text-sm leading-relaxed">Ensure your deposit is returned or start fresh in a spotless space. We handle the heavy lifting.</p>
+          <div class="mt-6 pt-4 border-t border-gray-100">
+            <p class="text-purple-600 font-semibold text-sm flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Deposit Back Guarantee
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="reviews" class="py-20 md:py-28 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center scroll-reveal">
+        <span class="text-mint-600 font-heading font-semibold text-sm uppercase tracking-wider">What Clients Say</span>
+        <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-gray-900 mt-2">Trusted by Ottawa Homeowners</h2>
+      </div>
+
+      <div class="mt-14 max-w-3xl mx-auto scroll-reveal">
+        <div class="bg-gradient-to-br from-clean-800 to-clean-900 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+          <!-- Quote mark -->
+          <div class="absolute top-4 right-8 text-white/10 font-heading text-9xl leading-none select-none">"</div>
+
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 text-yellow-400 star-glow" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          </div>
+
+          <blockquote class="text-white text-lg md:text-xl leading-relaxed relative z-10">
+            Spotless Solutions exceeded every expectation. The team arrived on time, was incredibly thorough, and left our home looking brand new. We've tried other cleaners in Ottawa — nobody comes close. The 5.0 rating is well deserved.
+          </blockquote>
+
+          <div class="mt-8 flex items-center gap-4">
+            <div class="w-12 h-12 bg-mint-500 rounded-full flex items-center justify-center">
+              <span class="font-heading font-bold text-white text-lg">SK</span>
+            </div>
+            <div>
+              <p class="text-white font-semibold">Sarah K.</p>
+              <p class="text-white/60 text-sm">Ottawa Homeowner — Verified Review</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas" class="py-20 md:py-28 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center scroll-reveal">
+        <span class="text-mint-600 font-heading font-semibold text-sm uppercase tracking-wider">Where We Work</span>
+        <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-gray-900 mt-2">Serving the Greater Ottawa Area</h2>
+        <p class="text-gray-500 mt-3 max-w-xl mx-auto">Proudly cleaning homes across Ottawa and its communities.</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mt-14">
+        <div class="scroll-reveal bg-white rounded-xl p-6 text-center border border-gray-100 hover:border-mint-300 hover:shadow-lg transition-all duration-300 group" style="transition-delay: 0s;">
+          <div class="w-12 h-12 bg-clean-50 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-clean-100 transition">
+            <svg class="w-6 h-6 text-clean-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="font-heading font-semibold text-gray-900 text-sm">Ottawa</p>
+          <p class="text-gray-400 text-xs mt-1">Citywide</p>
+        </div>
+
+        <div class="scroll-reveal bg-white rounded-xl p-6 text-center border border-gray-100 hover:border-mint-300 hover:shadow-lg transition-all duration-300 group" style="transition-delay: 0.05s;">
+          <div class="w-12 h-12 bg-mint-50 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-mint-100 transition">
+            <svg class="w-6 h-6 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="font-heading font-semibold text-gray-900 text-sm">Kanata</p>
+          <p class="text-gray-400 text-xs mt-1">West End</p>
+        </div>
+
+        <div class="scroll-reveal bg-white rounded-xl p-6 text-center border border-gray-100 hover:border-mint-300 hover:shadow-lg transition-all duration-300 group" style="transition-delay: 0.1s;">
+          <div class="w-12 h-12 bg-purple-50 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-purple-100 transition">
+            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="font-heading font-semibold text-gray-900 text-sm">Barrhaven</p>
+          <p class="text-gray-400 text-xs mt-1">South End</p>
+        </div>
+
+        <div class="scroll-reveal bg-white rounded-xl p-6 text-center border border-gray-100 hover:border-mint-300 hover:shadow-lg transition-all duration-300 group" style="transition-delay: 0.15s;">
+          <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-100 transition">
+            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="font-heading font-semibold text-gray-900 text-sm">Nepean</p>
+          <p class="text-gray-400 text-xs mt-1">Central-West</p>
+        </div>
+
+        <div class="scroll-reveal bg-white rounded-xl p-6 text-center border border-gray-100 hover:border-mint-300 hover:shadow-lg transition-all duration-300 group" style="transition-delay: 0.2s;">
+          <div class="w-12 h-12 bg-rose-50 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-rose-100 transition">
+            <svg class="w-6 h-6 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="font-heading font-semibold text-gray-900 text-sm">Orleans</p>
+          <p class="text-gray-400 text-xs mt-1">East End</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="quote" class="py-20 md:py-28 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="scroll-reveal">
+          <span class="text-mint-600 font-heading font-semibold text-sm uppercase tracking-wider">Get Started</span>
+          <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-gray-900 mt-2">Request a Free Quote</h2>
+          <p class="text-gray-500 mt-4 leading-relaxed">Tell us about your home and cleaning needs. We'll get back to you with a personalized quote within 24 hours.</p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-mint-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-gray-900 text-sm">No obligation</p>
+                <p class="text-gray-400 text-xs mt-0.5">Free estimates with no pressure</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-mint-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-gray-900 text-sm">Same-day response</p>
+                <p class="text-gray-400 text-xs mt-0.5">We reply within 24 hours</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-mint-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-gray-900 text-sm">Flexible scheduling</p>
+                <p class="text-gray-400 text-xs mt-0.5">Book on your timeline</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-reveal" style="transition-delay: 0.15s;">
+          <form class="bg-gray-50 rounded-2xl p-8 border border-gray-100" onsubmit="handleSubmit(event)">
+            <div class="space-y-5">
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name</label>
+                <input type="text" placeholder="Your name" class="quote-input w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-sm focus:outline-none focus:border-mint-400 transition" required>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number</label>
+                <input type="tel" placeholder="613-555-0151" class="quote-input w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-sm focus:outline-none focus:border-mint-400 transition" required>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Email</label>
+                <input type="email" placeholder="you@email.com" class="quote-input w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-sm focus:outline-none focus:border-mint-400 transition" required>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Service Needed</label>
+                <select class="quote-input w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-sm focus:outline-none focus:border-mint-400 transition text-gray-600" required>
+                  <option value="">Select a service</option>
+                  <option>Residential Cleaning</option>
+                  <option>Deep Cleaning</option>
+                  <option>Move-In / Move-Out</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Message (Optional)</label>
+                <textarea rows="3" placeholder="Tell us about your home..." class="quote-input w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-sm focus:outline-none focus:border-mint-400 transition resize-none"></textarea>
+              </div>
+              <button type="submit" class="w-full bg-mint-500 hover:bg-mint-600 text-white py-4 rounded-xl font-heading font-bold text-base transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                Send Quote Request
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-clean-900 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center">
+            <span class="font-heading font-extrabold text-clean-700 text-lg">SS</span>
+          </div>
+          <div>
+            <span class="font-heading font-bold text-white text-sm leading-none block">Spotless Solutions</span>
+            <span class="font-heading font-medium text-white/50 text-xs leading-none">Cleaning</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-6 text-white/60 text-sm">
+          <a href="tel:6135550151" class="hover:text-white transition">613-555-0151</a>
+          <span class="text-white/20">|</span>
+          <span>Ottawa, Ontario</span>
+        </div>
+
+        <div class="flex items-center gap-1">
+          <svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <span class="text-white/60 text-sm font-medium">5.0 — 15 Reviews</span>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-8 pt-8 text-center">
+        <p class="text-white/40 text-xs">&copy; 2026 Spotless Solutions Cleaning. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CALL (Mobile) -->
+  <a href="tel:6135550151" class="sticky-call hidden-mobile bg-mint-500 hover:bg-mint-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all md:hidden" id="stickyCall">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+  </a>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+    // Sticky call button visibility
+    const stickyCall = document.getElementById('stickyCall');
+    const hero = document.getElementById('hero');
+
+    window.addEventListener('scroll', () => {
+      const heroBottom = hero.getBoundingClientRect().bottom;
+      if (heroBottom < 0) {
+        stickyCall.classList.remove('hidden-mobile');
+      } else {
+        stickyCall.classList.add('hidden-mobile');
+      }
+    });
+
+    // Nav background on scroll
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        nav.style.background = 'rgba(11, 63, 109, 0.95)';
+        nav.style.backdropFilter = 'blur(12px)';
+        nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.15)';
+      } else {
+        nav.style.background = 'transparent';
+        nav.style.backdropFilter = 'none';
+        nav.style.boxShadow = 'none';
+      }
+    });
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Quote Requested!';
+      btn.style.background = '#16a34a';
+      setTimeout(() => {
+        btn.textContent = 'Send Quote Request';
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>

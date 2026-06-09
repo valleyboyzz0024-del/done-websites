@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venus Mechanic Ltd — German Car Specialists | Burnaby, BC</title>
+  <meta name="description" content="Venus Mechanic Ltd — expert German car repair for BMW, Mercedes, Audi, and VW. Serving Burnaby, Vancouver, New Westminster, Coquitlam, and Port Moody.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            vm: {
+              navy: '#0a1628',
+              steel: '#1a2744',
+              slate: '#2a3a5c',
+              silver: '#8a9ab5',
+              light: '#c8d0e0',
+              white: '#f0f2f7',
+              accent: '#c9a84c',
+              gold: '#d4b65a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    .font-display { font-family: 'Playfair Display', Georgia, serif; }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Sticky call button */
+    .sticky-call {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 50;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #c9a84c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(201, 168, 76, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+    .sticky-call:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 40px rgba(201, 168, 76, 0.5);
+    }
+    .sticky-call svg { width: 28px; height: 28px; fill: #0a1628; }
+
+    /* Star rating */
+    .star { color: #c9a84c; }
+
+    /* Hero parallax bg */
+    .hero-bg {
+      background: url('img-1.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 100%), linear-gradient(135deg, #0a1628 0%, #1a2744 40%, #2a3a5c 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 50% at 20% 80%, rgba(201,168,76,0.05) 0%, transparent 60%);
+    }
+
+    /* Grain overlay */
+    .grain::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* Form styling */
+    .form-input {
+      width: 100%;
+      padding: 14px 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(138,154,181,0.2);
+      border-radius: 8px;
+      color: #f0f2f7;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      transition: border-color 0.3s ease, background 0.3s ease;
+      outline: none;
+    }
+    .form-input:focus {
+      border-color: #c9a84c;
+      background: rgba(255,255,255,0.08);
+    }
+    .form-input::placeholder { color: rgba(138,154,181,0.5); }
+    textarea.form-input { resize: vertical; min-height: 100px; }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0a1628; }
+    ::-webkit-scrollbar-thumb { background: #2a3a5c; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #c9a84c; }
+
+    @media (max-width: 640px) {
+      .sticky-call { bottom: 16px; right: 16px; width: 56px; height: 56px; }
+      .sticky-call svg { width: 24px; height: 24px; }
+    }
+  </style>
+</head>
+<body class="bg-vm-navy text-vm-light font-sans antialiased">
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-lg bg-vm-accent flex items-center justify-center">
+          <span class="font-display text-vm-navy font-extrabold text-lg tracking-tight leading-none">VM</span>
+        </div>
+        <div class="hidden sm:block">
+          <div class="text-vm-white font-semibold text-sm tracking-wide leading-tight">Venus Mechanic</div>
+          <div class="text-vm-silver text-xs tracking-wider uppercase">German Car Specialists</div>
+        </div>
+      </a>
+      <!-- Desktop nav -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#about" class="text-vm-silver hover:text-vm-white text-sm transition-colors">About</a>
+        <a href="#services" class="text-vm-silver hover:text-vm-white text-sm transition-colors">Services</a>
+        <a href="#areas" class="text-vm-silver hover:text-vm-white text-sm transition-colors">Areas</a>
+        <a href="#reviews" class="text-vm-silver hover:text-vm-white text-sm transition-colors">Reviews</a>
+        <a href="#contact" class="text-vm-navy bg-vm-accent hover:bg-vm-gold px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors">Get a Quote</a>
+      </div>
+      <!-- Mobile hamburger -->
+      <button id="menuBtn" class="md:hidden text-vm-silver hover:text-vm-white transition-colors" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-vm-steel/95 backdrop-blur-md border-t border-white/5 px-5 pb-6 pt-2">
+      <a href="#about" class="block py-3 text-vm-silver hover:text-vm-white text-sm transition-colors mobile-link">About</a>
+      <a href="#services" class="block py-3 text-vm-silver hover:text-vm-white text-sm transition-colors mobile-link">Services</a>
+      <a href="#areas" class="block py-3 text-vm-silver hover:text-vm-white text-sm transition-colors mobile-link">Areas</a>
+      <a href="#reviews" class="block py-3 text-vm-silver hover:text-vm-white text-sm transition-colors mobile-link">Reviews</a>
+      <a href="#contact" class="block py-3 text-vm-accent font-semibold text-sm mobile-link">Get a Quote</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-bg grain relative min-h-screen flex items-center">
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full pt-28 pb-20">
+      <div class="max-w-3xl">
+        <div class="reveal flex items-center gap-2 mb-6">
+          <div class="w-2 h-2 rounded-full bg-vm-accent"></div>
+          <span class="text-vm-accent text-sm font-medium tracking-widest uppercase">Est. Burnaby, BC</span>
+        </div>
+        <h1 class="reveal reveal-delay-1 font-display text-vm-white leading-[1.05] tracking-tight mb-6" style="font-size: clamp(2.4rem, 6vw, 4.5rem);">
+          German Car<br>Specialists
+        </h1>
+        <p class="reveal reveal-delay-2 text-vm-silver text-lg sm:text-xl max-w-xl mb-4 leading-relaxed" style="font-size: clamp(1rem, 2.2vw, 1.25rem);">
+          BMW &middot; Mercedes-Benz &middot; Audi &middot; Volkswagen
+        </p>
+        <p class="reveal reveal-delay-3 text-vm-silver/70 text-base max-w-lg mb-10 leading-relaxed">
+          Expert diagnostics, certified repairs, and genuine parts for the vehicles that demand precision. Serving Burnaby and the entire Tri-Cities.
+        </p>
+        <div class="reveal reveal-delay-4 flex flex-wrap items-center gap-4">
+          <a href="tel:+16045550134" class="inline-flex items-center gap-3 bg-vm-accent hover:bg-vm-gold text-vm-navy px-7 py-3.5 rounded-lg font-semibold text-sm transition-all shadow-lg shadow-vm-accent/20 hover:shadow-vm-accent/30">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+            604-555-0134
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 border border-vm-silver/30 hover:border-vm-accent/50 text-vm-white px-7 py-3.5 rounded-lg text-sm font-medium transition-all hover:bg-white/5">
+            Request a Quote
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Decorative geometric lines -->
+    <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-vm-accent/30 to-transparent"></div>
+  </section>
+
+  <!-- ABOUT / TRUST BAR -->
+  <section id="about" class="relative py-20 sm:py-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Left: Content -->
+        <div>
+          <div class="reveal flex items-center gap-2 mb-4">
+            <div class="w-8 h-px bg-vm-accent"></div>
+            <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">About Us</span>
+          </div>
+          <h2 class="reveal reveal-delay-1 font-display text-vm-white mb-6" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+            Precision Engineering.<br>German Standards.
+          </h2>
+          <p class="reveal reveal-delay-2 text-vm-silver leading-relaxed mb-6">
+            At Venus Mechanic Ltd, we don't just fix German cars — we understand them. Every technician on our team has undergone factory-level training on BMW, Mercedes-Benz, Audi, and Volkswagen platforms. We speak the language of Teutonic engineering.
+          </p>
+          <p class="reveal reveal-delay-3 text-vm-silver/80 leading-relaxed mb-8">
+            From routine maintenance to complex drivetrain diagnostics, we bring dealership expertise without the dealership markup. Our diagnostic equipment is factory-grade, our parts are genuine or OEM-equivalent, and our work is backed by a comprehensive warranty.
+          </p>
+          <!-- Trust badges -->
+          <div class="reveal reveal-delay-4 grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="bg-vm-steel/50 border border-white/5 rounded-xl p-4 text-center">
+              <div class="text-vm-accent font-bold text-xl mb-1">4.9</div>
+              <div class="flex justify-center gap-0.5 mb-1">
+                <svg class="w-3.5 h-3.5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-3.5 h-3.5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-3.5 h-3.5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-3.5 h-3.5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-3.5 h-3.5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <div class="text-vm-silver text-xs">Google Rating</div>
+            </div>
+            <div class="bg-vm-steel/50 border border-white/5 rounded-xl p-4 text-center">
+              <div class="text-vm-white font-bold text-sm mb-1">Trained by</div>
+              <div class="text-vm-accent text-sm font-semibold">Germans</div>
+            </div>
+            <div class="bg-vm-steel/50 border border-white/5 rounded-xl p-4 text-center col-span-2 sm:col-span-1">
+              <div class="text-vm-white font-bold text-sm mb-1">Licensed &</div>
+              <div class="text-vm-accent text-sm font-semibold">Insured</div>
+            </div>
+          </div>
+        </div>
+        <!-- Right: Image -->
+        <div class="reveal reveal-delay-2 relative">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-vm-steel border border-white/5">
+            <img src="img-2.jpg" alt="German car engine bay" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <!-- Floating badge -->
+          <div class="absolute -bottom-6 -left-6 bg-vm-accent text-vm-navy rounded-xl px-5 py-3 shadow-xl">
+            <div class="font-display font-bold text-2xl leading-none">15+</div>
+            <div class="text-xs font-semibold tracking-wide">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="relative py-20 sm:py-28 bg-vm-steel/30">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal flex items-center justify-center gap-2 mb-4">
+          <div class="w-8 h-px bg-vm-accent"></div>
+          <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">What We Do</span>
+          <div class="w-8 h-px bg-vm-accent"></div>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-display text-vm-white mb-4" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+          Our Services
+        </h2>
+        <p class="reveal reveal-delay-2 text-vm-silver max-w-2xl mx-auto">
+          Full-spectrum maintenance and repair for German and European vehicles. Factory-grade diagnostics, genuine parts, and workmanship you can trust.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service 1 -->
+        <div class="reveal group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.1-5.1m0 0L3.34 8.2m3.08 3.08L12 9.66m3.08 3.08l5.1-5.1m-8.18 8.18L8.66 12m3.08 3.08l3.08-3.08"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Engine Diagnostics</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">Factory-level OBD-II scanning, live data analysis, and precision fault isolation for all German ECU systems.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="reveal reveal-delay-1 group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Brake Service</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">Complete brake system service — pads, rotors, fluid flush, ABS diagnostics, and electronic parking brake service.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="reveal reveal-delay-2 group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Electrical Systems</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">Wiring diagnostics, battery management, alternator service, and full CAN-bus system troubleshooting.</p>
+        </div>
+        <!-- Service 4 -->
+        <div class="reveal group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Turbo & Supercharger</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">Boost pressure testing, turbo actuator service, intercooler inspection, and forced induction rebuilds.</p>
+        </div>
+        <!-- Service 5 -->
+        <div class="reveal reveal-delay-1 group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z"/><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0013.5 3v7.5z"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Transmission Service</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">ZF and DSG transmission service, fluid changes, mechatronic unit repair, and clutch replacements.</p>
+        </div>
+        <!-- Service 6 -->
+        <div class="reveal reveal-delay-2 group bg-vm-navy/60 border border-white/5 rounded-2xl p-7 hover:border-vm-accent/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-vm-accent/10 flex items-center justify-center mb-5 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-6 h-6 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.1-5.1m0 0L3.34 8.2m3.08 3.08L12 9.66m3.08 3.08l5.1-5.1M3 20.25h18"/></svg>
+          </div>
+          <h3 class="text-vm-white font-semibold text-lg mb-2">Suspension & Alignment</h3>
+          <p class="text-vm-silver text-sm leading-relaxed">Air suspension diagnostics, control arm replacement, 4-wheel alignment, and ride height calibration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="relative py-20 sm:py-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Left: Image -->
+        <div class="reveal relative order-2 md:order-1">
+          <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-vm-steel border border-white/5">
+            <img src="img-3.jpg" alt="European car being serviced" class="w-full h-full object-cover" loading="lazy">
+          </div>
+        </div>
+        <!-- Right: Content -->
+        <div class="order-1 md:order-2">
+          <div class="reveal flex items-center gap-2 mb-4">
+            <div class="w-8 h-px bg-vm-accent"></div>
+            <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">Why Us</span>
+          </div>
+          <h2 class="reveal reveal-delay-1 font-display text-vm-white mb-6" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+            European Car Experts.<br>Not Just Generalists.
+          </h2>
+          <p class="reveal reveal-delay-2 text-vm-silver leading-relaxed mb-8">
+            General repair shops guess. We know. Our entire operation is built around German and European platforms. We invest in the same diagnostic tools the dealerships use, and our technicians hold certifications that matter.
+          </p>
+          <div class="reveal reveal-delay-3 space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm mb-0.5">Factory-Level Diagnostics</div>
+                <div class="text-vm-silver/70 text-sm">ISTA, ODIS, andVAS software for BMW, VW Group, and Mercedes respectively.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm mb-0.5">Genuine & OEM Parts</div>
+                <div class="text-vm-silver/70 text-sm">We use the parts your car was engineered with — never aftermarket compromises.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm mb-0.5">Comprehensive Warranty</div>
+                <div class="text-vm-silver/70 text-sm">24-month / 40,000 km warranty on all parts and labour. Drive with confidence.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS WE SERVE -->
+  <section class="relative py-16 sm:py-20 bg-vm-steel/30">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="reveal text-center mb-12">
+        <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">Specialized In</span>
+        <h2 class="font-display text-vm-white mt-2" style="font-size: clamp(1.4rem, 3vw, 2rem);">The Brands We Know Best</h2>
+      </div>
+      <div class="reveal reveal-delay-1 flex flex-wrap justify-center items-center gap-8 sm:gap-12">
+        <div class="text-center group">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-vm-navy/60 border border-white/5 flex items-center justify-center mb-3 group-hover:border-vm-accent/30 transition-colors">
+            <span class="font-display text-vm-white text-xl sm:text-2xl font-bold tracking-tight">BMW</span>
+          </div>
+          <div class="text-vm-silver text-xs">Bavarian Motor Works</div>
+        </div>
+        <div class="text-center group">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-vm-navy/60 border border-white/5 flex items-center justify-center mb-3 group-hover:border-vm-accent/30 transition-colors">
+            <span class="font-display text-vm-white text-lg sm:text-xl font-bold tracking-tight">Mercedes</span>
+          </div>
+          <div class="text-vm-silver text-xs">Mercedes-Benz</div>
+        </div>
+        <div class="text-center group">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-vm-navy/60 border border-white/5 flex items-center justify-center mb-3 group-hover:border-vm-accent/30 transition-colors">
+            <span class="font-display text-vm-white text-xl sm:text-2xl font-bold tracking-tight">Audi</span>
+          </div>
+          <div class="text-vm-silver text-xs">Vorsprung durch Technik</div>
+        </div>
+        <div class="text-center group">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-vm-navy/60 border border-white/5 flex items-center justify-center mb-3 group-hover:border-vm-accent/30 transition-colors">
+            <span class="font-display text-vm-white text-xl sm:text-2xl font-bold tracking-tight">VW</span>
+          </div>
+          <div class="text-vm-silver text-xs">Volkswagen</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas" class="relative py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal flex items-center justify-center gap-2 mb-4">
+          <div class="w-8 h-px bg-vm-accent"></div>
+          <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">Service Areas</span>
+          <div class="w-8 h-px bg-vm-accent"></div>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-display text-vm-white mb-4" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+          Serving the Entire<br>Tri-Cities & Beyond
+        </h2>
+        <p class="reveal reveal-delay-2 text-vm-silver max-w-xl mx-auto">
+          Centrally located in Burnaby with easy access from every corner of the Lower Mainland. Your German car deserves specialist care — we make it convenient.
+        </p>
+      </div>
+      <div class="reveal reveal-delay-3 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 max-w-4xl mx-auto">
+        <div class="bg-vm-steel/40 border border-white/5 rounded-xl p-5 text-center hover:border-vm-accent/30 transition-colors group">
+          <div class="w-10 h-10 rounded-full bg-vm-accent/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div class="text-vm-white font-medium text-sm">Burnaby</div>
+          <div class="text-vm-silver/60 text-xs mt-0.5">Home Base</div>
+        </div>
+        <div class="bg-vm-steel/40 border border-white/5 rounded-xl p-5 text-center hover:border-vm-accent/30 transition-colors group">
+          <div class="w-10 h-10 rounded-full bg-vm-accent/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div class="text-vm-white font-medium text-sm">Vancouver</div>
+          <div class="text-vm-silver/60 text-xs mt-0.5">15 min drive</div>
+        </div>
+        <div class="bg-vm-steel/40 border border-white/5 rounded-xl p-5 text-center hover:border-vm-accent/30 transition-colors group">
+          <div class="w-10 h-10 rounded-full bg-vm-accent/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div class="text-vm-white font-medium text-sm">New Westminster</div>
+          <div class="text-vm-silver/60 text-xs mt-0.5">10 min drive</div>
+        </div>
+        <div class="bg-vm-steel/40 border border-white/5 rounded-xl p-5 text-center hover:border-vm-accent/30 transition-colors group">
+          <div class="w-10 h-10 rounded-full bg-vm-accent/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div class="text-vm-white font-medium text-sm">Coquitlam</div>
+          <div class="text-vm-silver/60 text-xs mt-0.5">15 min drive</div>
+        </div>
+        <div class="bg-vm-steel/40 border border-white/5 rounded-xl p-5 text-center hover:border-vm-accent/30 transition-colors group">
+          <div class="w-10 h-10 rounded-full bg-vm-accent/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-vm-accent/20 transition-colors">
+            <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div class="text-vm-white font-medium text-sm">Port Moody</div>
+          <div class="text-vm-silver/60 text-xs mt-0.5">12 min drive</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="reviews" class="relative py-20 sm:py-28 bg-vm-steel/30">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal flex items-center justify-center gap-2 mb-4">
+          <div class="w-8 h-px bg-vm-accent"></div>
+          <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">Testimonials</span>
+          <div class="w-8 h-px bg-vm-accent"></div>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-display text-vm-white" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+          What Our Clients Say
+        </h2>
+      </div>
+
+      <div class="reveal reveal-delay-2 max-w-3xl mx-auto">
+        <div class="bg-vm-navy/60 border border-white/5 rounded-2xl p-8 sm:p-12 relative">
+          <!-- Quote mark -->
+          <div class="absolute top-6 left-8 text-vm-accent/20 font-display text-7xl leading-none select-none">&ldquo;</div>
+          <div class="relative">
+            <div class="flex gap-1 mb-4">
+              <svg class="w-5 h-5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-vm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <blockquote class="text-vm-white/90 text-lg sm:text-xl leading-relaxed mb-6">
+              Brought my E90 335i in for a misfire issue. Other shops wanted to replace the entire coil pack set. Venus Mechanic diagnosed it as a single bad injector — saved me over $800. They clearly know BMWs inside and out.
+            </blockquote>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-vm-steel border border-white/10 flex items-center justify-center">
+                <span class="text-vm-accent font-semibold text-sm">MT</span>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm">Michael T.</div>
+                <div class="text-vm-silver/60 text-xs">BMW 335i Owner &middot; Burnaby</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM / CONTACT -->
+  <section id="contact" class="relative py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid md:grid-cols-2 gap-16">
+        <!-- Left: Info -->
+        <div>
+          <div class="reveal flex items-center gap-2 mb-4">
+            <div class="w-8 h-px bg-vm-accent"></div>
+            <span class="text-vm-accent text-xs font-semibold tracking-widest uppercase">Get in Touch</span>
+          </div>
+          <h2 class="reveal reveal-delay-1 font-display text-vm-white mb-6" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">
+            Request a<br>Free Quote
+          </h2>
+          <p class="reveal reveal-delay-2 text-vm-silver leading-relaxed mb-10">
+            Tell us about your vehicle and the issue you're experiencing. We'll get back to you with a transparent estimate — no hidden fees, no upselling. Just honest diagnostics from people who know German cars.
+          </p>
+          <div class="reveal reveal-delay-3 space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm">Phone</div>
+                <a href="tel:+16045550134" class="text-vm-accent text-sm hover:text-vm-gold transition-colors">604-555-0134</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm">Location</div>
+                <div class="text-vm-silver text-sm">Burnaby, BC — Greater Vancouver</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-vm-accent/10 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-vm-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-vm-white font-medium text-sm">Hours</div>
+                <div class="text-vm-silver text-sm">Mon – Fri: 8:00 AM – 6:00 PM</div>
+                <div class="text-vm-silver text-sm">Sat: 9:00 AM – 4:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Right: Form -->
+        <div class="reveal reveal-delay-2">
+          <form id="quoteForm" class="bg-vm-steel/30 border border-white/5 rounded-2xl p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Full Name</label>
+                <input type="text" placeholder="Your name" class="form-input" required>
+              </div>
+              <div>
+                <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Phone</label>
+                <input type="tel" placeholder="604-555-0000" class="form-input" required>
+              </div>
+            </div>
+            <div>
+              <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Email</label>
+              <input type="email" placeholder="you@email.com" class="form-input" required>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Vehicle Make</label>
+                <select class="form-input" required>
+                  <option value="" disabled selected>Select make</option>
+                  <option>BMW</option>
+                  <option>Mercedes-Benz</option>
+                  <option>Audi</option>
+                  <option>Volkswagen</option>
+                  <option>Other European</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Vehicle Year</label>
+                <input type="text" placeholder="e.g. 2019" class="form-input">
+              </div>
+            </div>
+            <div>
+              <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Service Needed</label>
+              <select class="form-input">
+                <option value="" disabled selected>Select service</option>
+                <option>Engine Diagnostics</option>
+                <option>Brake Service</option>
+                <option>Electrical Systems</option>
+                <option>Turbo / Supercharger</option>
+                <option>Transmission Service</option>
+                <option>Suspension & Alignment</option>
+                <option>Oil Change / Maintenance</option>
+                <option>Pre-Purchase Inspection</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-vm-silver text-xs font-medium mb-2 tracking-wide uppercase">Describe the Issue</label>
+              <textarea placeholder="Tell us what's going on with your vehicle..." class="form-input" rows="4"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-vm-accent hover:bg-vm-gold text-vm-navy font-semibold py-3.5 rounded-lg transition-colors shadow-lg shadow-vm-accent/20 hover:shadow-vm-accent/30">
+              Submit Request
+            </button>
+            <p class="text-vm-silver/50 text-xs text-center">We typically respond within 2 business hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="relative border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Logo col -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-lg bg-vm-accent flex items-center justify-center">
+              <span class="font-display text-vm-navy font-extrabold text-base tracking-tight leading-none">VM</span>
+            </div>
+            <div>
+              <div class="text-vm-white font-semibold text-sm leading-tight">Venus Mechanic</div>
+              <div class="text-vm-silver text-xs">German Car Specialists</div>
+            </div>
+          </div>
+          <p class="text-vm-silver/60 text-sm leading-relaxed max-w-xs">
+            Expert diagnostics and repair for BMW, Mercedes-Benz, Audi, and Volkswagen. Serving Burnaby and the Tri-Cities since 2009.
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-vm-white font-semibold text-sm mb-4">Quick Links</h4>
+          <div class="space-y-2">
+            <a href="#about" class="block text-vm-silver/60 text-sm hover:text-vm-accent transition-colors">About Us</a>
+            <a href="#services" class="block text-vm-silver/60 text-sm hover:text-vm-accent transition-colors">Services</a>
+            <a href="#areas" class="block text-vm-silver/60 text-sm hover:text-vm-accent transition-colors">Service Areas</a>
+            <a href="#reviews" class="block text-vm-silver/60 text-sm hover:text-vm-accent transition-colors">Reviews</a>
+          </div>
+        </div>
+        <!-- Services -->
+        <div>
+          <h4 class="text-vm-white font-semibold text-sm mb-4">Services</h4>
+          <div class="space-y-2">
+            <span class="block text-vm-silver/60 text-sm">Engine Diagnostics</span>
+            <span class="block text-vm-silver/60 text-sm">Brake Service</span>
+            <span class="block text-vm-silver/60 text-sm">Transmission Service</span>
+            <span class="block text-vm-silver/60 text-sm">Suspension & Alignment</span>
+          </div>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="text-vm-white font-semibold text-sm mb-4">Contact</h4>
+          <div class="space-y-3">
+            <a href="tel:+16045550134" class="flex items-center gap-2 text-vm-silver/60 text-sm hover:text-vm-accent transition-colors">
+              <svg class="w-4 h-4 text-vm-accent/60" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              604-555-0134
+            </a>
+            <div class="flex items-center gap-2 text-vm-silver/60 text-sm">
+              <svg class="w-4 h-4 text-vm-accent/60" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              Burnaby, BC
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom bar -->
+      <div class="mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-vm-silver/40 text-xs">
+          &copy; 2026 Venus Mechanic Ltd. All rights reserved.
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-vm-silver/40 text-xs">Licensed &amp; Insured</span>
+          <span class="text-vm-silver/40 text-xs">ICBC Accredited</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CALL BUTTON -->
+  <a href="tel:+16045550134" class="sticky-call" aria-label="Call Venus Mechanic">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+  </a>
+
+  <script>
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // Navbar background on scroll
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y > 60) {
+        navbar.style.background = 'rgba(10, 22, 40, 0.92)';
+        navbar.style.backdropFilter = 'blur(12px)';
+        navbar.style.borderBottom = '1px solid rgba(255,255,255,0.05)';
+      } else {
+        navbar.style.background = 'transparent';
+        navbar.style.backdropFilter = 'none';
+        navbar.style.borderBottom = '1px solid transparent';
+      }
+      lastScroll = y;
+    });
+
+    // Mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    let menuOpen = false;
+    menuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('hidden', !menuOpen);
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        menuOpen = false;
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Form handling
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Request Sent';
+        btn.style.background = '#22c55e';
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = '';
+          btn.disabled = false;
+          this.reset();
+        }, 2500);
+      }, 1200);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = navbar.offsetHeight + 20;
+          const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selkirk Landscaping Ltd — Landscaping & Snow Removal | Selkirk MB</title>
+  <meta name="description" content="Professional landscaping supplies, snow removal, and property maintenance in Selkirk, Stonewall, Teulon, Gimli, and Winnipeg Beach. 15+ years serving the Interlake region.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            serif: ['DM Serif Display', 'serif'],
+          },
+          colors: {
+            forest: {
+              50: '#f0f7f0',
+              100: '#dceedd',
+              200: '#b8dcb9',
+              300: '#88c28b',
+              400: '#56a45b',
+              500: '#3a8840',
+              600: '#2d6d32',
+              700: '#25572a',
+              800: '#214624',
+              900: '#1c3a1f',
+              950: '#0e2011',
+            },
+            slate: {
+              850: '#1a2332',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; }
+
+    .clamp-hero {
+      font-size: clamp(2.25rem, 5vw + 1rem, 4.5rem);
+      line-height: 1.08;
+    }
+    .clamp-sub {
+      font-size: clamp(1.05rem, 1.5vw + 0.25rem, 1.35rem);
+      line-height: 1.5;
+    }
+    .clamp-section {
+      font-size: clamp(1.75rem, 3vw + 0.5rem, 2.75rem);
+      line-height: 1.15;
+    }
+    .clamp-body {
+      font-size: clamp(0.95rem, 1vw + 0.2rem, 1.1rem);
+      line-height: 1.7;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    .hero-bg {
+      background:
+        linear-gradient(170deg, rgba(14,32,17,0.85) 0%, rgba(26,35,50,0.68) 50%, rgba(14,32,17,0.82) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .monogram-ring {
+      box-shadow: 0 0 0 3px rgba(255,255,255,0.15), 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .service-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+
+    .sticky-call {
+      box-shadow: 0 4px 24px rgba(58,136,64,0.4);
+    }
+
+    .quote-input:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #3a8840;
+    }
+
+    @media (max-width: 640px) {
+      .sticky-call {
+        bottom: 16px;
+        right: 16px;
+        padding: 14px 20px;
+      }
+    }
+
+    .nav-blur {
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white flex items-center justify-center monogram-ring">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="4" y="30" font-family="DM Serif Display, serif" font-size="24" font-weight="400" fill="#1c3a1f">SL</text>
+            </svg>
+          </div>
+          <div class="hidden sm:block">
+            <span class="text-white font-semibold text-sm tracking-wide">SELKIRK LANDSCAPING</span>
+            <span class="block text-white/50 text-xs tracking-widest uppercase">Ltd</span>
+          </div>
+        </a>
+        <div class="flex items-center gap-3">
+          <a href="tel:2044850276" class="hidden md:inline-flex items-center gap-2 text-white/80 hover:text-white text-sm font-medium transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            204-485-0276
+          </a>
+          <a href="#quote" class="inline-flex items-center gap-2 bg-forest-500 hover:bg-forest-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+            Get a Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg relative min-h-[100vh] flex items-center">
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <svg class="absolute bottom-0 left-0 w-full h-32 sm:h-48" viewBox="0 0 1440 200" preserveAspectRatio="none" fill="none">
+        <path d="M0,200 L0,120 Q360,40 720,100 Q1080,160 1440,80 L1440,200 Z" fill="white" opacity="1"/>
+      </svg>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-40 sm:pb-48 relative z-10">
+      <div class="max-w-3xl">
+        <div class="reveal">
+          <p class="text-forest-300 font-semibold text-sm sm:text-base tracking-widest uppercase mb-4 sm:mb-6">Selkirk &amp; Interlake Region</p>
+        </div>
+        <h1 class="clamp-hero text-white font-serif font-normal mb-6 sm:mb-8 reveal reveal-delay-1">
+          Landscaping &amp; Snow Removal
+        </h1>
+        <p class="clamp-sub text-white/70 max-w-xl mb-8 sm:mb-10 reveal reveal-delay-2">
+          Professional landscaping supplies, snow removal, and property maintenance. Serving Selkirk, Stonewall, Teulon, Gimli, and Winnipeg Beach for over 15 years.
+        </p>
+        <div class="flex flex-wrap gap-4 reveal reveal-delay-3">
+          <a href="tel:2044850276" class="inline-flex items-center gap-2.5 bg-white text-forest-800 font-semibold px-7 py-3.5 rounded-full hover:bg-forest-50 transition-colors text-sm sm:text-base">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            204-485-0276
+          </a>
+          <a href="#services" class="inline-flex items-center gap-2 bg-forest-500/90 text-white font-semibold px-7 py-3.5 rounded-full hover:bg-forest-600 transition-colors text-sm sm:text-base">
+            Our Services
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="bg-forest-900 py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        <div class="text-center reveal">
+          <p class="text-white font-serif text-3xl sm:text-4xl mb-1">15+</p>
+          <p class="text-forest-300 text-sm sm:text-base">Years in Selkirk</p>
+        </div>
+        <div class="text-center reveal reveal-delay-1">
+          <p class="text-white font-serif text-3xl sm:text-4xl mb-1">2,000+</p>
+          <p class="text-forest-300 text-sm sm:text-base">Properties Served</p>
+        </div>
+        <div class="text-center reveal reveal-delay-2">
+          <p class="text-white font-serif text-3xl sm:text-4xl mb-1">4.7</p>
+          <p class="text-forest-300 text-sm sm:text-base">Star Rating</p>
+        </div>
+        <div class="text-center reveal reveal-delay-3">
+          <p class="text-white font-serif text-3xl sm:text-4xl mb-1">30+</p>
+          <p class="text-forest-300 text-sm sm:text-base">Verified Reviews</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 sm:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 sm:mb-20 reveal">
+        <p class="text-forest-500 font-semibold text-sm tracking-widest uppercase mb-3">What We Do</p>
+        <h2 class="clamp-section font-serif text-gray-900 mb-4">Our Services</h2>
+        <p class="clamp-body text-gray-500 max-w-2xl mx-auto">Full-service landscaping and property maintenance for residential and commercial clients across the Interlake region.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Card 1 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16M4 20l4-16h8l4 16M9 4v0M15 4v0"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Landscaping Supplies</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Topsoil, gravel, sod, mulch, and aggregate materials delivered to your site. Quality products for every project size.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal reveal-delay-1">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Snow Removal</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Reliable residential and commercial snow removal. Driveways, parking lots, and walkways cleared promptly after every snowfall.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal reveal-delay-2">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Lawn &amp; Garden Care</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Seasonal cleanup, garden bed maintenance, and lawn care programs to keep your property looking its best year-round.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal reveal-delay-1">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Property Maintenance</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Ongoing maintenance packages for commercial properties and strata. Keep your grounds pristine with scheduled service.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal reveal-delay-2">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Grading &amp; Excavation</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Professional grading, drainage solutions, and small excavation work. Proper site preparation for any project.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card bg-white rounded-2xl p-7 sm:p-8 border border-gray-100 reveal reveal-delay-3">
+          <div class="w-14 h-14 rounded-xl bg-forest-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-forest-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Delivery &amp; Hauling</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Fast delivery of landscaping materials and debris hauling. We bring what you need and take away what you don't.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / TRUST -->
+  <section id="about" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <p class="text-forest-500 font-semibold text-sm tracking-widest uppercase mb-3">About Us</p>
+          <h2 class="clamp-section font-serif text-gray-900 mb-6">Trusted Since 2009</h2>
+          <p class="clamp-body text-gray-500 mb-5">
+            Selkirk Landscaping Ltd has been a trusted partner for homeowners and businesses across the Interlake region. From our base on Morris Avenue in Selkirk, we provide dependable landscaping supplies, snow removal, and property maintenance services.
+          </p>
+          <p class="clamp-body text-gray-500 mb-8">
+            We are fully licensed and insured, and our team takes pride in delivering quality workmanship and honest, reliable service on every job.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <div class="flex items-center gap-2.5 bg-forest-50 rounded-full px-5 py-2.5">
+              <svg class="w-5 h-5 text-forest-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              <span class="text-forest-800 text-sm font-medium">Licensed &amp; Insured</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-forest-50 rounded-full px-5 py-2.5">
+              <svg class="w-5 h-5 text-forest-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span class="text-forest-800 text-sm font-medium">Locally Owned</span>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="stat-card rounded-2xl p-8 sm:p-10 bg-forest-900">
+            <div class="grid grid-cols-2 gap-6">
+              <div class="text-center">
+                <p class="text-white font-serif text-3xl sm:text-4xl mb-1">15+</p>
+                <p class="text-forest-300 text-sm">Years Experience</p>
+              </div>
+              <div class="text-center">
+                <p class="text-white font-serif text-3xl sm:text-4xl mb-1">2,000+</p>
+                <p class="text-forest-300 text-sm">Properties Served</p>
+              </div>
+              <div class="text-center">
+                <p class="text-white font-serif text-3xl sm:text-4xl mb-1">4.7</p>
+                <p class="text-forest-300 text-sm">Star Rating</p>
+              </div>
+              <div class="text-center">
+                <p class="text-white font-serif text-3xl sm:text-4xl mb-1">5</p>
+                <p class="text-forest-300 text-sm">Communities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section class="py-20 sm:py-28 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+      <p class="text-forest-500 font-semibold text-sm tracking-widest uppercase mb-3">What Clients Say</p>
+      <h2 class="clamp-section font-serif text-gray-900 mb-12">Real Reviews</h2>
+      <div class="bg-white rounded-2xl p-8 sm:p-12 border border-gray-100 shadow-sm">
+        <div class="flex justify-center gap-1 mb-5">
+          <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <blockquote class="font-serif text-xl sm:text-2xl text-gray-800 mb-6 leading-relaxed">
+          "Reliable, professional, and always on time. They've been maintaining our commercial property for years and we couldn't be happier. Highly recommend Selkirk Landscaping to anyone in the Interlake."
+        </blockquote>
+        <div class="flex items-center justify-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-forest-100 flex items-center justify-center">
+            <span class="text-forest-700 font-semibold text-sm">M.K.</span>
+          </div>
+          <div class="text-left">
+            <p class="text-gray-900 font-medium text-sm">M. Kowalski</p>
+            <p class="text-gray-400 text-xs">Commercial Client, Selkirk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 sm:mb-20 reveal">
+        <p class="text-forest-500 font-semibold text-sm tracking-widest uppercase mb-3">Where We Work</p>
+        <h2 class="clamp-section font-serif text-gray-900 mb-4">Service Areas</h2>
+        <p class="clamp-body text-gray-500 max-w-2xl mx-auto">Proudly serving communities throughout the Interlake region of Manitoba.</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 reveal">
+        <div class="bg-forest-50 rounded-xl p-6 text-center border border-forest-100">
+          <svg class="w-6 h-6 text-forest-500 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="font-semibold text-gray-900 text-sm">Selkirk</p>
+          <p class="text-gray-400 text-xs mt-1">Headquarters</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <svg class="w-6 h-6 text-gray-400 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="font-semibold text-gray-900 text-sm">Stonewall</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <svg class="w-6 h-6 text-gray-400 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="font-semibold text-gray-900 text-sm">Teulon</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <svg class="w-6 h-6 text-gray-400 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="font-semibold text-gray-900 text-sm">Gimli</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100 col-span-2 sm:col-span-1">
+          <svg class="w-6 h-6 text-gray-400 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="font-semibold text-gray-900 text-sm">Winnipeg Beach</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="quote" class="py-20 sm:py-28 bg-forest-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 sm:mb-16 reveal">
+        <p class="text-forest-300 font-semibold text-sm tracking-widest uppercase mb-3">Free Estimate</p>
+        <h2 class="clamp-section font-serif text-white mb-4">Request a Quote</h2>
+        <p class="clamp-body text-forest-300/70 max-w-xl mx-auto">Tell us about your project and we'll get back to you promptly with a free, no-obligation estimate.</p>
+      </div>
+      <form class="bg-white rounded-2xl p-6 sm:p-10 shadow-2xl reveal reveal-delay-1" onsubmit="handleQuote(event)">
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1.5">Full Name</label>
+            <input type="text" required placeholder="John Smith" class="quote-input w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 transition-shadow">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1.5">Phone Number</label>
+            <input type="tel" required placeholder="204-555-1234" class="quote-input w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 transition-shadow">
+          </div>
+        </div>
+        <div class="mb-5">
+          <label class="block text-sm font-medium text-gray-700 mb-1.5">Email Address</label>
+          <input type="email" required placeholder="john@example.com" class="quote-input w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 transition-shadow">
+        </div>
+        <div class="mb-5">
+          <label class="block text-sm font-medium text-gray-700 mb-1.5">Service Needed</label>
+          <select required class="quote-input w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 bg-white transition-shadow">
+            <option value="" disabled selected>Select a service</option>
+            <option>Landscaping Supplies</option>
+            <option>Snow Removal</option>
+            <option>Lawn &amp; Garden Care</option>
+            <option>Property Maintenance</option>
+            <option>Grading &amp; Excavation</option>
+            <option>Delivery &amp; Hauling</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="mb-6">
+          <label class="block text-sm font-medium text-gray-700 mb-1.5">Project Details</label>
+          <textarea rows="4" required placeholder="Tell us about your project — location, timeline, scope..." class="quote-input w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 transition-shadow resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-forest-500 hover:bg-forest-600 text-white font-semibold py-3.5 rounded-lg transition-colors text-sm sm:text-base">
+          Send Quote Request
+        </button>
+        <p id="form-success" class="hidden text-center text-forest-500 font-medium mt-4 text-sm">Thank you! We'll be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-950 py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+              <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <text x="4" y="30" font-family="DM Serif Display, serif" font-size="24" font-weight="400" fill="#1c3a1f">SL</text>
+              </svg>
+            </div>
+            <div>
+              <span class="text-white font-semibold text-sm">Selkirk Landscaping</span>
+              <span class="block text-gray-500 text-xs">Ltd</span>
+            </div>
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed">Professional landscaping supplies, snow removal, and property maintenance serving the Interlake region since 2009.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Services</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#services" class="text-gray-400 hover:text-white text-sm transition-colors">Landscaping Supplies</a></li>
+            <li><a href="#services" class="text-gray-400 hover:text-white text-sm transition-colors">Snow Removal</a></li>
+            <li><a href="#services" class="text-gray-400 hover:text-white text-sm transition-colors">Lawn &amp; Garden Care</a></li>
+            <li><a href="#services" class="text-gray-400 hover:text-white text-sm transition-colors">Property Maintenance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Service Areas</h4>
+          <ul class="space-y-2.5">
+            <li><span class="text-gray-400 text-sm">Selkirk</span></li>
+            <li><span class="text-gray-400 text-sm">Stonewall</span></li>
+            <li><span class="text-gray-400 text-sm">Teulon</span></li>
+            <li><span class="text-gray-400 text-sm">Gimli</span></li>
+            <li><span class="text-gray-400 text-sm">Winnipeg Beach</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Contact</h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="tel:2044850276" class="flex items-center gap-2.5 text-gray-400 hover:text-white text-sm transition-colors">
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                204-485-0276
+              </a>
+            </li>
+            <li>
+              <div class="flex items-start gap-2.5 text-gray-400 text-sm">
+                <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span>611 Morris Ave<br>Selkirk, MB R1A 1B7</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-gray-600 text-xs">&copy; 2026 Selkirk Landscaping Ltd. All rights reserved.</p>
+        <p class="text-gray-600 text-xs">Licensed &amp; Insured</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CALL BUTTON (MOBILE) -->
+  <a href="tel:2044850276" class="sticky-call fixed bottom-5 right-5 z-40 bg-forest-500 hover:bg-forest-600 text-white font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 transition-colors sm:hidden">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+    Call Now
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    function updateNav() {
+      if (window.scrollY > 60) {
+        navbar.classList.add('bg-forest-950/95', 'nav-blur', 'shadow-lg');
+      } else {
+        navbar.classList.remove('bg-forest-950/95', 'nav-blur', 'shadow-lg');
+      }
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // Quote form handler
+    function handleQuote(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Send Quote Request';
+        btn.disabled = false;
+        e.target.reset();
+        document.getElementById('form-success').classList.remove('hidden');
+        setTimeout(() => document.getElementById('form-success').classList.add('hidden'), 5000);
+      }, 1200);
+    }
+  </script>
+
+</body>
+</html>

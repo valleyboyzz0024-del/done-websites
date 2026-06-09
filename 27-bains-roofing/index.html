@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bains Roofing Inc. — 24-Hour Roofing Edmonton | Free Inspections</title>
+  <meta name="description" content="Bains Roofing Inc. provides 24-hour emergency roofing, free inspections, and residential & commercial roofing services in Edmonton, Sherwood Park, St. Albert, Spruce Grove, and Leduc. Call 825-803-5772.">
+  <meta name="keywords" content="roofing Edmonton, emergency roofing, free roof inspection, residential roofing, commercial roofing, Bains Roofing">
+  <link rel="canonical" href="https://bainsroofing.ca/">
+  <meta property="og:title" content="Bains Roofing Inc. — 24-Hour Roofing Edmonton">
+  <meta property="og:description" content="24-hour emergency roofing. Free inspections. Edmonton & area.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            roof: {
+              50: '#f0f5ff',
+              100: '#e0eaff',
+              200: '#b9d4ff',
+              300: '#7ab3ff',
+              400: '#3a8fff',
+              500: '#0a6eef',
+              600: '#0054cc',
+              700: '#003d99',
+              800: '#002b6b',
+              900: '#001a42',
+              950: '#000f29',
+            },
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    :root {
+      --clamp-sm: clamp(0.875rem, 0.8rem + 0.25vw, 1rem);
+      --clamp-base: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+      --clamp-lg: clamp(1.125rem, 1rem + 0.625vw, 1.5rem);
+      --clamp-xl: clamp(1.25rem, 1rem + 1.25vw, 2rem);
+      --clamp-2xl: clamp(1.75rem, 1.2rem + 2.75vw, 3rem);
+      --clamp-3xl: clamp(2.25rem, 1.5rem + 3.75vw, 4rem);
+      --clamp-hero: clamp(2.5rem, 1.5rem + 5vw, 5rem);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-size: var(--clamp-base);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    .hero-bg {
+      background:
+        linear-gradient(165deg, rgba(0,26,66,0.88) 0%, rgba(0,43,107,0.82) 35%, rgba(0,61,153,0.85) 65%, rgba(0,84,204,0.9) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 80%;
+      height: 200%;
+      background: radial-gradient(ellipse, rgba(251,191,36,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 120px;
+      background: linear-gradient(to top, #ffffff, transparent);
+      pointer-events: none;
+    }
+
+    .roof-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L55 30 L5 30 Z' fill='none' stroke='rgba(255,255,255,0.03)' stroke-width='1'/%3E%3C/svg%3E");
+      background-size: 60px 60px;
+    }
+
+    .monogram {
+      width: clamp(48px, 6vw, 72px);
+      height: clamp(48px, 6vw, 72px);
+      border: 3px solid rgba(251,191,36,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      font-size: clamp(1.25rem, 2vw, 2rem);
+      color: #fbbf24;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    .star { color: #fbbf24; }
+
+    .cta-primary {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      box-shadow: 0 4px 24px rgba(245,158,11,0.35);
+      transition: all 0.3s ease;
+    }
+    .cta-primary:hover {
+      box-shadow: 0 6px 32px rgba(245,158,11,0.5);
+      transform: translateY(-2px);
+    }
+
+    .cta-secondary {
+      border: 2px solid rgba(255,255,255,0.3);
+      backdrop-filter: blur(4px);
+      transition: all 0.3s ease;
+    }
+    .cta-secondary:hover {
+      border-color: rgba(255,255,255,0.6);
+      background: rgba(255,255,255,0.08);
+    }
+
+    .service-card {
+      transition: all 0.3s ease;
+      border: 1px solid #e5e7eb;
+    }
+    .service-card:hover {
+      border-color: #0a6eef;
+      box-shadow: 0 8px 32px rgba(10,110,239,0.1);
+      transform: translateY(-4px);
+    }
+
+    .area-tag {
+      transition: all 0.2s ease;
+    }
+    .area-tag:hover {
+      background: #003d99;
+      color: white;
+    }
+
+    .form-input {
+      border: 1.5px solid #d1d5db;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .form-input:focus {
+      border-color: #0a6eef;
+      box-shadow: 0 0 0 3px rgba(10,110,239,0.12);
+      outline: none;
+    }
+
+    .review-card {
+      border: 1px solid #f3f4f6;
+      transition: all 0.3s ease;
+    }
+    .review-card:hover {
+      border-color: #e5e7eb;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+
+    .sticky-call {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(0,26,66,0.97);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .sticky-call.show {
+      transform: translateY(0);
+    }
+
+    @media (min-width: 768px) {
+      .sticky-call { display: none !important; }
+    }
+
+    .stat-bar {
+      background: linear-gradient(135deg, #001a42 0%, #002b6b 100%);
+    }
+
+    .section-heading {
+      font-size: var(--clamp-2xl);
+      font-family: 'Playfair Display', serif;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .sub-heading {
+      font-size: var(--clamp-lg);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .float-anim { animation: float 4s ease-in-out infinite; }
+
+    input[type="tel"]::-webkit-inner-spin-button,
+    input[type="tel"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  </style>
+</head>
+<body class="bg-white text-roof-900 font-sans">
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="monogram">BR</div>
+          <div class="hidden sm:block">
+            <div class="font-display font-800 text-white text-lg leading-tight tracking-tight">Bains Roofing</div>
+            <div class="text-xs text-roof-200 tracking-wide uppercase">Edmonton, AB</div>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-sm text-white/70 hover:text-white transition-colors font-medium">Services</a>
+          <a href="#areas" class="text-sm text-white/70 hover:text-white transition-colors font-medium">Areas</a>
+          <a href="#reviews" class="text-sm text-white/70 hover:text-white transition-colors font-medium">Reviews</a>
+          <a href="#contact" class="text-sm text-white/70 hover:text-white transition-colors font-medium">Contact</a>
+          <a href="tel:8258035772" class="cta-primary text-sm font-semibold text-roof-900 px-5 py-2.5 rounded-lg inline-flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            825-803-5772
+          </a>
+        </div>
+        <a href="tel:8258035772" class="md:hidden cta-primary text-sm font-semibold text-roof-900 px-4 py-2 rounded-lg flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+          Call
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-bg roof-pattern min-h-screen flex items-center relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-32 relative z-10">
+      <div class="max-w-3xl">
+        <div class="flex items-center gap-3 mb-6 reveal">
+          <div class="h-px w-12 bg-gold-400/60"></div>
+          <span class="text-gold-400 text-sm font-semibold tracking-widest uppercase">Edmonton's Trusted Roofers</span>
+        </div>
+        <h1 class="text-white font-display font-900 leading-[1.05] mb-6 reveal reveal-delay-1" style="font-size: var(--clamp-hero);">
+          24-Hour Roofing.<br>
+          <span class="text-gold-400">Free Inspections.</span><br>
+          Edmonton.
+        </h1>
+        <p class="text-roof-200 text-lg md:text-xl max-w-xl mb-10 leading-relaxed reveal reveal-delay-2">
+          Emergency or routine — Bains Roofing delivers fast, reliable roofing solutions across Edmonton and surrounding areas. Licensed. Insured. Always free inspections.
+        </p>
+        <div class="flex flex-wrap gap-4 mb-12 reveal reveal-delay-3">
+          <a href="tel:8258035772" class="cta-primary text-roof-900 font-bold px-8 py-4 rounded-xl inline-flex items-center gap-3 text-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            825-803-5772
+          </a>
+          <a href="#contact" class="cta-secondary text-white font-semibold px-8 py-4 rounded-xl text-lg">
+            Get Free Inspection
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 text-sm text-roof-300 reveal reveal-delay-3">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <span>4.8 Stars &middot; 50+ Reviews</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span>Licensed &amp; Insured</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stat-bar py-8 md:py-10 relative -mt-1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+        <div class="text-center reveal">
+          <div class="text-gold-400 font-display font-900 text-3xl md:text-4xl">15+</div>
+          <div class="text-roof-300 text-sm mt-1 font-medium">Years in Edmonton</div>
+        </div>
+        <div class="text-center reveal reveal-delay-1">
+          <div class="text-gold-400 font-display font-900 text-3xl md:text-4xl">4,000+</div>
+          <div class="text-roof-300 text-sm mt-1 font-medium">Inspections Completed</div>
+        </div>
+        <div class="text-center reveal reveal-delay-2">
+          <div class="text-gold-400 font-display font-900 text-3xl md:text-4xl">24/7</div>
+          <div class="text-roof-300 text-sm mt-1 font-medium">Emergency Service</div>
+        </div>
+        <div class="text-center reveal reveal-delay-3">
+          <div class="text-gold-400 font-display font-900 text-3xl md:text-4xl">100%</div>
+          <div class="text-roof-300 text-sm mt-1 font-medium">Free Inspections</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="h-px w-10 bg-roof-200"></div>
+          <span class="text-roof-500 text-sm font-semibold tracking-widest uppercase">What We Do</span>
+          <div class="h-px w-10 bg-roof-200"></div>
+        </div>
+        <h2 class="section-heading text-roof-950 mb-4">Roofing Services</h2>
+        <p class="text-roof-600 max-w-2xl mx-auto">From emergency repairs to full replacements, we handle every roofing need with precision and care.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="service-card bg-white rounded-2xl p-8 text-center reveal">
+          <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4.5c-.77-.833-2.694-.833-3.464 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"></path></svg>
+          </div>
+          <h3 class="font-display font-800 text-xl text-roof-950 mb-3">Emergency Roofing</h3>
+          <p class="text-roof-600 text-sm leading-relaxed">Storm damage, leaks, or sudden failures. We respond 24/7 to protect your property when every minute counts.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 text-center reveal reveal-delay-1">
+          <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="font-display font-800 text-xl text-roof-950 mb-3">Free Inspections</h3>
+          <p class="text-roof-600 text-sm leading-relaxed">Comprehensive roof assessments at no cost. We identify issues early and provide honest, transparent recommendations.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 text-center reveal reveal-delay-2">
+          <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-roof-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+          </div>
+          <h3 class="font-display font-800 text-xl text-roof-950 mb-3">Residential Roofing</h3>
+          <p class="text-roof-600 text-sm leading-relaxed">Complete home roofing solutions — shingle repair, full replacements, ventilation, and ice dam prevention.</p>
+        </div>
+        <div class="service-card bg-white rounded-2xl p-8 text-center reveal reveal-delay-3">
+          <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <h3 class="font-display font-800 text-xl text-roof-950 mb-3">Commercial Roofing</h3>
+          <p class="text-roof-600 text-sm leading-relaxed">Flat roofs, TPO, EPDM, and metal systems for businesses. Maintenance programs and warranty-backed installations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-20 md:py-28 bg-roof-50/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="h-px w-10 bg-roof-300"></div>
+            <span class="text-roof-500 text-sm font-semibold tracking-widest uppercase">Why Bains Roofing</span>
+          </div>
+          <h2 class="section-heading text-roof-950 mb-6">Edmonton's Roofing Experts Since 2009</h2>
+          <p class="text-roof-600 mb-8 leading-relaxed">When your roof needs attention, you need a team that shows up fast, does it right, and stands behind their work. That's the Bains promise.</p>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-roof-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-roof-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-roof-900 mb-1">24/7 Emergency Response</h4>
+                <p class="text-roof-600 text-sm">Storm at 2 AM? We're on our way. Emergency response across Edmonton and surrounding areas.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-roof-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-roof-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-roof-900 mb-1">Licensed &amp; Fully Insured</h4>
+                <p class="text-roof-600 text-sm">Complete protection for you and your property. WCB compliant, liability covered, peace of mind guaranteed.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-roof-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-roof-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-roof-900 mb-1">Honest, Transparent Quotes</h4>
+                <p class="text-roof-600 text-sm">No hidden fees. No pressure. Just clear pricing and straightforward recommendations you can trust.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-roof-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-roof-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-roof-900 mb-1">Quality Materials &amp; Workmanship</h4>
+                <p class="text-roof-600 text-sm">Manufacturer-certified installations with extended warranties. We use only premium products built for Alberta weather.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="bg-white rounded-3xl p-10 shadow-xl shadow-roof-900/5 border border-roof-100">
+            <div class="flex items-center gap-4 mb-8">
+              <div class="monogram">BR</div>
+              <div>
+                <div class="font-display font-800 text-roof-950 text-xl">Bains Roofing Inc.</div>
+                <div class="text-roof-500 text-sm">Edmonton, Alberta</div>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-center gap-3 text-roof-700">
+                <svg class="w-5 h-5 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <span class="text-sm">10055 106 St NW, Edmonton, AB T5J 2Y2</span>
+              </div>
+              <div class="flex items-center gap-3 text-roof-700">
+                <svg class="w-5 h-5 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                <a href="tel:8258035772" class="text-sm font-semibold text-roof-600 hover:text-roof-800 transition-colors">825-803-5772</a>
+              </div>
+              <div class="flex items-center gap-3 text-roof-700">
+                <svg class="w-5 h-5 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <span class="text-sm">Available 24/7 for emergencies</span>
+              </div>
+              <div class="flex items-center gap-3 text-roof-700">
+                <svg class="w-5 h-5 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                <span class="text-sm">Licensed &amp; Insured in Alberta</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="h-px w-10 bg-roof-200"></div>
+          <span class="text-roof-500 text-sm font-semibold tracking-widest uppercase">Coverage</span>
+          <div class="h-px w-10 bg-roof-200"></div>
+        </div>
+        <h2 class="section-heading text-roof-950 mb-4">Service Areas</h2>
+        <p class="text-roof-600 max-w-2xl mx-auto">Proudly serving Edmonton and surrounding communities across the greater Edmonton region.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto reveal">
+        <span class="area-tag bg-roof-900 text-white px-6 py-3 rounded-full font-semibold text-sm cursor-default">Edmonton</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Sherwood Park</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">St. Albert</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Spruce Grove</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Leduc</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Fort Saskatchewan</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Beaumont</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Devon</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Morinville</span>
+        <span class="area-tag bg-roof-100 text-roof-700 px-6 py-3 rounded-full font-semibold text-sm cursor-default">Stone Creek</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 md:py-28 bg-roof-50/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="h-px w-10 bg-roof-200"></div>
+          <span class="text-roof-500 text-sm font-semibold tracking-widest uppercase">Testimonials</span>
+          <div class="h-px w-10 bg-roof-200"></div>
+        </div>
+        <h2 class="section-heading text-roof-950 mb-4">What Our Clients Say</h2>
+        <p class="text-roof-600 max-w-2xl mx-auto">Over 50 five-star reviews from homeowners and businesses across Edmonton.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="review-card bg-white rounded-2xl p-8 reveal">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          </div>
+          <p class="text-roof-700 text-sm leading-relaxed mb-6">"Called at midnight after a windstorm took off several shingles. Bains Roofing had a crew at my house by 6 AM. Professional, fast, and the repair looks perfect. Highly recommend."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-roof-100 rounded-full flex items-center justify-center font-bold text-roof-600 text-sm">MR</div>
+            <div>
+              <div class="font-semibold text-roof-900 text-sm">Michael R.</div>
+              <div class="text-roof-500 text-xs">Edmonton Homeowner</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card bg-white rounded-2xl p-8 reveal reveal-delay-1">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          </div>
+          <p class="text-roof-700 text-sm leading-relaxed mb-6">"Needed a full roof replacement on our commercial building in Sherwood Park. Bains Roofing gave us a fair quote, finished on schedule, and the quality is outstanding. Great team."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-roof-100 rounded-full flex items-center justify-center font-bold text-roof-600 text-sm">SK</div>
+            <div>
+              <div class="font-semibold text-roof-900 text-sm">Sarah K.</div>
+              <div class="text-roof-500 text-xs">Sherwood Park Business Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card bg-white rounded-2xl p-8 reveal reveal-delay-2">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            <svg class="w-5 h-5 star" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          </div>
+          <p class="text-roof-700 text-sm leading-relaxed mb-6">"The free inspection caught damage we didn't even know about. They explained everything clearly, no pressure. The crew was respectful of our property. Will definitely use again."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-roof-100 rounded-full flex items-center justify-center font-bold text-roof-600 text-sm">JT</div>
+            <div>
+              <div class="font-semibold text-roof-900 text-sm">James T.</div>
+              <div class="text-roof-500 text-xs">St. Albert Homeowner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="contact" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <div class="reveal">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="h-px w-10 bg-roof-200"></div>
+            <span class="text-roof-500 text-sm font-semibold tracking-widest uppercase">Get Started</span>
+          </div>
+          <h2 class="section-heading text-roof-950 mb-6">Request a Free Quote</h2>
+          <p class="text-roof-600 mb-8 leading-relaxed">Fill out the form and we'll get back to you within 2 hours during business hours. For emergencies, call us directly.</p>
+          <div class="bg-roof-50 rounded-2xl p-8 mb-8">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="monogram" style="width:44px;height:44px;font-size:1rem;">BR</div>
+              <div>
+                <div class="font-semibold text-roof-900">Bains Roofing Inc.</div>
+                <div class="text-roof-500 text-sm">Licensed &amp; Insured in Alberta</div>
+              </div>
+            </div>
+            <div class="space-y-3 text-sm text-roof-700">
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                10055 106 St NW, Edmonton, AB T5J 2Y2
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                <a href="tel:8258035772" class="font-semibold text-roof-600 hover:text-roof-800 transition-colors">825-803-5772</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-roof-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Available 24/7 for emergencies
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <form id="quoteForm" class="bg-roof-50/60 rounded-3xl p-8 md:p-10 border border-roof-100">
+            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+              <div>
+                <label for="firstName" class="block text-sm font-semibold text-roof-800 mb-2">First Name</label>
+                <input type="text" id="firstName" name="firstName" required class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm" placeholder="John">
+              </div>
+              <div>
+                <label for="lastName" class="block text-sm font-semibold text-roof-800 mb-2">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm" placeholder="Smith">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-roof-800 mb-2">Phone</label>
+                <input type="tel" id="phone" name="phone" required class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm" placeholder="780-555-1234">
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-semibold text-roof-800 mb-2">Email</label>
+                <input type="email" id="email" name="email" required class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm" placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="mb-5">
+              <label for="service" class="block text-sm font-semibold text-roof-800 mb-2">Service Needed</label>
+              <select id="service" name="service" required class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm appearance-none">
+                <option value="">Select a service</option>
+                <option value="emergency">Emergency Repair</option>
+                <option value="inspection">Free Inspection</option>
+                <option value="residential">Residential Roofing</option>
+                <option value="commercial">Commercial Roofing</option>
+                <option value="replacement">Full Replacement</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="mb-5">
+              <label for="message" class="block text-sm font-semibold text-roof-800 mb-2">Tell Us About Your Project</label>
+              <textarea id="message" name="message" rows="4" class="form-input w-full px-4 py-3 rounded-xl bg-white text-roof-900 text-sm resize-none" placeholder="Describe your roofing needs..."></textarea>
+            </div>
+            <button type="submit" class="w-full cta-primary text-roof-900 font-bold px-8 py-4 rounded-xl text-lg flex items-center justify-center gap-3">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+              Send Request
+            </button>
+            <p class="text-center text-roof-500 text-xs mt-4">We respond within 2 hours during business hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-roof-950 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <div class="monogram" style="width:44px;height:44px;font-size:1rem;">BR</div>
+            <div>
+              <div class="font-display font-800 text-white text-lg">Bains Roofing</div>
+              <div class="text-roof-400 text-xs tracking-wide">Edmonton, AB</div>
+            </div>
+          </div>
+          <p class="text-roof-400 text-sm leading-relaxed max-w-xs">24-hour emergency roofing, free inspections, and reliable residential &amp; commercial roofing services across Edmonton and area.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#services" class="text-roof-400 text-sm hover:text-white transition-colors">Services</a></li>
+            <li><a href="#areas" class="text-roof-400 text-sm hover:text-white transition-colors">Service Areas</a></li>
+            <li><a href="#reviews" class="text-roof-400 text-sm hover:text-white transition-colors">Reviews</a></li>
+            <li><a href="#contact" class="text-roof-400 text-sm hover:text-white transition-colors">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">Contact</h4>
+          <div class="space-y-3">
+            <a href="tel:8258035772" class="flex items-center gap-3 text-roof-400 text-sm hover:text-white transition-colors">
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+              825-803-5772
+            </a>
+            <div class="flex items-start gap-3 text-roof-400 text-sm">
+              <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              10055 106 St NW<br>Edmonton, AB T5J 2Y2
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-roof-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-roof-500 text-xs">&copy; 2026 Bains Roofing Inc. All rights reserved.</p>
+        <p class="text-roof-600 text-xs">Licensed &amp; Insured in Alberta &middot; Edmonton Roofing Contractors</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BAR -->
+  <div id="stickyCall" class="sticky-call">
+    <div class="flex items-center justify-between px-4 py-3 max-w-lg mx-auto">
+      <div>
+        <div class="text-white text-sm font-semibold">Need a roofer now?</div>
+        <div class="text-roof-300 text-xs">24/7 Emergency Service</div>
+      </div>
+      <a href="tel:8258035772" class="cta-primary text-roof-900 font-bold px-5 py-3 rounded-xl flex items-center gap-2 text-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+  <!-- SCROLL REVEAL + NAV + STICKY BAR SCRIPTS -->
+  <script>
+    // Scroll reveal with Intersection Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -60px 0px'
+    });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Navbar background on scroll
+    const navbar = document.getElementById('navbar');
+    const stickyBar = document.getElementById('stickyCall');
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      if (scrollY > 80) {
+        navbar.classList.add('bg-roof-950/95', 'backdrop-blur-md', 'shadow-lg');
+        navbar.classList.remove('bg-transparent');
+      } else {
+        navbar.classList.remove('bg-roof-950/95', 'backdrop-blur-md', 'shadow-lg');
+        navbar.classList.add('bg-transparent');
+      }
+
+      // Show sticky call bar on mobile after scrolling past hero
+      if (scrollY > window.innerHeight * 0.6) {
+        stickyBar.classList.add('show');
+      } else {
+        stickyBar.classList.remove('show');
+      }
+    });
+
+    // Trigger scroll event on load to set initial state
+    window.dispatchEvent(new Event('scroll'));
+
+    // Form handling
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Sending...';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Request Sent!';
+        btn.classList.remove('cta-primary');
+        btn.classList.add('bg-green-600', 'text-white');
+
+        setTimeout(() => {
+          btn.innerHTML = originalHTML;
+          btn.disabled = false;
+          btn.classList.add('cta-primary');
+          btn.classList.remove('bg-green-600', 'text-white');
+          this.reset();
+        }, 3000);
+      }, 1500);
+    });
+  </script>
+</body>
+</html>

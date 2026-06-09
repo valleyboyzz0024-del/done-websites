@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chilliwack Business Websites | Local Business Directory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: #0F172A; color: #E2E8F0; min-height: 100vh; }
+        
+        .header { text-align: center; padding: 80px 20px 40px; }
+        .header h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 15px; background: linear-gradient(135deg, #F59E0B, #EF4444, #8B5CF6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .header p { font-size: 1.1rem; color: #94A3B8; max-width: 600px; margin: 0 auto; }
+        
+        .categories { max-width: 1200px; margin: 0 auto; padding: 0 20px 60px; }
+        
+        .category { margin-bottom: 50px; }
+        .category-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #334155; display: flex; align-items: center; gap: 10px; }
+        .category-icon { font-size: 1.5rem; }
+        
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 25px; }
+        
+        .card { background: #1E293B; border-radius: 12px; padding: 30px; border: 1px solid #334155; transition: all 0.3s ease; display: flex; flex-direction: column; }
+        .card:hover { transform: translateY(-5px); border-color: #F59E0B; box-shadow: 0 10px 30px rgba(245, 158, 11, 0.1); }
+        
+        .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+        .card-name { font-size: 1.2rem; font-weight: 700; color: #F1F5F9; }
+        .card-rating { background: #F59E0B; color: #0F172A; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: 700; white-space: nowrap; }
+        
+        .card-category { font-size: 0.8rem; color: #F59E0B; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+        .card-desc { font-size: 0.9rem; color: #94A3B8; margin-bottom: 15px; flex-grow: 1; line-height: 1.6; }
+        .card-details { font-size: 0.85rem; color: #64748B; margin-bottom: 15px; }
+        .card-details span { display: block; margin-bottom: 4px; }
+        
+        .card-link { display: inline-block; background: #F59E0B; color: #0F172A; padding: 10px 24px; border-radius: 6px; font-weight: 700; font-size: 0.9rem; text-decoration: none; transition: all 0.3s ease; text-align: center; }
+        .card-link:hover { background: #FBBF24; transform: translateY(-1px); }
+        
+        .footer { text-align: center; padding: 40px 20px; border-top: 1px solid #1E293B; }
+        .footer p { color: #475569; font-size: 0.85rem; }
+        
+        @media (max-width: 768px) {
+            .cards { grid-template-columns: 1fr; }
+            .header h1 { font-size: 1.8rem; }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Chilliwack Business Websites</h1>
+        <p>Professional websites created for local businesses in Chilliwack and the Fraser Valley. Click any card to visit the website.</p>
+    </div>
+    
+    <div class="categories">
+        <!-- Upholstery -->
+        <div class="category">
+            <div class="category-title"><span class="category-icon">🛋️</span> Upholstery Services</div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Rogers Upholstery Salon</div>
+                        <div class="card-rating">⭐ 4.0</div>
+                    </div>
+                    <div class="card-category">Upholstery</div>
+                    <div class="card-desc">Custom Canadian-made furniture for your home or business. Artisan upholstery to restore what matters. Over 40 years of experience with Van Gogh Designs furniture.</div>
+                    <div class="card-details">
+                        <span>📍 #7-315 Upper Ganges Rd, Salt Spring Island, BC</span>
+                        <span>📞 250-931-2505</span>
+                    </div>
+                    <a href="rogers-upholstery/index.html" class="card-link">View Website →</a>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Leo's Custom Upholstery</div>
+                        <div class="card-rating">⭐ 5.0</div>
+                    </div>
+                    <div class="card-category">Upholstery</div>
+                    <div class="card-desc">The best around for auto seat covers and upholstery in Chilliwack. Perfect 5-star rating with community recommendations for quality work and reasonable prices.</div>
+                    <div class="card-details">
+                        <span>📍 47915 Edwards Rd, Chilliwack, BC</span>
+                        <span>📞 (604) 858-6080</span>
+                    </div>
+                    <a href="leos-custom-upholstery/index.html" class="card-link">View Website →</a>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Slipcovers Plus Upholstery</div>
+                        <div class="card-rating">⭐ 4.0</div>
+                    </div>
+                    <div class="card-category">Upholstery</div>
+                    <div class="card-desc">Family-owned with over 30 years of experience. Custom slipcovers, re-upholstery, and fabric work for homes and RVs. Run by Brenda Tomani and Michael Roche.</div>
+                    <div class="card-details">
+                        <span>📍 9795 McNaught Rd, Chilliwack, BC</span>
+                        <span>📞 (604) 795-4314</span>
+                    </div>
+                    <a href="slipcovers-plus/index.html" class="card-link">View Website →</a>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Covercraft Upholstery</div>
+                        <div class="card-rating">⭐ 4.0</div>
+                    </div>
+                    <div class="card-category">Upholstery</div>
+                    <div class="card-desc">Professional upholstery services for residential, commercial, and automotive needs. Serving the Fraser Valley with quality craftsmanship.</div>
+                    <div class="card-details">
+                        <span>📍 Serving Fraser Valley & Surrounding Area</span>
+                        <span>📞 (604) 750-8483</span>
+                    </div>
+                    <a href="covercraft-upholstery/index.html" class="card-link">View Website →</a>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Premium-Fit Auto Upholstery</div>
+                        <div class="card-rating">⭐ 4.5</div>
+                    </div>
+                    <div class="card-category">Upholstery & Glass</div>
+                    <div class="card-desc">Locally owned since 1993. Auto, marine, and industrial upholstery plus auto glass services. Exceptional personal service with quality second to none.</div>
+                    <div class="card-details">
+                        <span>📍 2-2345 Windsor St, Abbotsford, BC</span>
+                        <span>📞 (604) 855-1556</span>
+                    </div>
+                    <a href="premium-fit-auto/index.html" class="card-link">View Website →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Glass Repair -->
+        <div class="category">
+            <div class="category-title"><span class="category-icon">🪟</span> Glass Repair</div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Fraser Valley Custom Glass</div>
+                        <div class="card-rating">⭐ 4.0</div>
+                    </div>
+                    <div class="card-category">Glass Repair</div>
+                    <div class="card-desc">The leader in glass repair in Chilliwack. Free estimates, 24-hour emergency service, residential and commercial glass repair. We cut, polish, and install glass with speed and reliability.</div>
+                    <div class="card-details">
+                        <span>📍 8968 Young Road, Chilliwack, BC</span>
+                        <span>📞 604-792-2998 | 🚨 Emergency: 604-792-2045</span>
+                    </div>
+                    <a href="fraser-valley-glass/index.html" class="card-link">View Website →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Appliance Repair -->
+        <div class="category">
+            <div class="category-title"><span class="category-icon">🔧</span> Appliance Repair</div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Home Valley Services</div>
+                        <div class="card-rating">⭐ 4.5</div>
+                    </div>
+                    <div class="card-category">Appliance Repair</div>
+                    <div class="card-desc">Fully bonded, insured, and certified appliance repair technicians. Mobile service that comes to you. English & Spanish speaking. All major appliance repair and installation.</div>
+                    <div class="card-details">
+                        <span>📍 Chilliwack, BC (Mobile Service)</span>
+                        <span>📞 604-701-2531 | 604-703-4352</span>
+                    </div>
+                    <a href="home-valley-services/index.html" class="card-link">View Website →</a>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Rainer Dessau Appliance Repair</div>
+                        <div class="card-rating">⭐ 4.0</div>
+                    </div>
+                    <div class="card-category">Appliance Repair</div>
+                    <div class="card-desc">Reliable appliance repair and service to the Chilliwack area. Professional and knowledgeable service for all major household appliances.</div>
+                    <div class="card-details">
+                        <span>📍 6339 Silverthorne Rd, Chilliwack, BC</span>
+                        <span>📞 604-798-6686</span>
+                    </div>
+                    <a href="rainer-dessau/index.html" class="card-link">View Website →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Home Repair -->
+        <div class="category">
+            <div class="category-title"><span class="category-icon">🏠</span> Mobile Home Repair</div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-name">Mobile Axle Surgeon</div>
+                        <div class="card-rating">⭐ 4.5</div>
+                    </div>
+                    <div class="card-category">Mobile Home Repair</div>
+                    <div class="card-desc">Manufactured and mobile home axle specialists since 2006. Owned by Sashi Nair. Mobile on-site service for axle repair, replacement, undercarriage repair, and safety inspections.</div>
+                    <div class="card-details">
+                        <span>📍 10969 141A St, Surrey, BC (Serving Fraser Valley)</span>
+                        <span>📞 (604) 765-0782</span>
+                    </div>
+                    <a href="mobile-axle-surgeon/index.html" class="card-link">View Website →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>Websites created for Chilliwack & Fraser Valley local businesses • 2025</p>
+    </div>
+</body>
+</html>

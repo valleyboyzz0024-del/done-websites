@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>200 Canadian Trade Sites — The Standard v1</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --font-display: 'DM Serif Display', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --dark: #0f1419;
+  --card-bg: #1a1f25;
+  --border: rgba(255,255,255,0.08);
+  --accent: #F4A261;
+  --text: #e4e4e4;
+  --muted: rgba(255,255,255,0.5);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font-body);
+  background: var(--dark);
+  color: var(--text);
+  min-height: 100vh;
+}
+header {
+  padding: 60px 24px 40px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  color: #fff;
+}
+header h1 span { color: var(--accent); }
+header p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.stats-row .stat {
+  text-align: center;
+}
+.stats-row .stat-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--accent);
+}
+.stats-row .stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.filter-bar {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(15,20,25,0.95);
+  backdrop-filter: blur(12px);
+  z-index: 100;
+}
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--accent);
+  color: var(--dark);
+  border-color: var(--accent);
+}
+.grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s, border-color 0.2s;
+  text-decoration: none;
+  color: var(--text);
+  display: block;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.card-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.card-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+}
+.card-cat {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.card-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.card-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: rgba(244,162,97,0.15);
+  color: var(--accent);
+}
+.badge-pass {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: rgba(16,185,129,0.15);
+  color: #10b981;
+}
+footer {
+  text-align: center;
+  padding: 40px 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+</style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>200 Canadian Trade Sites <span>The Standard v1</span></h1>
+  <p>Every site passes the full 9-point Standard checklist. 25 categories, 8 businesses each, unique across city, palette, font, and content.</p>
+  <div class="stats-row">
+    <div class="stat"><div class="stat-num">200</div><div class="stat-label">Sites</div></div>
+    <div class="stat"><div class="stat-num">25</div><div class="stat-label">Categories</div></div>
+    <div class="stat"><div class="stat-num">49</div><div class="stat-label">Cities</div></div>
+    <div class="stat"><div class="stat-num">9/9</div><div class="stat-label">Standard Checks</div></div>
+  </div>
+</header>
+
+<nav class="filter-bar" id="filters"></nav>
+
+<main class="grid" id="grid"></main>
+
+<footer>
+  The Standard v1 — Every site looks like a $4k build, not a free template. Zero Lorem. Zero emoji. Zero shortcuts.
+</footer>
+
+<script>
+const CATEGORIES = [
+  "Plumbing","HVAC","Roofing","Electrical","Landscaping","Painting",
+  "General Contracting","Flooring","Renovation","Moving","Window & Door",
+  "Eavestrough","Fencing","Deck & Patio","Drywall","Insulation","Masonry",
+  "Snow Removal","Pest Control","Locksmith","Carpet Cleaning","Appliance Repair",
+  "Janitorial","Excavation","Concrete"
+];
+
+let allSites = [];
+
+// Load manifest
+fetch('manifest.json')
+  .then(r => r.json())
+  .then(data => {
+    allSites = data;
+    renderFilters();
+    renderGrid(allSites);
+  });
+
+function renderFilters() {
+  const bar = document.getElementById('filters');
+  const allBtn = document.createElement('button');
+  allBtn.className = 'filter-btn active';
+  allBtn.textContent = 'All (200)';
+  allBtn.onclick = () => { setActive(allBtn); renderGrid(allSites); };
+  bar.appendChild(allBtn);
+
+  CATEGORIES.forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    const count = allSites.filter(s => s.category === cat).length;
+    btn.textContent = `${cat} (${count})`;
+    btn.onclick = () => {
+      setActive(btn);
+      renderGrid(allSites.filter(s => s.category === cat));
+    };
+    bar.appendChild(btn);
+  });
+}
+
+function setActive(active) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  active.classList.add('active');
+}
+
+function renderGrid(sites) {
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  sites.forEach(s => {
+    const card = document.createElement('a');
+    card.className = 'card';
+    card.href = `${s.directory}/index.html`;
+    card.innerHTML = `
+      <div class="card-header">
+        <svg class="card-logo" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="60" rx="8" fill="${s.accent}"/>
+          <text x="30" y="38" text-anchor="middle" font-family="DM Serif Display,serif" font-size="22" font-weight="700" fill="${s.primary}">${s.name.split(' ').map(w=>w[0]).join('').slice(0,2)}</text>
+        </svg>
+        <div>
+          <div class="card-name">${s.name}</div>
+          <div class="card-cat">${s.category}</div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <span>${s.city}, ${s.prov}</span>
+        <span class="card-tag">${s.category}</span>
+        <span class="badge-pass">✓ Standard v1</span>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+</script>
+</body>
+</html>

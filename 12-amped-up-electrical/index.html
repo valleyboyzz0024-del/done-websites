@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amped Up Electrical Service — Invermere, BC | Columbia Valley Electrician</title>
+  <meta name="description" content="Licensed electrical contractor serving Invermere, Windermere, Columbia Valley, Radium, and Golden. Residential, commercial & industrial electrical services. Call 250-342-1191.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Oswald', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+              800: '#92400e',
+              900: '#78350f',
+            },
+            slate: {
+              950: '#0b1120',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+
+    .font-heading { font-family: 'Oswald', sans-serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeLeft {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeRight {
+      from { opacity: 0; transform: translateX(40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.4); }
+      50% { box-shadow: 0 0 20px 8px rgba(251, 191, 36, 0.15); }
+    }
+
+    .reveal { opacity: 0; }
+    .reveal.visible { animation: fadeUp 0.7s ease-out forwards; }
+    .reveal-left.visible { animation: fadeLeft 0.7s ease-out forwards; }
+    .reveal-right.visible { animation: fadeRight 0.7s ease-out forwards; }
+    .reveal-scale.visible { animation: scaleIn 0.6s ease-out forwards; }
+
+    .delay-100 { animation-delay: 0.1s !important; }
+    .delay-200 { animation-delay: 0.2s !important; }
+    .delay-300 { animation-delay: 0.3s !important; }
+    .delay-400 { animation-delay: 0.4s !important; }
+    .delay-500 { animation-delay: 0.5s !important; }
+
+    .hero-bg {
+      background:
+        linear-gradient(135deg, rgba(11,17,32,0.88) 0%, rgba(26,39,68,0.82) 40%, rgba(45,58,92,0.85) 70%, rgba(26,39,68,0.9) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .mountain-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23fbbf24' fill-opacity='0.06' d='M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,250.7C960,235,1056,181,1152,165.3C1248,149,1344,171,1392,181.3L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3Cpath fill='%23f59e0b' fill-opacity='0.04' d='M0,288L48,272C96,256,192,224,288,213.3C384,203,480,213,576,229.3C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+      background-size: cover;
+      background-position: bottom;
+    }
+
+    .sticky-call {
+      animation: pulse-glow 2.5s ease-in-out infinite;
+    }
+
+    .star-fill { color: #fbbf24; }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.3);
+      border-color: #f59e0b;
+    }
+
+    @media (max-width: 640px) {
+      .hero-title { font-size: clamp(2rem, 8vw, 3rem) !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-gray-100 antialiased">
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-500 rounded-lg flex items-center justify-center font-heading font-bold text-slate-950 text-lg sm:text-xl tracking-tight group-hover:bg-brand-400 transition-colors">AU</div>
+          <div class="hidden sm:block">
+            <span class="font-heading text-lg font-semibold tracking-wide text-white">AMPED UP</span>
+            <span class="block text-[11px] tracking-[0.2em] text-brand-400 font-medium uppercase -mt-1">Electrical Service</span>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Services</a>
+          <a href="#about" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">About</a>
+          <a href="#areas" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Service Areas</a>
+          <a href="#reviews" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Reviews</a>
+          <a href="#contact" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Contact</a>
+        </div>
+        <a href="tel:2503421191" class="flex items-center gap-2 bg-brand-500 hover:bg-brand-400 text-slate-950 font-heading font-semibold text-sm sm:text-base px-4 sm:px-5 py-2.5 rounded-lg transition-all hover:scale-105">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          250-342-1191
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-bg relative min-h-screen flex items-center overflow-hidden">
+    <!-- Mountain SVG decoration -->
+    <div class="absolute bottom-0 left-0 right-0 pointer-events-none">
+      <svg viewBox="0 0 1440 400" class="w-full" preserveAspectRatio="none">
+        <path d="M0,400 L0,280 L120,200 L200,260 L320,160 L400,220 L480,120 L560,180 L640,80 L720,160 L800,100 L880,200 L960,140 L1040,220 L1120,160 L1200,240 L1280,180 L1360,260 L1440,200 L1440,400 Z" fill="#0f172a" opacity="0.5"/>
+        <path d="M0,400 L0,320 L100,260 L200,300 L340,220 L440,280 L540,200 L640,260 L740,180 L840,240 L940,200 L1040,280 L1140,220 L1240,300 L1340,240 L1440,280 L1440,400 Z" fill="#0b1120" opacity="0.8"/>
+        <path d="M0,400 L0,340 L180,300 L300,340 L420,290 L540,330 L660,280 L780,320 L900,290 L1020,340 L1140,300 L1260,340 L1380,310 L1440,340 L1440,400 Z" fill="#0b1120"/>
+      </svg>
+    </div>
+
+    <!-- Grid overlay -->
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(rgba(251,191,36,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(251,191,36,0.3) 1px, transparent 1px); background-size: 60px 60px;"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-32 sm:pt-32 sm:pb-40">
+      <div class="max-w-3xl">
+        <div class="reveal inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+          <span class="w-2 h-2 bg-brand-400 rounded-full animate-pulse"></span>
+          <span class="text-brand-400 text-sm font-medium tracking-wide">Serving the Columbia Valley Since 2012</span>
+        </div>
+        <h1 class="hero-title font-heading font-bold text-white leading-[0.95] tracking-tight mb-6" style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
+          Reliable Electrical<br>
+          <span class="text-brand-400">Service</span> — Columbia<br>
+          Valley <span class="text-brand-400">&amp; Beyond</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-gray-400 max-w-xl mb-10 leading-relaxed">
+          Professional residential, commercial, and industrial electrical solutions for Invermere, Windermere, Radium, Golden, and the entire Columbia Valley.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="tel:2503421191" class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-400 text-slate-950 font-heading font-semibold text-lg px-8 py-4 rounded-xl transition-all hover:scale-105 hover:shadow-lg hover:shadow-brand-500/20">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Call Now — 250-342-1191
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 border-2 border-gray-600 hover:border-brand-400 text-gray-300 hover:text-brand-400 font-heading font-semibold text-lg px-8 py-4 rounded-xl transition-all">
+            Get a Free Quote
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+        <div class="mt-12 flex items-center gap-6 text-sm text-gray-500">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Licensed &amp; Insured
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Free Estimates
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            24/7 Emergency
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="relative bg-slate-900 border-y border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+        <div class="reveal text-center">
+          <div class="font-heading text-3xl sm:text-4xl font-bold text-brand-400">12+</div>
+          <div class="text-sm text-gray-400 mt-1">Years in Columbia Valley</div>
+        </div>
+        <div class="reveal delay-100 text-center">
+          <div class="font-heading text-3xl sm:text-4xl font-bold text-brand-400">2,200+</div>
+          <div class="text-sm text-gray-400 mt-1">Jobs Completed</div>
+        </div>
+        <div class="reveal delay-200 text-center">
+          <div class="font-heading text-3xl sm:text-4xl font-bold text-brand-400">4.6</div>
+          <div class="text-sm text-gray-400 mt-1">
+            <span class="star-fill">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 28+ Reviews
+          </div>
+        </div>
+        <div class="reveal delay-300 text-center">
+          <div class="font-heading text-3xl sm:text-4xl font-bold text-brand-400">100%</div>
+          <div class="text-sm text-gray-400 mt-1">Licensed &amp; Insured</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 sm:py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal inline-block font-heading text-sm font-semibold tracking-[0.25em] text-brand-400 uppercase mb-4">What We Do</div>
+        <h2 class="reveal delay-100 font-heading text-3xl sm:text-5xl font-bold text-white mb-4">Our <span class="text-brand-400">Services</span></h2>
+        <p class="reveal delay-200 text-gray-400 max-w-2xl mx-auto text-lg">Complete electrical solutions for every property type across the Columbia Valley.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Residential -->
+        <div class="reveal group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Residential Electrical</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">Panel upgrades, rewiring, lighting installation, ceiling fans, EV charger installs, hot tub wiring, and home safety inspections.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Get a Quote
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Commercial -->
+        <div class="reveal delay-100 group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Commercial Electrical</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">Tenant improvements, energy-efficient lighting, fire alarm systems, data cabling, code compliance, and ongoing maintenance contracts.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Get a Quote
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Industrial -->
+        <div class="reveal delay-200 group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Industrial Electrical</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">High-voltage systems, motor controls, PLC programming, industrial panel builds, process wiring, and equipment installation.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Get a Quote
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Emergency -->
+        <div class="reveal delay-300 group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Emergency Service</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">24/7 emergency electrical response for power outages, tripped breakers, sparking outlets, and storm damage. Fast, reliable help when you need it.</p>
+          <a href="tel:2503421191" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Call Now
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Renovations -->
+        <div class="reveal delay-400 group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Renovations &amp; Upgrades</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">Kitchen and bathroom remodels, basement finishing, outdoor living spaces, landscape lighting, and full home electrical upgrades.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Get a Quote
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Inspections -->
+        <div class="reveal delay-500 group bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-brand-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-7 h-7 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Safety Inspections</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">Whole-home electrical inspections, insurance compliance checks, thermal imaging, and pre-purchase inspections for home buyers.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+            Get a Quote
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / WHY US -->
+  <section id="about" class="py-20 sm:py-28 bg-slate-900 mountain-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div>
+          <div class="reveal inline-block font-heading text-sm font-semibold tracking-[0.25em] text-brand-400 uppercase mb-4">Why Choose Us</div>
+          <h2 class="reveal delay-100 font-heading text-3xl sm:text-5xl font-bold text-white mb-6">Built on Trust,<br>Powered by <span class="text-brand-400">Experience</span></h2>
+          <p class="reveal delay-200 text-gray-400 text-lg leading-relaxed mb-8">
+            For over 12 years, Amped Up Electrical has been the Columbia Valley's trusted electrical contractor. We combine small-town reliability with big-city expertise on every job.
+          </p>
+          <div class="space-y-4">
+            <div class="reveal delay-300 flex items-start gap-4">
+              <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Locally Owned &amp; Operated</h4>
+                <p class="text-gray-400 text-sm">Rooted in Invermere, we treat every customer like a neighbor because they are.</p>
+              </div>
+            </div>
+            <div class="reveal delay-400 flex items-start gap-4">
+              <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Upfront, Honest Pricing</h4>
+                <p class="text-gray-400 text-sm">No surprises, no hidden fees. You approve the quote before any work begins.</p>
+              </div>
+            </div>
+            <div class="reveal delay-500 flex items-start gap-4">
+              <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Code-Compliant Workmanship</h4>
+                <p class="text-gray-400 text-sm">Every project meets or exceeds BC Electrical Code standards. Inspections guaranteed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AU Monogram Card -->
+        <div class="reveal-scale delay-200 relative">
+          <div class="bg-slate-800/50 border border-slate-700 rounded-3xl p-10 sm:p-14 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-500/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-32 h-32 bg-brand-500/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+            <div class="relative text-center">
+              <div class="w-28 h-28 bg-brand-500 rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg shadow-brand-500/20">
+                <span class="font-heading text-5xl font-bold text-slate-950 tracking-tight">AU</span>
+              </div>
+              <h3 class="font-heading text-2xl font-bold text-white mb-3">Amped Up Electrical</h3>
+              <p class="text-brand-400 font-medium mb-6">Invermere, BC</p>
+              <div class="grid grid-cols-2 gap-4 text-left">
+                <div class="bg-slate-900/80 rounded-xl p-4">
+                  <div class="text-xs text-gray-500 uppercase tracking-wider mb-1">Phone</div>
+                  <div class="text-white font-medium text-sm">250-342-1191</div>
+                </div>
+                <div class="bg-slate-900/80 rounded-xl p-4">
+                  <div class="text-xs text-gray-500 uppercase tracking-wider mb-1">Hours</div>
+                  <div class="text-white font-medium text-sm">Mon–Sat 7am–7pm</div>
+                </div>
+                <div class="bg-slate-900/80 rounded-xl p-4 col-span-2">
+                  <div class="text-xs text-gray-500 uppercase tracking-wider mb-1">Address</div>
+                  <div class="text-white font-medium text-sm">218 7th Ave, Invermere, BC V0A 1K0</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas" class="py-20 sm:py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal inline-block font-heading text-sm font-semibold tracking-[0.25em] text-brand-400 uppercase mb-4">Where We Work</div>
+        <h2 class="reveal delay-100 font-heading text-3xl sm:text-5xl font-bold text-white mb-4">Service <span class="text-brand-400">Areas</span></h2>
+        <p class="reveal delay-200 text-gray-400 max-w-2xl mx-auto text-lg">Proudly serving communities throughout the Columbia Valley and East Kootenay region.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div class="reveal group bg-slate-900 border border-slate-800 rounded-xl p-5 text-center hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-heading text-white font-semibold text-sm">Invermere</h4>
+          <p class="text-gray-500 text-xs mt-1">Home Base</p>
+        </div>
+        <div class="reveal delay-100 group bg-slate-900 border border-slate-800 rounded-xl p-5 text-center hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-heading text-white font-semibold text-sm">Windermere</h4>
+          <p class="text-gray-500 text-xs mt-1">Lake Area</p>
+        </div>
+        <div class="reveal delay-200 group bg-slate-900 border border-slate-800 rounded-xl p-5 text-center hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-heading text-white font-semibold text-sm">Radium Hot Springs</h4>
+          <p class="text-gray-500 text-xs mt-1">Hot Springs</p>
+        </div>
+        <div class="reveal delay-300 group bg-slate-900 border border-slate-800 rounded-xl p-5 text-center hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-heading text-white font-semibold text-sm">Golden</h4>
+          <p class="text-gray-500 text-xs mt-1">East Kootenay</p>
+        </div>
+        <div class="reveal delay-400 group bg-slate-900 border border-slate-800 rounded-xl p-5 text-center hover:border-brand-500/40 transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-brand-500/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-heading text-white font-semibold text-sm">Fairmont Hot Springs</h4>
+          <p class="text-gray-500 text-xs mt-1">Resort Area</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 sm:py-28 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="reveal inline-block font-heading text-sm font-semibold tracking-[0.25em] text-brand-400 uppercase mb-4">Testimonials</div>
+        <h2 class="reveal delay-100 font-heading text-3xl sm:text-5xl font-bold text-white mb-4">What Our <span class="text-brand-400">Clients</span> Say</h2>
+        <p class="reveal delay-200 text-gray-400 max-w-2xl mx-auto text-lg">Trusted by homeowners and businesses across the Columbia Valley.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="reveal bg-slate-800/50 border border-slate-700 rounded-2xl p-7">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star-fill text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed mb-6">"Outstanding service. They rewired our entire cabin at Windermere and finished ahead of schedule. Professional, clean, and the price was exactly what they quoted. Highly recommend."</p>
+          <div class="flex items-center gap-3 border-t border-slate-700 pt-4">
+            <div class="w-9 h-9 bg-brand-500/20 rounded-full flex items-center justify-center font-heading font-semibold text-brand-400 text-sm">MR</div>
+            <div>
+              <div class="text-white text-sm font-medium">Michael R.</div>
+              <div class="text-gray-500 text-xs">Windermere</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="reveal delay-100 bg-slate-800/50 border border-slate-700 rounded-2xl p-7">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star-fill text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed mb-6">"We had an emergency power issue on a Sunday evening. They showed up within an hour and had us back up and running fast. That kind of service is rare these days."</p>
+          <div class="flex items-center gap-3 border-t border-slate-700 pt-4">
+            <div class="w-9 h-9 bg-brand-500/20 rounded-full flex items-center justify-center font-heading font-semibold text-brand-400 text-sm">SK</div>
+            <div>
+              <div class="text-white text-sm font-medium">Sarah K.</div>
+              <div class="text-gray-500 text-xs">Invermere</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="reveal delay-200 bg-slate-800/50 border border-slate-700 rounded-2xl p-7">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star-fill text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed mb-6">"Best electrician in the valley. We've used them for our restaurant and our home. Always reliable, always professional. The team at Amped Up is top-notch."</p>
+          <div class="flex items-center gap-3 border-t border-slate-700 pt-4">
+            <div class="w-9 h-9 bg-brand-500/20 rounded-full flex items-center justify-center font-heading font-semibold text-brand-400 text-sm">DP</div>
+            <div>
+              <div class="text-white text-sm font-medium">David P.</div>
+              <div class="text-gray-500 text-xs">Radium Hot Springs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal delay-300 text-center mt-10">
+        <div class="inline-flex items-center gap-3 bg-slate-800 border border-slate-700 rounded-full px-6 py-3">
+          <div class="flex items-center gap-1">
+            <span class="star-fill">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <span class="text-white font-medium">4.6</span>
+          <span class="text-gray-500">|</span>
+          <span class="text-gray-400 text-sm">28+ verified reviews on Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="contact" class="py-20 sm:py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+        <div>
+          <div class="reveal inline-block font-heading text-sm font-semibold tracking-[0.25em] text-brand-400 uppercase mb-4">Get in Touch</div>
+          <h2 class="reveal delay-100 font-heading text-3xl sm:text-5xl font-bold text-white mb-6">Request a <span class="text-brand-400">Free Quote</span></h2>
+          <p class="reveal delay-200 text-gray-400 text-lg leading-relaxed mb-10">
+            Tell us about your project and we'll get back to you within 24 hours with a detailed estimate. No obligation, no pressure.
+          </p>
+
+          <div class="space-y-6">
+            <div class="reveal delay-300 flex items-start gap-4">
+              <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Call Us Directly</h4>
+                <a href="tel:2503421191" class="text-brand-400 text-lg font-medium hover:text-brand-300 transition-colors">250-342-1191</a>
+              </div>
+            </div>
+            <div class="reveal delay-400 flex items-start gap-4">
+              <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Visit Our Office</h4>
+                <p class="text-gray-400">218 7th Ave<br>Invermere, BC V0A 1K0</p>
+              </div>
+            </div>
+            <div class="reveal delay-500 flex items-start gap-4">
+              <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading text-white font-semibold mb-1">Business Hours</h4>
+                <p class="text-gray-400">Monday – Saturday: 7:00 AM – 7:00 PM<br>Sunday: Emergency Calls Only</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal-scale delay-200">
+          <form id="quoteForm" class="bg-slate-900 border border-slate-800 rounded-2xl p-8 sm:p-10 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">First Name *</label>
+                <input type="text" name="firstName" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 transition-all" placeholder="John">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">Last Name *</label>
+                <input type="text" name="lastName" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 transition-all" placeholder="Smith">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">Phone *</label>
+                <input type="tel" name="phone" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 transition-all" placeholder="250-000-0000">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">Email *</label>
+                <input type="email" name="email" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 transition-all" placeholder="john@example.com">
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-300 mb-2">Service Type *</label>
+              <select name="service" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm transition-all appearance-none" style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%239ca3af'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; background-position: right 12px center; background-size: 20px;">
+                <option value="" disabled selected>Select a service</option>
+                <option value="residential">Residential Electrical</option>
+                <option value="commercial">Commercial Electrical</option>
+                <option value="industrial">Industrial Electrical</option>
+                <option value="emergency">Emergency Service</option>
+                <option value="renovation">Renovation / Upgrade</option>
+                <option value="inspection">Safety Inspection</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-300 mb-2">Project Details</label>
+              <textarea name="message" rows="4" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 transition-all resize-none" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-brand-500 hover:bg-brand-400 text-slate-950 font-heading font-semibold text-lg py-4 rounded-xl transition-all hover:scale-[1.02] hover:shadow-lg hover:shadow-brand-500/20 flex items-center justify-center gap-2">
+              Send Request
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+            <p class="text-gray-500 text-xs text-center">We typically respond within 24 hours. No spam, ever.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 border-t border-slate-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center font-heading font-bold text-slate-950 text-sm">AU</div>
+            <div>
+              <span class="font-heading text-base font-semibold text-white tracking-wide">AMPED UP</span>
+              <span class="block text-[10px] tracking-[0.2em] text-brand-400 font-medium uppercase -mt-0.5">Electrical Service</span>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">Licensed electrical contractor serving the Columbia Valley since 2012. Residential, commercial, and industrial.</p>
+        </div>
+        <div>
+          <h4 class="font-heading text-white font-semibold mb-4 text-sm tracking-wide">Services</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#services" class="hover:text-brand-400 transition-colors">Residential</a></li>
+            <li><a href="#services" class="hover:text-brand-400 transition-colors">Commercial</a></li>
+            <li><a href="#services" class="hover:text-brand-400 transition-colors">Industrial</a></li>
+            <li><a href="#services" class="hover:text-brand-400 transition-colors">Emergency Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-white font-semibold mb-4 text-sm tracking-wide">Service Areas</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li>Invermere</li>
+            <li>Windermere</li>
+            <li>Radium Hot Springs</li>
+            <li>Golden</li>
+            <li>Fairmont Hot Springs</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-white font-semibold mb-4 text-sm tracking-wide">Contact</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="tel:2503421191" class="hover:text-brand-400 transition-colors">250-342-1191</a></li>
+            <li>218 7th Ave</li>
+            <li>Invermere, BC V0A 1K0</li>
+            <li class="pt-1">Mon–Sat: 7am–7pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-gray-500 text-sm">&copy; 2024 Amped Up Electrical Service. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-gray-500 text-sm">
+          <span>Licensed &amp; Insured</span>
+          <span class="text-slate-700">|</span>
+          <span>BC Electrical Code Compliant</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BUTTON -->
+  <a href="tel:2503421191" class="sticky-call fixed bottom-6 right-6 z-50 sm:hidden bg-brand-500 hover:bg-brand-400 text-slate-950 w-14 h-14 rounded-full flex items-center justify-center shadow-lg shadow-brand-500/30 transition-all hover:scale-110" aria-label="Call us">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a1.042 1.042 0 00-.554.554l-1.13 2.257a1 1 0 01-1.21.502l-4.493-1.498a1 1 0 01-.684-.949V5z"/></svg>
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        navbar.classList.add('bg-slate-950/95', 'backdrop-blur-md', 'shadow-lg', 'shadow-black/20');
+        navbar.classList.remove('bg-transparent');
+      } else {
+        navbar.classList.remove('bg-slate-950/95', 'backdrop-blur-md', 'shadow-lg', 'shadow-black/20');
+        navbar.classList.add('bg-transparent');
+      }
+    });
+
+    // Scroll reveal
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
+
+    // Form handler
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg> Sending...';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Request Sent!';
+        btn.classList.remove('bg-brand-500', 'hover:bg-brand-400');
+        btn.classList.add('bg-green-600');
+
+        setTimeout(() => {
+          btn.innerHTML = originalHTML;
+          btn.disabled = false;
+          btn.classList.add('bg-brand-500', 'hover:bg-brand-400');
+          btn.classList.remove('bg-green-600');
+          this.reset();
+        }, 3000);
+      }, 1500);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

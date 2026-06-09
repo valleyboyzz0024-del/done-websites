@@ -1,0 +1,324 @@
+/* === Dragan's Machine Shop === */
+/* Color Scheme: Industrial Steel Blue & Amber */
+
+:root {
+    --primary: #1e3a5f;
+    --primary-light: #2c5282;
+    --accent: #f6ad55;
+    --amber: #ed8936;
+    --dark: #1a202c;
+    --gray: #4a5568;
+    --light: #ebf8ff;
+    --white: #ffffff;
+    --steel: #edf2f7;
+    --shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Navbar */
+.navbar {
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+.logo { display: flex; align-items: center; gap: 12px; }
+.gear { font-size: 2.2rem; color: var(--accent); animation: spin 10s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.logo-main {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+    line-height: 1;
+}
+.logo-sub {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: var(--accent);
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+.nav-links a:hover { color: var(--accent); }
+
+.nav-cta {
+    background: var(--accent);
+    color: var(--dark);
+    padding: 10px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+.nav-cta:hover { background: var(--amber); }
+
+.hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+.hamburger span { width: 25px; height: 3px; background: var(--white); border-radius: 3px; }
+
+/* Hero */
+.hero {
+    height: 90vh;
+    min-height: 600px;
+    background: url('assets/hero-image.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(30,58,95,0.92) 0%, rgba(30,58,95,0.6) 100%);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+    padding: 0 20px;
+    color: var(--white);
+}
+.badge {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--dark);
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+    max-width: 500px;
+}
+.hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; }
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: none;
+}
+.btn-primary {
+    background: var(--accent);
+    color: var(--dark);
+}
+.btn-primary:hover {
+    background: var(--amber);
+    transform: translateY(-2px);
+}
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid rgba(255,255,255,0.4);
+}
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* About */
+.about { padding: 100px 0; background: var(--steel); }
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+.about-image {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+.about-image img { width: 100%; display: block; }
+
+.about-text h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+.about-text .lead {
+    font-size: 1.2rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+.about-text p {
+    color: var(--gray);
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+.specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+.spec-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+.spec-item span { color: var(--amber); font-weight: 700; }
+
+/* Services */
+.services { padding: 100px 0; background: var(--white); }
+.section-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 50px;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+.service-card {
+    background: var(--white);
+    border: 1px solid var(--steel);
+    border-radius: 8px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: all 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary);
+}
+.s-icon { font-size: 2.5rem; margin-bottom: 18px; display: block; }
+.service-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+.service-card p { color: var(--gray); font-size: 0.95rem; line-height: 1.6; }
+
+/* CTA */
+.cta {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: var(--white);
+    padding: 80px 0;
+    text-align: center;
+}
+.cta h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+.cta p { margin-bottom: 25px; opacity: 0.9; }
+
+/* Contact */
+.contact { padding: 100px 0; background: var(--steel); }
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.c-card {
+    background: var(--white);
+    padding: 45px 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+.c-card:hover { transform: translateY(-5px); }
+.c-icon { font-size: 2.5rem; margin-bottom: 15px; display: block; }
+.c-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+.c-card a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.c-card p { color: var(--gray); margin-top: 5px; }
+
+/* Footer */
+.footer {
+    background: var(--dark);
+    color: var(--white);
+    padding: 50px 0 30px;
+    text-align: center;
+}
+.footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+.fb-main {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.copy { margin-top: 20px; opacity: 0.5; font-size: 0.9rem; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links { display: none; position: absolute; top: 80px; left: 0; width: 100%; background: var(--dark); flex-direction: column; padding: 20px; gap: 15px; }
+    .nav-links.active { display: flex; }
+    .hamburger { display: flex; }
+    .nav-cta { display: none; }
+    .hero h1 { font-size: 2.2rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .specs { grid-template-columns: 1fr; }
+}

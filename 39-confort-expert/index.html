@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confort Expert Inc | Chauffage & Climatisation — 30+ Ans à Montréal</title>
+  <meta name="description" content="Confort Expert Inc — Plus de 30 ans d'expérience en chauffage, climatisation et pompes à chaleur à Anjou, Montréal, Laval, Longueuil et Brossard. Appelez le 514-418-2273.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              900: '#0c1f3f',
+              800: '#132d5e',
+              700: '#1a3c7d',
+              600: '#1e4d8f',
+              500: '#2563a8',
+              400: '#3b82c4',
+              300: '#6ba3d6',
+              200: '#a3c4e8',
+              100: '#d1e2f4',
+              50: '#eef4fb',
+            },
+            accent: {
+              600: '#d97706',
+              500: '#f59e0b',
+              400: '#fbbf24',
+              300: '#fcd34d',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { font-size: clamp(15px, 1vw + 12px, 18px); }
+    body { font-family: 'Inter', system-ui, sans-serif; margin: 0; -webkit-font-smoothing: antialiased; }
+
+    .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s cubic-bezier(.22,1,.36,1), transform 0.7s cubic-bezier(.22,1,.36,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+    .reveal-delay-3 { transition-delay: 0.36s; }
+
+    .hero-bg {
+      background:
+        linear-gradient(135deg, rgba(12,31,63,0.88) 0%, rgba(19,45,94,0.82) 40%, rgba(26,60,125,0.85) 70%, rgba(30,77,143,0.9) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 80%, rgba(245,158,11,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 60% at 80% 20%, rgba(59,130,196,0.12) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0; right: 0;
+      height: 80px;
+      background: linear-gradient(to top, #ffffff, transparent);
+      pointer-events: none;
+    }
+
+    .monogram {
+      width: 56px; height: 56px;
+      border: 2.5px solid rgba(255,255,255,0.9);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 800; font-size: 1.3rem;
+      color: #fff;
+      letter-spacing: 0.05em;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #0c1f3f;
+      font-weight: 700;
+      padding: 0.875rem 2rem;
+      border-radius: 8px;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 14px rgba(245,158,11,0.35);
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      text-decoration: none;
+      border: none; cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,158,11,0.45); }
+
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.7);
+      color: #fff;
+      font-weight: 600;
+      padding: 0.8rem 1.75rem;
+      border-radius: 8px;
+      transition: all 0.25s ease;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      text-decoration: none;
+      background: transparent;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+
+    .card-service {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 2rem;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .card-service::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #f59e0b, #d97706);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .card-service:hover { border-color: #d1e2f4; box-shadow: 0 12px 40px rgba(12,31,63,0.08); transform: translateY(-4px); }
+    .card-service:hover::before { transform: scaleX(1); }
+
+    .trust-badge {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .trust-badge:hover { border-color: #fbbf24; box-shadow: 0 4px 20px rgba(245,158,11,0.1); }
+
+    .area-tag {
+      display: inline-block;
+      padding: 0.5rem 1.25rem;
+      border-radius: 9999px;
+      background: #eef4fb;
+      color: #132d5e;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid #d1e2f4;
+      transition: all 0.2s ease;
+    }
+    .area-tag:hover { background: #132d5e; color: #fff; border-color: #132d5e; }
+
+    .star { color: #f59e0b; }
+
+    .form-input {
+      width: 100%;
+      padding: 0.875rem 1rem;
+      border: 1.5px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: #fff;
+    }
+    .form-input:focus { outline: none; border-color: #2563a8; box-shadow: 0 0 0 3px rgba(37,99,168,0.12); }
+    .form-input::placeholder { color: #9ca3af; }
+
+    .sticky-call {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 50;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0c1f3f;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(245,158,11,0.5);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: pulse-ring 2s infinite;
+    }
+    .sticky-call:hover { transform: scale(1.1); }
+    @keyframes pulse-ring {
+      0% { box-shadow: 0 0 0 0 rgba(245,158,11,0.5); }
+      70% { box-shadow: 0 0 0 14px rgba(245,158,11,0); }
+      100% { box-shadow: 0 0 0 0 rgba(245,158,11,0); }
+    }
+
+    .nav-link {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+      padding: 0.25rem 0;
+    }
+    .nav-link:hover { color: #fbbf24; }
+
+    .section-heading {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: #0c1f3f;
+      line-height: 1.15;
+    }
+
+    @media (max-width: 640px) {
+      .monogram { width: 44px; height: 44px; font-size: 1rem; border-width: 2px; }
+      .sticky-call { width: 54px; height: 54px; bottom: 16px; right: 16px; }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-40 bg-brand-900/95 backdrop-blur-md border-b border-white/10" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="#hero" class="flex items-center gap-3 no-underline">
+        <div class="monogram">CE</div>
+        <div class="leading-tight">
+          <span class="text-white font-bold text-sm tracking-wide block">Confort Expert</span>
+          <span class="text-accent-400 text-xs font-medium tracking-wider uppercase">Inc.</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pourquoi" class="nav-link">Pourquoi Nous</a>
+        <a href="#zones" class="nav-link">Zones</a>
+        <a href="#temoignages" class="nav-link">Avis</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="tel:5144182273" class="btn-primary text-sm !py-2.5 !px-5 hidden sm:inline-flex">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        514-418-2273
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-bg min-h-[100vh] flex items-center pt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 relative z-10">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 rounded-full px-4 py-2 mb-6">
+          <span class="w-2 h-2 rounded-full bg-accent-400"></span>
+          <span class="text-white/90 text-sm font-medium">Depuis 1994 — Plus de 30 ans de service</span>
+        </div>
+        <h1 class="font-heading text-white text-[clamp(2.2rem,5vw,4rem)] font-800 leading-[1.08] mb-6">
+          30+ Ans de Confort<br>
+          <span class="text-accent-400">pour Votre Maison</span>
+        </h1>
+        <p class="text-white/75 text-lg md:text-xl max-w-xl mb-10 leading-relaxed">
+          Chauffage, climatisation, pompes à chaleur et qualité de l'air — service de confiance à Montréal, Laval, Longueuil et région depuis trois décennies.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="tel:5144182273" class="btn-primary">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Appeler Maintenant
+          </a>
+          <a href="#contact" class="btn-outline">
+            Demander un Devis Gratuit
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 mt-10 pt-8 border-t border-white/10">
+          <div class="flex items-center gap-1.5">
+            <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span class="text-white font-semibold">4.6/5</span>
+            <span class="text-white/50 text-sm">(40+ avis)</span>
+          </div>
+          <div class="flex items-center gap-2 text-white/70 text-sm">
+            <svg class="w-4 h-4 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+            Anjou, QC
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BADGES -->
+  <section class="py-12 md:py-16 bg-white" id="pourquoi">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="trust-badge reveal">
+          <div class="text-3xl md:text-4xl font-heading font-800 text-brand-800 mb-1">30+</div>
+          <div class="text-sm text-gray-500 font-medium">Années en Activité</div>
+        </div>
+        <div class="trust-badge reveal reveal-delay-1">
+          <div class="text-3xl md:text-4xl font-heading font-800 text-brand-800 mb-1">5 000+</div>
+          <div class="text-sm text-gray-500 font-medium">Maisons Servies</div>
+        </div>
+        <div class="trust-badge reveal reveal-delay-2">
+          <div class="text-3xl md:text-4xl font-heading font-800 text-accent-500 mb-1">4.6</div>
+          <div class="text-sm text-gray-500 font-medium">Étoiles Google</div>
+        </div>
+        <div class="trust-badge reveal reveal-delay-3">
+          <div class="text-3xl md:text-4xl font-heading font-800 text-brand-800 mb-1">100%</div>
+          <div class="text-sm text-gray-500 font-medium">Licencié & Assuré</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="py-16 md:py-24 bg-gray-50" id="services">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 reveal">
+        <span class="text-accent-500 font-semibold text-sm tracking-wider uppercase">Nos Services</span>
+        <h2 class="section-heading text-[clamp(1.8rem,3.5vw,2.8rem)] mt-3 mb-4">Solutions de Confort Complètes</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto text-lg">De l'installation à l'entretien, nous gérons chaque aspect du chauffage et de la climatisation de votre maison.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Service 1 -->
+        <div class="card-service reveal">
+          <div class="w-14 h-14 rounded-xl bg-brand-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-700 text-brand-900 mb-2">Chauffage Résidentiel</h3>
+          <p class="text-gray-500 leading-relaxed">Installation, réparation et entretien de systèmes de chauffage — fours, chaudières, thermopompes et planchers chauffants. Confort optimal tout l'hiver.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="card-service reveal reveal-delay-1">
+          <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-700 text-brand-900 mb-2">Climatisation & Air Conditionné</h3>
+          <p class="text-gray-500 leading-relaxed">Systèmes centraux, split muraux et unités de fenêtre. Installation professionnelle et service rapide pour les étés montréalais les plus chauds.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="card-service reveal reveal-delay-2">
+          <div class="w-14 h-14 rounded-xl bg-emerald-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-700 text-brand-900 mb-2">Pompes à Chaleur</h3>
+          <p class="text-gray-500 leading-relaxed">Solutions écoénergétiques pour chauffer et climatiser. Pompes à chaleur air-air, air-eau et géothermiques — réduisez vos coûts de 40 à 60%.</p>
+        </div>
+        <!-- Service 4 -->
+        <div class="card-service reveal reveal-delay-3">
+          <div class="w-14 h-14 rounded-xl bg-violet-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+          </div>
+          <h3 class="font-heading text-xl font-700 text-brand-900 mb-2">Qualité de l'Air Intérieur</h3>
+          <p class="text-gray-500 leading-relaxed">Purificateurs d'air, humidificateurs, ventilisation et systèmes de filtration. Un air sain pour toute la famille, toute l'année.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <span class="text-accent-500 font-semibold text-sm tracking-wider uppercase">Pourquoi Confort Expert</span>
+          <h2 class="section-heading text-[clamp(1.8rem,3.5vw,2.8rem)] mt-3 mb-6">L'Expertise que Vous méritez,<br>Le Service que Vous attendez</h2>
+          <p class="text-gray-500 text-lg leading-relaxed mb-8">Depuis 1994, nous avons bâti notre réputation sur l'honnêteté, la transparence et un travail impeccable. Chaque client est un voisin.</p>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-accent-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-brand-900 mb-1">Estimations Gratuites & Sans Engagement</h4>
+                <p class="text-gray-500 text-sm">On vient chez vous, on évalue, on vous donne un prix clair. Pas de surprises.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-accent-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-brand-900 mb-1">Techniciens Certifiés & Assurés</h4>
+                <p class="text-gray-500 text-sm">Équipe formée, licenciée et entièrement couverte. Votre tranquillité d'esprit est notre priorité.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-accent-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-brand-900 mb-1">Disponible 24/7 pour les Urgences</h4>
+                <p class="text-gray-500 text-sm">Un problème un dimanche soir? On répond. Le confort ne prend pas de pause.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-accent-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-brand-900 mb-1">Garantie Satisfaction 100%</h4>
+                <p class="text-gray-500 text-sm">Si vous n'êtes pas satisfait, on s'arrange. C'est simple comme ça.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="bg-brand-900 rounded-2xl p-8 md:p-10 text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-48 h-48 bg-accent-500/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-32 h-32 bg-brand-500/20 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+            <div class="relative z-10">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="monogram !border-accent-400/50">CE</div>
+                <div>
+                  <div class="font-heading font-700 text-lg">Confort Expert Inc.</div>
+                  <div class="text-white/50 text-sm">Fondateur et propriétaire</div>
+                </div>
+              </div>
+              <blockquote class="text-white/85 text-lg leading-relaxed italic mb-6">
+                "On fait affaire avec des familles depuis trois décennies. Notre réputation, c'est votre confort. Pas de ventes forcéées, pas de surprises — juste un bon travail, fait comme il faut."
+              </blockquote>
+              <div class="flex items-center gap-1">
+                <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-16 md:py-24 bg-gray-50" id="temoignages">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 reveal">
+        <span class="text-accent-500 font-semibold text-sm tracking-wider uppercase">Témoignages</span>
+        <h2 class="section-heading text-[clamp(1.8rem,3.5vw,2.8rem)] mt-3 mb-4">Ce que Disent Nos Clients</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto text-lg">Plus de 40 avis vérifiés — la confiance de nos clients est notre meilleure carte de visite.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm reveal">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-5">"Excellent service du début à la fin. L'équipe est arrivée à l'heure, le travail était impeccable et le prix était très raisonnable. Je recommande à 100%."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center font-bold text-brand-700 text-sm">ML</div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Marie L.</div>
+              <div class="text-gray-400 text-xs">Anjou, QC</div>
+            </div>
+          </div>
+        </div>
+        <!-- Review 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm reveal reveal-delay-1">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-5">"On a fait installer une thermopompe et on est très satisfaits. Les énergies sont plus basses l'hiver et l'été c'est un vrai plaisir. Merci Confort Expert!"</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center font-bold text-emerald-700 text-sm">JT</div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Jean-Thomas B.</div>
+              <div class="text-gray-400 text-xs">Laval, QC</div>
+            </div>
+          </div>
+        </div>
+        <!-- Review 3 -->
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm reveal reveal-delay-2">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4.5 h-4.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-5">"Urgence un vendredi soir — le four ne marchait plus. Ils sont venus en moins de 2 heures. Diagnostic rapide, réparation fair-price. Vraiment fiable."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-violet-100 flex items-center justify-center font-bold text-violet-700 text-sm">SD</div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Sylvie D.</div>
+              <div class="text-gray-400 text-xs">Longueuil, QC</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section class="py-16 md:py-24 bg-white" id="zones">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 reveal">
+        <span class="text-accent-500 font-semibold text-sm tracking-wider uppercase">Zones de Service</span>
+        <h2 class="section-heading text-[clamp(1.8rem,3.5vw,2.8rem)] mt-3 mb-4">Nous Servons la Région Métropolitaine</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto text-lg">De l'Île de Montréal aux Laurentides, en passant par la Rive-Sud — on vient chez vous.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 reveal">
+        <span class="area-tag">Anjou</span>
+        <span class="area-tag">Montréal</span>
+        <span class="area-tag">Laval</span>
+        <span class="area-tag">Longueuil</span>
+        <span class="area-tag">Brossard</span>
+        <span class="area-tag">Saint-Léonard</span>
+        <span class="area-tag">Saint-Michel</span>
+        <span class="area-tag">Rivière-des-Prairies</span>
+        <span class="area-tag">Pointe-aux-Trembles</span>
+        <span class="area-tag">Terrebonne</span>
+        <span class="area-tag">Repentigny</span>
+        <span class="area-tag">Charlemagne</span>
+        <span class="area-tag">Boucherville</span>
+        <span class="area-tag">Saint-Bruno</span>
+        <span class="area-tag">Greenfield Park</span>
+        <span class="area-tag">Le Plateau</span>
+        <span class="area-tag">Rosemont</span>
+        <span class="area-tag">Villeray</span>
+      </div>
+      <div class="mt-10 text-center reveal">
+        <p class="text-gray-400 text-sm">Et toutes les régions environnantes. Contactez-nous pour confirmer votre zone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section class="py-16 md:py-24 bg-gray-50" id="contact">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+        <div class="reveal">
+          <span class="text-accent-500 font-semibold text-sm tracking-wider uppercase">Contactez-Nous</span>
+          <h2 class="section-heading text-[clamp(1.8rem,3.5vw,2.8rem)] mt-3 mb-6">Demandez Votre Devis Gratuit</h2>
+          <p class="text-gray-500 text-lg leading-relaxed mb-8">Remplissez le formulaire et on vous revient sous 24 heures. Pas d'engagement, pas de frais cachés.</p>
+          <div class="space-y-5">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="text-sm text-gray-400 font-medium">Téléphone</div>
+                <a href="tel:5144182273" class="text-brand-900 font-semibold text-lg hover:text-accent-500 transition-colors">514-418-2273</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="text-sm text-gray-400 font-medium">Sans Frais</div>
+                <a href="tel:18779262560" class="text-brand-900 font-semibold text-lg hover:text-accent-500 transition-colors">1-877-926-2560</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-sm text-gray-400 font-medium">Adresse</div>
+                <div class="text-brand-900 font-semibold">9771 Boul. Métropolitain E<br>Anjou, QC H1J 0A4</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <form class="bg-white rounded-2xl p-6 md:p-8 border border-gray-100 shadow-lg" id="quoteForm" onsubmit="handleSubmit(event)">
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" for="firstName">Prénom *</label>
+                <input type="text" id="firstName" name="firstName" required class="form-input" placeholder="Jean">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" for="lastName">Nom *</label>
+                <input type="text" id="lastName" name="lastName" required class="form-input" placeholder="Tremblay">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" for="email">Courriel *</label>
+                <input type="email" id="email" name="email" required class="form-input" placeholder="jean@exemple.com">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" for="phone">Téléphone *</label>
+                <input type="tel" id="phone" name="phone" required class="form-input" placeholder="514-555-1234">
+              </div>
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium text-gray-700 mb-1.5" for="service">Service Requis *</label>
+              <select id="service" name="service" required class="form-input">
+                <option value="">Sélectionnez un service</option>
+                <option value="chauffage">Chauffage</option>
+                <option value="climatisation">Climatisation</option>
+                <option value="thermopompe">Thermopompe</option>
+                <option value="qualite-air">Qualité de l'air</option>
+                <option value="entretien">Entretien / Inspection</option>
+                <option value="urgence">Urgence</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium text-gray-700 mb-1.5" for="message">Détails</label>
+              <textarea id="message" name="message" rows="4" class="form-input resize-none" placeholder="Décrivez votre besoin..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full justify-center text-base">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              Envoyer la Demande
+            </button>
+            <p class="text-gray-400 text-xs text-center mt-4">On vous répond sous 24h. Aucune obligation.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-900 text-white py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="monogram !border-accent-400/40">CE</div>
+            <div>
+              <div class="font-heading font-700 text-lg">Confort Expert Inc.</div>
+              <div class="text-white/40 text-sm">Depuis 1994</div>
+            </div>
+          </div>
+          <p class="text-white/50 text-sm leading-relaxed max-w-xs">Plus de 30 ans de service en chauffage, climatisation et qualité de l'air pour les familles de la région métropolitaine.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white/80 mb-4 text-sm uppercase tracking-wider">Services</h4>
+          <ul class="space-y-2.5 text-white/50 text-sm">
+            <li><a href="#services" class="hover:text-accent-400 transition-colors">Chauffage Résidentiel</a></li>
+            <li><a href="#services" class="hover:text-accent-400 transition-colors">Climatisation</a></li>
+            <li><a href="#services" class="hover:text-accent-400 transition-colors">Pompes à Chaleur</a></li>
+            <li><a href="#services" class="hover:text-accent-400 transition-colors">Qualité de l'Air</a></li>
+            <li><a href="#contact" class="hover:text-accent-400 transition-colors">Devis Gratuit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white/80 mb-4 text-sm uppercase tracking-wider">Contact</h4>
+          <div class="space-y-3 text-white/50 text-sm">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:5144182273" class="hover:text-accent-400 transition-colors">514-418-2273</a>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:18779262560" class="hover:text-accent-400 transition-colors">1-877-926-2560</a>
+            </div>
+            <div class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-accent-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>9771 Boul. Métropolitain E<br>Anjou, QC H1J 0A4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-white/30 text-sm">&copy; 2024 Confort Expert Inc. Tous droits réservés.</p>
+        <p class="text-white/30 text-sm">Licencié & Assuré — QC</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL -->
+  <a href="tel:5144182273" class="sticky-call" aria-label="Appeler Confort Expert" id="stickyCall">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a1.042 1.042 0 00-.554.554l-1.13 2.257a11.042 11.042 0 005.516 5.516l2.257-1.13a1.042 1.042 0 00.554-.554l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+  </a>
+
+  <script>
+    // Scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Sticky call visibility
+    const stickyCall = document.getElementById('stickyCall');
+    const hero = document.getElementById('hero');
+    const heroObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          stickyCall.style.opacity = '0';
+          stickyCall.style.pointerEvents = 'none';
+          stickyCall.style.transform = 'scale(0.8)';
+        } else {
+          stickyCall.style.opacity = '1';
+          stickyCall.style.pointerEvents = 'auto';
+          stickyCall.style.transform = 'scale(1)';
+        }
+      });
+    }, { threshold: 0.3 });
+    heroObserver.observe(hero);
+    stickyCall.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+
+    // Navbar background on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        navbar.classList.add('shadow-lg');
+      } else {
+        navbar.classList.remove('shadow-lg');
+      }
+    });
+
+    // Form handler
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      const original = btn.innerHTML;
+      btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Envoi en cours...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg> Demande Envoyée!';
+        btn.classList.remove('from-accent-500', 'to-accent-600');
+        btn.classList.add('bg-emerald-500');
+        setTimeout(() => {
+          btn.innerHTML = original;
+          btn.disabled = false;
+          btn.classList.add('from-accent-500', 'to-accent-600');
+          btn.classList.remove('bg-emerald-500');
+          e.target.reset();
+        }, 2500);
+      }, 1200);
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ER Auto — Import Car Specialists | CVSE Authorized | Vancouver</title>
+<meta name="description" content="ER Auto is Vancouver's trusted import car specialist and CVSE authorized inspection station. Serving Fraser Heights, Burnaby, New Westminster, and Surrey. Call 604-559-9966.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        display: ['Outfit', 'sans-serif'],
+      },
+      colors: {
+        er: {
+          50: '#f0f7ff',
+          100: '#dbeeff',
+          200: '#bfe0ff',
+          300: '#93ccff',
+          400: '#60b0ff',
+          500: '#3b8eff',
+          600: '#1f6bf5',
+          700: '#1556e1',
+          800: '#1846b6',
+          900: '#1a3d8f',
+          950: '#0f2257',
+        },
+        accent: '#d4a017',
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .hero-gradient { background: url('img-1.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 100%), linear-gradient(135deg, #0f2257 0%, #1a3d8f 40%, #1f6bf5 100%); }
+  .text-gradient { background: linear-gradient(90deg, #d4a017, #f0c040); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .card-glow:hover { box-shadow: 0 8px 40px rgba(59,142,255,0.12); }
+  .star { color: #d4a017; }
+  .monogram { font-family: 'Outfit', sans-serif; font-weight: 800; }
+  @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+  .float-anim { animation: float 3s ease-in-out infinite; }
+</style>
+</head>
+<body class="bg-white font-sans text-gray-800 antialiased">
+
+<!-- STICKY MOBILE CALL -->
+<a href="tel:6045599966" class="fixed bottom-5 right-5 z-50 md:hidden bg-er-700 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg shadow-er-700/40 active:scale-95 transition-transform" aria-label="Call ER Auto">
+  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+</a>
+
+<!-- 01 HERO -->
+<header class="hero-gradient relative overflow-hidden min-h-screen flex items-center">
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-20 left-10 w-72 h-72 bg-white/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-20 right-10 w-96 h-96 bg-er-400/20 rounded-full blur-3xl"></div>
+  </div>
+  <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32 w-full">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="flex items-center gap-4 mb-8">
+          <div class="monogram text-5xl md:text-6xl text-white tracking-tight">ER</div>
+          <div class="w-px h-12 bg-white/30"></div>
+          <span class="text-white/80 text-sm font-medium uppercase tracking-widest">Auto</span>
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-800 text-white leading-[1.08] mb-6" style="font-size:clamp(2.25rem,5vw+1rem,4.5rem)">
+          Import Car<br><span class="text-gradient">Specialists</span>
+        </h1>
+        <p class="text-lg md:text-xl text-white/70 mb-4 max-w-lg leading-relaxed">
+          Fraser Street's trusted destination for import vehicle care. CVSE Authorized. Expert diagnostics. Dealer-quality service.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 mb-10 text-white/60 text-sm">
+          <span class="flex items-center gap-1.5"><span class="star text-base">★</span> 4.8 Rating</span>
+          <span class="w-1 h-1 rounded-full bg-white/30"></span>
+          <span>CVSE Authorized</span>
+          <span class="w-1 h-1 rounded-full bg-white/30"></span>
+          <span>8450 Fraser St, Vancouver</span>
+        </div>
+        <div class="flex flex-wrap gap-4">
+          <a href="tel:6045599966" class="inline-flex items-center gap-2 bg-white text-er-800 font-semibold px-7 py-3.5 rounded-xl hover:bg-er-50 transition-colors text-base">
+            <svg class="w-5 h-5 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            604-559-9966
+          </a>
+          <a href="#quote" class="inline-flex items-center gap-2 bg-white/10 text-white border border-white/20 font-semibold px-7 py-3.5 rounded-xl hover:bg-white/20 transition-colors text-base">
+            Get a Quote
+          </a>
+        </div>
+      </div>
+      <div class="hidden md:flex justify-center items-center">
+        <div class="relative float-anim">
+          <div class="w-64 h-64 lg:w-80 lg:h-80 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm flex items-center justify-center">
+            <div class="text-center">
+              <div class="monogram text-7xl lg:text-8xl text-white mb-2">ER</div>
+              <div class="text-white/50 text-sm uppercase tracking-[0.3em] font-medium">Auto</div>
+              <div class="mt-4 w-20 h-0.5 bg-accent mx-auto rounded-full"></div>
+            </div>
+          </div>
+          <div class="absolute -bottom-4 -right-4 bg-accent/20 w-24 h-24 rounded-2xl border border-accent/30"></div>
+          <div class="absolute -top-4 -left-4 bg-er-600/30 w-20 h-20 rounded-2xl border border-er-500/30"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
+</header>
+
+<!-- 02 TRUST STRIP -->
+<section class="relative -mt-12 z-20 pb-16">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl p-6 shadow-lg shadow-gray-100 text-center reveal">
+        <div class="w-12 h-12 rounded-xl bg-er-50 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-semibold text-sm text-gray-900 mb-1">CVSE Authorized</h3>
+        <p class="text-xs text-gray-500">Licensed inspection</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-lg shadow-gray-100 text-center reveal">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        </div>
+        <h3 class="font-semibold text-sm text-gray-900 mb-1">Import Experts</h3>
+        <p class="text-xs text-gray-500">All makes &amp; models</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-lg shadow-gray-100 text-center reveal">
+        <div class="w-12 h-12 rounded-xl bg-er-50 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+        </div>
+        <h3 class="font-semibold text-sm text-gray-900 mb-1">4.8 Star Rating</h3>
+        <p class="text-xs text-gray-500">Trusted by drivers</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-lg shadow-gray-100 text-center reveal">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <h3 class="font-semibold text-sm text-gray-900 mb-1">Fraser St Location</h3>
+        <p class="text-xs text-gray-500">Easy access parking</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 SERVICES -->
+<section class="py-20 md:py-28 bg-gray-50/80" id="services">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-16 reveal">
+      <p class="text-er-600 font-semibold text-sm uppercase tracking-widest mb-3">What We Do</p>
+      <h2 class="font-display text-3xl md:text-5xl font-700 text-gray-900 mb-4" style="font-size:clamp(1.75rem,3vw+0.5rem,3rem)">Complete Import Vehicle Care</h2>
+      <p class="text-gray-500 max-w-xl mx-auto">From routine maintenance to complex diagnostics, we keep your import running the way it was engineered to perform.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-er-50 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">CVSE Inspections</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">BC Commercial Vehicle Safety and Enforcement authorized inspections. Thorough, compliant, and efficient. Keep your vehicle road-legal.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">Expert Diagnostics</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Advanced scan tools and hands-on expertise for Japanese, German, Korean, and European imports. We find the problem — and the fix.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-er-50 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">Maintenance & Repair</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Oil changes, brakes, suspension, timing belts, fluid flushes — every service done right using quality parts your import deserves.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">Import Specialist</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Toyota, Honda, Subaru, BMW, Mercedes, Audi, Volkswagen, Hyundai, Kia — we know what makes import vehicles different and what they need.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-er-50 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-er-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">Pre-Purchase Inspections</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Buying a used import? Let us inspect it first. Uncover hidden issues before you sign on the line.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 card-glow transition-shadow duration-300 reveal">
+        <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-700 text-gray-900 mb-2">Electrical Diagnostics</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Complex electrical issues decoded. From warning lights to wiring faults, our techs trace the source accurately.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 ABOUT / TRUST -->
+<section class="py-20 md:py-28" id="about">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <p class="text-er-600 font-semibold text-sm uppercase tracking-widest mb-3">Why ER Auto</p>
+        <h2 class="font-display text-3xl md:text-4xl font-700 text-gray-900 mb-6" style="font-size:clamp(1.75rem,2.5vw+0.5rem,2.5rem)">Your Import Deserves<br>Specialist Care</h2>
+        <p class="text-gray-500 leading-relaxed mb-6">Import vehicles are built to tighter tolerances with unique systems that generic shops often miss. ER Auto was built around one idea: give import owners the focused, knowledgeable service their vehicles demand.</p>
+        <p class="text-gray-500 leading-relaxed mb-8">As a CVSE Authorized Inspection Station, we're licensed to perform commercial vehicle inspections that meet BC's safety standards. Every technician on our team understands the engineering behind the brands we service.</p>
+        <div class="flex flex-wrap gap-3">
+          <span class="inline-flex items-center gap-2 bg-er-50 text-er-800 px-4 py-2 rounded-full text-sm font-medium">CVSE Licensed</span>
+          <span class="inline-flex items-center gap-2 bg-accent/10 text-accent px-4 py-2 rounded-full text-sm font-medium">Import Specialists</span>
+          <span class="inline-flex items-center gap-2 bg-gray-100 text-gray-700 px-4 py-2 rounded-full text-sm font-medium">Locally Owned</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="bg-gray-50 rounded-3xl p-10 border border-gray-100">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star text-xl">★</span><span class="star text-xl">★</span><span class="star text-xl">★</span><span class="star text-xl">★</span><span class="star text-xl">★</span>
+            <span class="ml-2 text-gray-600 font-semibold text-lg">4.8</span>
+          </div>
+          <blockquote class="text-gray-700 leading-relaxed mb-6 italic">
+            "Honest, knowledgeable, and fair. They've serviced all three of our family's imports for years. Wouldn't go anywhere else."
+          </blockquote>
+          <div class="flex items-center gap-4 border-t border-gray-200 pt-5 mt-5">
+            <div class="w-10 h-10 rounded-full bg-er-100 flex items-center justify-center text-er-700 font-semibold text-sm">R</div>
+            <div>
+              <p class="font-semibold text-gray-900 text-sm">Regular Customer</p>
+              <p class="text-gray-400 text-xs">Vancouver, BC</p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 bg-er-950 rounded-2xl p-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div>
+            <p class="text-white/60 text-xs mb-0.5">Call or book online</p>
+            <a href="tel:6045599966" class="text-white font-semibold text-lg hover:text-accent transition-colors">604-559-9966</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SERVICE AREAS -->
+<section class="py-20 md:py-28 bg-gray-50/80" id="areas">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-12 reveal">
+      <p class="text-er-600 font-semibold text-sm uppercase tracking-widest mb-3">Where We Serve</p>
+      <h2 class="font-display text-3xl md:text-5xl font-700 text-gray-900 mb-4" style="font-size:clamp(1.75rem,3vw+0.5rem,3rem)">Service Areas</h2>
+      <p class="text-gray-500 max-w-lg mx-auto">Proudly serving Vancouver's east side and the entire Lower Mainland.</p>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 reveal">
+      <div class="bg-white rounded-xl p-5 text-center border border-gray-100 hover:border-er-200 transition-colors">
+        <svg class="w-5 h-5 text-er-600 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+        <p class="font-semibold text-gray-900 text-sm">Vancouver</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 text-center border border-gray-100 hover:border-er-200 transition-colors">
+        <svg class="w-5 h-5 text-er-600 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+        <p class="font-semibold text-gray-900 text-sm">Fraser Heights</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 text-center border border-gray-100 hover:border-er-200 transition-colors">
+        <svg class="w-5 h-5 text-er-600 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+        <p class="font-semibold text-gray-900 text-sm">Burnaby</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 text-center border border-gray-100 hover:border-er-200 transition-colors">
+        <svg class="w-5 h-5 text-er-600 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+        <p class="font-semibold text-gray-900 text-sm">New Westminster</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 text-center border border-gray-100 hover:border-er-200 transition-colors">
+        <svg class="w-5 h-5 text-er-600 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+        <p class="font-semibold text-gray-900 text-sm">Surrey</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 QUOTE FORM -->
+<section class="py-20 md:py-28" id="quote">
+  <div class="max-w-4xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-12 reveal">
+      <p class="text-er-600 font-semibold text-sm uppercase tracking-widest mb-3">Get In Touch</p>
+      <h2 class="font-display text-3xl md:text-5xl font-700 text-gray-900 mb-4" style="font-size:clamp(1.75rem,3vw+0.5rem,3rem)">Request a Quote</h2>
+      <p class="text-gray-500 max-w-lg mx-auto">Tell us about your vehicle and what you need. We'll get back to you with an honest estimate.</p>
+    </div>
+    <form class="bg-white rounded-3xl p-8 md:p-12 border border-gray-100 shadow-xl shadow-gray-100/50 reveal" id="contactForm" onsubmit="handleSubmit(event)">
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2" for="name">Full Name</label>
+          <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-er-500 focus:ring-2 focus:ring-er-500/20 outline-none transition-all text-sm" placeholder="Your name">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2" for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-er-500 focus:ring-2 focus:ring-er-500/20 outline-none transition-all text-sm" placeholder="604-555-0000">
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2" for="vehicle">Vehicle (Year Make Model)</label>
+          <input type="text" id="vehicle" name="vehicle" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-er-500 focus:ring-2 focus:ring-er-500/20 outline-none transition-all text-sm" placeholder="2023 Toyota RAV4">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2" for="service">Service Needed</label>
+          <select id="service" name="service" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-er-500 focus:ring-2 focus:ring-er-500/20 outline-none transition-all text-sm text-gray-600">
+            <option value="">Select a service</option>
+            <option value="cvse">CVSE Inspection</option>
+            <option value="diagnostic">Diagnostic</option>
+            <option value="maintenance">Maintenance</option>
+            <option value="repair">Repair</option>
+            <option value="pre-purchase">Pre-Purchase Inspection</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="mb-6">
+        <label class="block text-sm font-medium text-gray-700 mb-2" for="message">Describe Your Issue or Request</label>
+        <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-er-500 focus:ring-2 focus:ring-er-500/20 outline-none transition-all text-sm resize-none" placeholder="Tell us what's going on or what you need done..."></textarea>
+      </div>
+      <button type="submit" class="w-full bg-er-700 text-white font-semibold py-3.5 rounded-xl hover:bg-er-800 transition-colors text-sm tracking-wide">
+        Send Request
+      </button>
+      <p id="formMsg" class="hidden mt-4 text-center text-sm font-medium text-green-600">Thank you! We'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- 07 FOOTER -->
+<footer class="bg-er-950 text-white pt-16 pb-8">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="grid md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="monogram text-3xl">ER</div>
+          <span class="text-white/60 text-sm uppercase tracking-widest">Auto</span>
+        </div>
+        <p class="text-white/50 text-sm leading-relaxed mb-4">Import car specialists. CVSE authorized inspection station. Serving Vancouver and the Lower Mainland since day one.</p>
+        <div class="flex items-center gap-1 text-accent text-sm">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          <span class="text-white/60 ml-1">4.8 Rating</span>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm uppercase tracking-widest text-white/80 mb-5">Contact</h4>
+        <ul class="space-y-3 text-sm text-white/50">
+          <li><a href="tel:6045599966" class="hover:text-white transition-colors">604-559-9966</a></li>
+          <li>8450 Fraser Street<br>Vancouver, BC V5X 0A4</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm uppercase tracking-widest text-white/80 mb-5">Quick Links</h4>
+        <ul class="space-y-3 text-sm text-white/50">
+          <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+          <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+          <li><a href="#areas" class="hover:text-white transition-colors">Service Areas</a></li>
+          <li><a href="#quote" class="hover:text-white transition-colors">Get a Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-white/30 text-xs">&copy; 2026 ER Auto. All rights reserved.</p>
+      <p class="text-white/30 text-xs">8450 Fraser St, Vancouver, BC V5X 0A4</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Form handler
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById('formMsg').classList.remove('hidden');
+  e.target.reset();
+  setTimeout(() => document.getElementById('formMsg').classList.add('hidden'), 4000);
+}
+</script>
+</body>
+</html>

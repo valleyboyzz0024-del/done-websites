@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B & B Landscape & Cartage Inc | Commercial Landscaping & Snow Removal | West St Paul MB</title>
+  <meta name="description" content="B & B Landscape & Cartage Inc provides commercial landscaping, snow removal, and property maintenance throughout Winnipeg, West St Paul, St. Clements, East St Paul, and Selkirk. 15+ years serving Manitoba.">
+  <meta name="keywords" content="commercial landscaping, snow removal, property maintenance, Winnipeg, West St Paul, St. Clements, East St Paul, Selkirk, Manitoba">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'heading': ['Playfair Display', 'serif'],
+            'body': ['Inter', 'sans-serif'],
+          },
+          colors: {
+            'bb': {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            },
+            'earth': {
+              50: '#faf9f7',
+              100: '#f5f3ef',
+              200: '#e8e4dc',
+              300: '#d4cec2',
+              400: '#b8b0a0',
+              500: '#9d9380',
+              600: '#857a68',
+              700: '#6d6455',
+              800: '#5a5347',
+              900: '#4a453c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --font-clamp-sm: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+      --font-clamp-base: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+      --font-clamp-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+      --font-clamp-xl: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+      --font-clamp-2xl: clamp(2rem, 1.5rem + 2.5vw, 3rem);
+      --font-clamp-3xl: clamp(2.5rem, 1.8rem + 3.5vw, 4rem);
+      --font-clamp-4xl: clamp(3rem, 2rem + 5vw, 5.5rem);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1a1a1a;
+      background-color: #faf9f7;
+      overflow-x: hidden;
+    }
+
+    .font-heading {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .text-clamp-sm { font-size: var(--font-clamp-sm); }
+    .text-clamp-base { font-size: var(--font-clamp-base); }
+    .text-clamp-lg { font-size: var(--font-clamp-lg); }
+    .text-clamp-xl { font-size: var(--font-clamp-xl); }
+    .text-clamp-2xl { font-size: var(--font-clamp-2xl); }
+    .text-clamp-3xl { font-size: var(--font-clamp-3xl); }
+    .text-clamp-4xl { font-size: var(--font-clamp-4xl); }
+
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* BB Monogram */
+    .bb-monogram {
+      width: clamp(60px, 10vw, 100px);
+      height: clamp(60px, 10vw, 100px);
+      position: relative;
+    }
+
+    .bb-monogram::before {
+      content: 'BB';
+      font-family: 'Playfair Display', serif;
+      font-weight: 800;
+      font-size: clamp(28px, 5vw, 48px);
+      color: white;
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Hero Background */
+    .hero-bg {
+      background:
+        linear-gradient(135deg, rgba(20,83,45,0.88) 0%, rgba(22,101,52,0.82) 40%, rgba(21,128,61,0.85) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 80%, rgba(34, 197, 94, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(22, 163, 74, 0.2) 0%, transparent 50%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2322c55e' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-overlay {
+      background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.5) 100%);
+    }
+
+    /* Service Card Hover */
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+
+    /* Sticky Mobile Call */
+    .sticky-call {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+      animation: pulse-ring 2s infinite;
+    }
+
+    .sticky-call a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+      height: 60px;
+      background: #16a34a;
+      border-radius: 50%;
+      color: white;
+      box-shadow: 0 4px 20px rgba(22, 163, 74, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .sticky-call a:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 30px rgba(22, 163, 74, 0.5);
+    }
+
+    @keyframes pulse-ring {
+      0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.4); }
+      70% { box-shadow: 0 0 0 15px rgba(22, 163, 74, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+    }
+
+    /* Stars */
+    .star {
+      color: #fbbf24;
+    }
+
+    /* Nav */
+    .nav-link {
+      position: relative;
+      transition: color 0.2s;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #22c55e;
+      transition: width 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Form Focus */
+    .form-input:focus {
+      outline: none;
+      border-color: #22c55e;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    }
+
+    /* Trust Badge */
+    .trust-badge {
+      background: linear-gradient(135deg, #14532d, #166534);
+    }
+
+    /* Gradient Text */
+    .gradient-text {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    @media (max-width: 640px) {
+      .hero-bg {
+        background: linear-gradient(180deg, #14532d 0%, #166534 50%, #15803d 100%);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-earth-200" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="bb-monogram bg-bb-700 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105"></div>
+          <div class="hidden sm:block">
+            <span class="font-heading text-clamp-lg font-bold text-bb-800 block leading-tight">B & B</span>
+            <span class="text-clamp-sm text-earth-600 tracking-wide uppercase">Landscape & Cartage</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="nav-link text-sm font-medium text-earth-700 hover:text-bb-600">Services</a>
+          <a href="#areas" class="nav-link text-sm font-medium text-earth-700 hover:text-bb-600">Service Areas</a>
+          <a href="#about" class="nav-link text-sm font-medium text-earth-700 hover:text-bb-600">About</a>
+          <a href="#reviews" class="nav-link text-sm font-medium text-earth-700 hover:text-bb-600">Reviews</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-earth-700 hover:text-bb-600">Contact</a>
+          <a href="tel:2045153260" class="inline-flex items-center gap-2 bg-bb-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-bb-700 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            204-515-3260
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="md:hidden p-2 text-earth-700 hover:text-bb-600" aria-label="Toggle menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-earth-100 mt-2">
+        <div class="flex flex-col gap-2 pt-4">
+          <a href="#services" class="px-4 py-2 text-sm font-medium text-earth-700 hover:text-bb-600 hover:bg-bb-50 rounded-lg">Services</a>
+          <a href="#areas" class="px-4 py-2 text-sm font-medium text-earth-700 hover:text-bb-600 hover:bg-bb-50 rounded-lg">Service Areas</a>
+          <a href="#about" class="px-4 py-2 text-sm font-medium text-earth-700 hover:text-bb-600 hover:bg-bb-50 rounded-lg">About</a>
+          <a href="#reviews" class="px-4 py-2 text-sm font-medium text-earth-700 hover:text-bb-600 hover:bg-bb-50 rounded-lg">Reviews</a>
+          <a href="#contact" class="px-4 py-2 text-sm font-medium text-earth-700 hover:text-bb-600 hover:bg-bb-50 rounded-lg">Contact</a>
+          <a href="tel:2045153260" class="mx-4 mt-2 inline-flex items-center justify-center gap-2 bg-bb-600 text-white px-5 py-3 rounded-lg text-sm font-semibold hover:bg-bb-700 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now: 204-515-3260
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center relative pt-20">
+    <div class="hero-overlay absolute inset-0"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="max-w-3xl">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-bb-200 text-clamp-sm px-4 py-2 rounded-full border border-white/20 mb-6">
+            <span class="w-2 h-2 bg-bb-400 rounded-full"></span>
+            West St Paul, Manitoba
+          </span>
+        </div>
+
+        <h1 class="font-heading text-clamp-4xl font-800 text-white leading-tight mb-6 reveal reveal-delay-1">
+          Commercial Landscaping &amp; Snow Removal
+          <span class="block text-clamp-2xl font-600 text-bb-300 mt-2">Winnipeg Region</span>
+        </h1>
+
+        <p class="text-clamp-lg text-bb-100/90 max-w-xl mb-8 leading-relaxed reveal reveal-delay-2">
+          Professional property maintenance for commercial clients throughout Manitoba. Licensed, insured, and trusted by 3,000+ property owners for over 15 years.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 reveal reveal-delay-3">
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-white text-bb-800 px-8 py-4 rounded-lg text-clamp-base font-semibold hover:bg-bb-50 transition-colors shadow-lg">
+            Request Free Quote
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:2045153260" class="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-white/40 text-white px-8 py-4 rounded-lg text-clamp-base font-semibold hover:bg-white/10 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            204-515-3260
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex flex-wrap items-center gap-6 mt-10 pt-8 border-t border-white/20 reveal reveal-delay-4">
+          <div class="flex items-center gap-2 text-bb-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span class="text-clamp-sm font-medium">Licensed &amp; Insured</span>
+          </div>
+          <div class="flex items-center gap-2 text-bb-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span class="text-clamp-sm font-medium">15+ Years Experience</span>
+          </div>
+          <div class="flex items-center gap-2 text-bb-200">
+            <div class="flex">
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+            </div>
+            <span class="text-clamp-sm font-medium">4.6 Stars, 25+ Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden md:block">
+      <a href="#services" class="flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors">
+        <span class="text-xs font-medium tracking-widest uppercase">Scroll</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 md:py-24 bg-earth-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16">
+        <span class="inline-block text-clamp-sm font-semibold text-bb-600 uppercase tracking-wider mb-3 reveal">What We Do</span>
+        <h2 class="font-heading text-clamp-3xl font-bold text-earth-900 mb-4 reveal reveal-delay-1">Professional Property Services</h2>
+        <p class="text-clamp-base text-earth-600 max-w-2xl mx-auto reveal reveal-delay-2">
+          Comprehensive commercial landscaping and snow removal solutions tailored to Manitoba's demanding climate.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+        <!-- Commercial Landscaping -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 service-card reveal reveal-delay-1">
+          <div class="w-14 h-14 bg-bb-100 rounded-xl flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><path d="M12 2a4 4 0 0 0-4 4v4h8V6a4 4 0 0 0-4-4z"/></svg>
+          </div>
+          <h3 class="font-heading text-clamp-xl font-bold text-earth-900 mb-3">Commercial Landscaping</h3>
+          <p class="text-clamp-sm text-earth-600 leading-relaxed mb-4">
+            Complete landscape design, installation, and maintenance for commercial properties. From sod installation and planting to seasonal color rotations and irrigation management.
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Mowing &amp; edging
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Garden bed maintenance
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Fertilization programs
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Spring &amp; fall cleanup
+            </li>
+          </ul>
+        </div>
+
+        <!-- Snow Removal -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 service-card reveal reveal-delay-2">
+          <div class="w-14 h-14 bg-bb-100 rounded-xl flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><line x1="4.93" x2="19.07" y1="4.93" y2="19.07"/><line x1="19.07" x2="4.93" y1="4.93" y2="19.07"/><line x1="4.93" x2="19.07" y1="19.07" y2="4.93"/><line x1="4.93" x2="19.07" y1="4.93" y2="19.07"/></svg>
+          </div>
+          <h3 class="font-heading text-clamp-xl font-bold text-earth-900 mb-3">Snow Removal</h3>
+          <p class="text-clamp-sm text-earth-600 leading-relaxed mb-4">
+            Reliable, 24/7 snow removal and ice management for commercial properties. We respond when you need us most, keeping your parking lots, walkways, and access roads safe and clear.
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Parking lot plowing
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Sidewalk clearing
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Ice control &amp; salting
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Snow hauling
+            </li>
+          </ul>
+        </div>
+
+        <!-- Property Maintenance -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 service-card reveal reveal-delay-3">
+          <div class="w-14 h-14 bg-bb-100 rounded-xl flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="font-heading text-clamp-xl font-bold text-earth-900 mb-3">Property Maintenance</h3>
+          <p class="text-clamp-sm text-earth-600 leading-relaxed mb-4">
+            Year-round property care programs that keep your grounds looking professional and well-maintained. Custom maintenance plans to fit your property's needs and budget.
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Seasonal programs
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Debris removal
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Tree &amp; shrub care
+            </li>
+            <li class="flex items-start gap-2 text-clamp-sm text-earth-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Pressure washing
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Content -->
+        <div>
+          <span class="inline-block text-clamp-sm font-semibold text-bb-600 uppercase tracking-wider mb-3 reveal">About B & B</span>
+          <h2 class="font-heading text-clamp-3xl font-bold text-earth-900 mb-6 reveal reveal-delay-1">
+            Trusted by Manitoba Businesses Since 2009
+          </h2>
+          <p class="text-clamp-base text-earth-600 leading-relaxed mb-6 reveal reveal-delay-2">
+            B & B Landscape & Cartage Inc has been serving commercial clients throughout the Winnipeg region for over 15 years. Our commitment to quality, reliability, and customer satisfaction has made us one of the most trusted property maintenance companies in Manitoba.
+          </p>
+          <p class="text-clamp-base text-earth-600 leading-relaxed mb-8 reveal reveal-delay-3">
+            We understand that your property's appearance reflects your business. That's why we approach every job with the same level of professionalism and attention to detail, whether it's a single location or a multi-site portfolio.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 reveal reveal-delay-4">
+            <div class="trust-badge rounded-xl p-5 text-center">
+              <span class="block text-clamp-2xl font-heading font-bold text-white">15+</span>
+              <span class="text-clamp-sm text-bb-200 font-medium">Years in Manitoba</span>
+            </div>
+            <div class="trust-badge rounded-xl p-5 text-center">
+              <span class="block text-clamp-2xl font-heading font-bold text-white">3,000+</span>
+              <span class="text-clamp-sm text-bb-200 font-medium">Properties Maintained</span>
+            </div>
+            <div class="trust-badge rounded-xl p-5 text-center">
+              <span class="block text-clamp-2xl font-heading font-bold text-white">24/7</span>
+              <span class="text-clamp-sm text-bb-200 font-medium">Emergency Service</span>
+            </div>
+            <div class="trust-badge rounded-xl p-5 text-center">
+              <span class="block text-clamp-2xl font-heading font-bold text-white">100%</span>
+              <span class="text-clamp-sm text-bb-200 font-medium">Licensed &amp; Insured</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image Collage -->
+        <div class="relative reveal">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <div class="bg-gradient-to-br from-bb-600 to-bb-800 rounded-2xl aspect-[4/3] flex items-center justify-center overflow-hidden">
+                <div class="text-center text-white p-6">
+                  <div class="bb-monogram mx-auto bg-white/20 rounded-xl mb-3" style="width: 80px; height: 80px;"></div>
+                  <span class="text-clamp-sm font-medium opacity-80">Est. 2009</span>
+                </div>
+              </div>
+              <div class="bg-gradient-to-br from-earth-400 to-earth-600 rounded-2xl aspect-square flex items-center justify-center overflow-hidden">
+                <div class="text-center text-white p-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto mb-2 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><path d="M12 2a4 4 0 0 0-4 4v4h8V6a4 4 0 0 0-4-4z"/></svg>
+                  <span class="text-clamp-sm font-medium">Landscaping</span>
+                </div>
+              </div>
+            </div>
+            <div class="space-y-4 pt-8">
+              <div class="bg-gradient-to-br from-bb-500 to-bb-700 rounded-2xl aspect-square flex items-center justify-center overflow-hidden">
+                <div class="text-center text-white p-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto mb-2 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><line x1="4.93" x2="19.07" y1="4.93" y2="19.07"/><line x1="19.07" x2="4.93" y1="4.93" y2="19.07"/></svg>
+                  <span class="text-clamp-sm font-medium">Snow Removal</span>
+                </div>
+              </div>
+              <div class="bg-gradient-to-br from-earth-500 to-earth-700 rounded-2xl aspect-[4/3] flex items-center justify-center overflow-hidden">
+                <div class="text-center text-white p-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto mb-2 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                  <span class="text-clamp-sm font-medium">Maintenance</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section id="areas" class="py-16 md:py-24 bg-earth-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16">
+        <span class="inline-block text-clamp-sm font-semibold text-bb-600 uppercase tracking-wider mb-3 reveal">Where We Work</span>
+        <h2 class="font-heading text-clamp-3xl font-bold text-earth-900 mb-4 reveal reveal-delay-1">Service Areas</h2>
+        <p class="text-clamp-base text-earth-600 max-w-2xl mx-auto reveal reveal-delay-2">
+          Proudly serving commercial clients throughout the greater Winnipeg region and beyond.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 reveal">
+        <div class="bg-white rounded-xl p-5 text-center hover:shadow-lg transition-shadow border border-earth-100">
+          <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="text-clamp-sm font-semibold text-earth-800">West St Paul</span>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 text-center hover:shadow-lg transition-shadow border border-earth-100">
+          <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="text-clamp-sm font-semibold text-earth-800">Winnipeg</span>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 text-center hover:shadow-lg transition-shadow border border-earth-100">
+          <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="text-clamp-sm font-semibold text-earth-800">St. Clements</span>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 text-center hover:shadow-lg transition-shadow border border-earth-100">
+          <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="text-clamp-sm font-semibold text-earth-800">East St Paul</span>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 text-center hover:shadow-lg transition-shadow border border-earth-100 col-span-2 md:col-span-3 lg:col-span-1">
+          <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="text-clamp-sm font-semibold text-earth-800">Selkirk</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16">
+        <span class="inline-block text-clamp-sm font-semibold text-bb-600 uppercase tracking-wider mb-3 reveal">Testimonials</span>
+        <h2 class="font-heading text-clamp-3xl font-bold text-earth-900 mb-4 reveal reveal-delay-1">What Our Clients Say</h2>
+        <div class="flex items-center justify-center gap-2 reveal reveal-delay-2">
+          <div class="flex">
+            <span class="star text-2xl">&#9733;</span>
+            <span class="star text-2xl">&#9733;</span>
+            <span class="star text-2xl">&#9733;</span>
+            <span class="star text-2xl">&#9733;</span>
+            <span class="star text-2xl">&#9733;</span>
+          </div>
+          <span class="text-clamp-base font-semibold text-earth-800">4.6 stars from 25+ reviews</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+        <!-- Review 1 -->
+        <div class="bg-earth-50 rounded-2xl p-6 md:p-8 reveal reveal-delay-1">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="text-clamp-sm text-earth-700 leading-relaxed mb-6 italic">
+            "B & B has been maintaining our commercial properties for over 8 years. Their snow removal response time is excellent and their landscaping work keeps our properties looking professional year-round."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-bb-600 rounded-full flex items-center justify-center text-white font-heading font-bold text-sm">MR</div>
+            <div>
+              <span class="text-clamp-sm font-semibold text-earth-800">Michael R.</span>
+              <span class="block text-xs text-earth-500">Property Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-earth-50 rounded-2xl p-6 md:p-8 reveal reveal-delay-2">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="text-clamp-sm text-earth-700 leading-relaxed mb-6 italic">
+            "Reliable, professional, and always there when we need them. During the heavy snowfalls last winter, they had our parking lot cleared before our staff arrived. Highly recommend for any commercial property."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-bb-600 rounded-full flex items-center justify-center text-white font-heading font-bold text-sm">SK</div>
+            <div>
+              <span class="text-clamp-sm font-semibold text-earth-800">Sarah K.</span>
+              <span class="block text-xs text-earth-500">Business Owner</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-earth-50 rounded-2xl p-6 md:p-8 reveal reveal-delay-3">
+          <div class="flex items-center gap-1 mb-4">
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="text-clamp-sm text-earth-700 leading-relaxed mb-6 italic">
+            "We've used B & B for both our landscaping and snow removal needs. Their team is always courteous and the quality of work is consistently excellent. They've earned our business for life."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-bb-600 rounded-full flex items-center justify-center text-white font-heading font-bold text-sm">DP</div>
+            <div>
+              <span class="text-clamp-sm font-semibold text-earth-800">David P.</span>
+              <span class="block text-xs text-earth-500">Facility Director</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact Section -->
+  <section id="contact" class="py-16 md:py-24 bg-earth-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+        <!-- Contact Info -->
+        <div>
+          <span class="inline-block text-clamp-sm font-semibold text-bb-600 uppercase tracking-wider mb-3 reveal">Get In Touch</span>
+          <h2 class="font-heading text-clamp-3xl font-bold text-earth-900 mb-6 reveal reveal-delay-1">Request Your Free Quote</h2>
+          <p class="text-clamp-base text-earth-600 leading-relaxed mb-8 reveal reveal-delay-2">
+            Ready to have B & B take care of your property? Contact us today for a free, no-obligation quote. We'll assess your property and provide a customized maintenance plan.
+          </p>
+
+          <div class="space-y-4 mb-8">
+            <div class="flex items-start gap-4 reveal reveal-delay-3">
+              <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="text-clamp-sm font-semibold text-earth-800 block">Phone</span>
+                <a href="tel:2045153260" class="text-clamp-sm text-bb-600 hover:text-bb-700 transition-colors">204-515-3260</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 reveal reveal-delay-3">
+              <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="text-clamp-sm font-semibold text-earth-800 block">Address</span>
+                <span class="text-clamp-sm text-earth-600">66 Second St, West St Paul, MB R2P 0G5</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 reveal reveal-delay-4">
+              <div class="w-10 h-10 bg-bb-100 rounded-lg flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bb-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <span class="text-clamp-sm font-semibold text-earth-800 block">Hours</span>
+                <span class="text-clamp-sm text-earth-600">24/7 Emergency Service Available</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quote Form -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 shadow-lg reveal">
+          <h3 class="font-heading text-clamp-xl font-bold text-earth-900 mb-6">Get a Free Quote</h3>
+          <form id="quoteForm" class="space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="firstName" class="block text-clamp-sm font-medium text-earth-700 mb-1">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all">
+              </div>
+              <div>
+                <label for="lastName" class="block text-clamp-sm font-medium text-earth-700 mb-1">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all">
+              </div>
+            </div>
+
+            <div>
+              <label for="email" class="block text-clamp-sm font-medium text-earth-700 mb-1">Email *</label>
+              <input type="email" id="email" name="email" required class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all">
+            </div>
+
+            <div>
+              <label for="phone" class="block text-clamp-sm font-medium text-earth-700 mb-1">Phone *</label>
+              <input type="tel" id="phone" name="phone" required class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all">
+            </div>
+
+            <div>
+              <label for="service" class="block text-clamp-sm font-medium text-earth-700 mb-1">Service Needed *</label>
+              <select id="service" name="service" required class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all bg-white">
+                <option value="">Select a service</option>
+                <option value="commercial-landscaping">Commercial Landscaping</option>
+                <option value="snow-removal">Snow Removal</option>
+                <option value="property-maintenance">Property Maintenance</option>
+                <option value="seasonal-program">Seasonal Program</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message" class="block text-clamp-sm font-medium text-earth-700 mb-1">Property Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your property size, location, and specific needs..." class="form-input w-full px-4 py-3 border border-earth-200 rounded-lg text-clamp-sm text-earth-800 transition-all resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-bb-600 text-white px-6 py-4 rounded-lg text-clamp-sm font-semibold hover:bg-bb-700 transition-colors flex items-center justify-center gap-2">
+              Submit Request
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <p class="text-xs text-earth-500 text-center">We'll respond within 24 hours. No spam, ever.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-earth-900 text-white py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-10">
+        <!-- Brand -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="bb-monogram bg-bb-600 rounded-lg"></div>
+            <div>
+              <span class="font-heading text-clamp-lg font-bold block leading-tight">B & B</span>
+              <span class="text-clamp-sm text-earth-400 tracking-wide uppercase">Landscape & Cartage</span>
+            </div>
+          </div>
+          <p class="text-clamp-sm text-earth-400 leading-relaxed max-w-md mb-4">
+            Professional commercial landscaping and snow removal services throughout the Winnipeg region. Licensed, insured, and trusted by 3,000+ property owners.
+          </p>
+          <div class="flex items-center gap-2 text-clamp-sm text-earth-400">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Licensed &amp; Insured
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-bold text-clamp-base mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#services" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">Services</a></li>
+            <li><a href="#areas" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">Service Areas</a></li>
+            <li><a href="#about" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#reviews" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">Reviews</a></li>
+            <li><a href="#contact" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-heading font-bold text-clamp-base mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:2045153260" class="text-clamp-sm text-earth-400 hover:text-white transition-colors">204-515-3260</a>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bb-500 mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="text-clamp-sm text-earth-400">66 Second St<br>West St Paul, MB R2P 0G5</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-earth-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-earth-500">&copy; 2024 B & B Landscape & Cartage Inc. All rights reserved.</p>
+        <p class="text-xs text-earth-500">Proudly serving Manitoba since 2009</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Button -->
+  <div class="sticky-call md:hidden">
+    <a href="tel:2045153260" aria-label="Call B and B Landscape">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Scroll Reveal
+    function reveal() {
+      const reveals = document.querySelectorAll('.reveal');
+      reveals.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 120;
+
+        if (elementTop < windowHeight - elementVisible) {
+          element.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', reveal);
+    window.addEventListener('load', reveal);
+
+    // Navbar Background on Scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-md');
+      } else {
+        navbar.classList.remove('shadow-md');
+      }
+    });
+
+    // Form Submission
+    const quoteForm = document.getElementById('quoteForm');
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(quoteForm);
+      const data = Object.fromEntries(formData);
+
+      // In production, replace with actual form submission
+      alert(`Thank you, ${data.firstName}! We've received your quote request and will contact you within 24 hours at ${data.phone} or ${data.email}.`);
+      quoteForm.reset();
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

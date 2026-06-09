@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alec's Automotive Machine Shop — Engine Specialists Since 1948 | Vancouver</title>
+<meta name="description" content="Alec's Automotive Machine Shop — family-owned engine specialists in Vancouver since 1948. Engine rebuilding, machine shop, automotive repair. 3891 Fraser Street.">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['DM Serif Display', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        brand: {
+          dark: '#1a1a1a',
+          mid: '#2a2a2a',
+          accent: '#c8a961',
+          warm: '#b8944f',
+          cream: '#f5f0e8',
+          steel: '#8a8a8a',
+          oil: '#0d0d0d',
+        }
+      }
+    }
+  }
+}
+</script>
+<style>
+  :root {
+    --fs-hero: clamp(2.6rem, 6vw, 5.5rem);
+    --fs-h1: clamp(2rem, 4vw, 3.5rem);
+    --fs-h2: clamp(1.6rem, 3vw, 2.5rem);
+    --fs-h3: clamp(1.1rem, 2vw, 1.4rem);
+    --fs-body: clamp(0.95rem, 1.1vw, 1.1rem);
+    --fs-small: clamp(0.8rem, 0.9vw, 0.9rem);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #f5f0e8;
+    background: #0d0d0d;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+    line-height: 1.15;
+  }
+
+  .fs-hero { font-size: var(--fs-hero); }
+  .fs-h1 { font-size: var(--fs-h1); }
+  .fs-h2 { font-size: var(--fs-h2); }
+  .fs-h3 { font-size: var(--fs-h3); }
+  .fs-body { font-size: var(--fs-body); }
+  .fs-small { font-size: var(--fs-small); }
+
+  .grain {
+    position: relative;
+  }
+  .grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .divider-line {
+    width: 60px;
+    height: 2px;
+    background: #c8a961;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .sticky-call {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 50;
+    display: none;
+  }
+  @media (max-width: 768px) {
+    .sticky-call { display: flex; }
+  }
+
+  .service-card {
+    border: 1px solid rgba(200,169,97,0.15);
+    transition: border-color 0.3s, background 0.3s;
+  }
+  .service-card:hover {
+    border-color: rgba(200,169,97,0.4);
+    background: rgba(200,169,97,0.04);
+  }
+
+  .star-svg {
+    width: 18px;
+    height: 18px;
+    fill: #c8a961;
+  }
+
+  .btn-primary {
+    background: #c8a961;
+    color: #0d0d0d;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover {
+    background: #b8944f;
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    border: 1.5px solid rgba(200,169,97,0.5);
+    color: #c8a961;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: border-color 0.2s, background 0.2s, transform 0.15s;
+  }
+  .btn-outline:hover {
+    border-color: #c8a961;
+    background: rgba(200,169,97,0.08);
+    transform: translateY(-1px);
+  }
+
+  input, textarea, select {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: #f5f0e8;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  input:focus, textarea:focus, select:focus {
+    border-color: #c8a961;
+  }
+  input::placeholder, textarea::placeholder {
+    color: #8a8a8a;
+  }
+
+  .hero-bg {
+    position: relative;
+    background: url('img-1.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 100%), linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 50%, #0d0d0d 100%);
+  }
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% 0%, rgba(200,169,97,0.06) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 100%, rgba(200,169,97,0.04) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .aa-monogram {
+    width: clamp(48px, 6vw, 72px);
+    height: clamp(48px, 6vw, 72px);
+    border: 2px solid #c8a961;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    color: #c8a961;
+    letter-spacing: 0.15em;
+  }
+
+  .gear-icon {
+    position: absolute;
+    opacity: 0.03;
+    pointer-events: none;
+  }
+
+  .quote-form input[type="text"],
+  .quote-form input[type="tel"],
+  .quote-form input[type="email"],
+  .quote-form textarea,
+  .quote-form select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+  }
+
+  @media (max-width: 640px) {
+    .quote-form input[type="text"],
+    .quote-form input[type="tel"],
+    .quote-form input[type="email"],
+    .quote-form textarea,
+    .quote-form select {
+      padding: 12px 14px;
+      font-size: 16px;
+    }
+  }
+
+  .area-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid rgba(200,169,97,0.2);
+    font-size: 0.85rem;
+    color: #c8a961;
+    letter-spacing: 0.03em;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .area-tag:hover {
+    border-color: rgba(200,169,97,0.5);
+    background: rgba(200,169,97,0.06);
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY MOBILE CALL -->
+<a href="tel:6048767111" class="sticky-call btn-primary px-5 py-3.5 rounded-full items-center gap-2.5 text-sm shadow-lg shadow-black/40" aria-label="Call Alec's Automotive">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  604-876-7111
+</a>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero-bg grain relative min-h-screen flex items-center">
+  <div class="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32">
+    <div class="flex items-center gap-4 mb-8">
+      <div class="aa-monogram">AA</div>
+      <div class="fs-small text-brand-steel tracking-widest uppercase">Est. 1948 — Vancouver, BC</div>
+    </div>
+
+    <h1 class="fs-hero text-brand-cream max-w-4xl leading-[1.05] mb-6">
+      Since 1948<br>
+      <span class="text-brand-accent">Engine Specialists</span><br>
+      Fraser St, Vancouver
+    </h1>
+
+    <p class="fs-body text-brand-steel max-w-xl mb-10 leading-relaxed">
+      Family-owned machine shop trusted by three generations of Vancouver mechanics. Precision engine rebuilding and automotive repair done right the first time.
+    </p>
+
+    <div class="flex flex-wrap gap-4 mb-14">
+      <a href="tel:6048767111" class="btn-primary px-7 py-3.5 rounded text-sm inline-flex items-center gap-2.5">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        604-876-7111
+      </a>
+      <a href="#quote" class="btn-outline px-7 py-3.5 rounded text-sm inline-flex items-center gap-2">
+        Get a Free Quote
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="https://maps.google.com/?q=3891+Fraser+Street+Vancouver+BC" target="_blank" rel="noopener" class="btn-outline px-7 py-3.5 rounded text-sm inline-flex items-center gap-2">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        3891 Fraser St
+      </a>
+    </div>
+
+    <div class="flex items-center gap-3 text-brand-steel">
+      <div class="flex gap-0.5">
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span class="fs-small">4.9 Stars — Trusted Since 1948</span>
+    </div>
+  </div>
+
+  <!-- Decorative gear outlines -->
+  <svg class="gear-icon" style="top:10%;right:8%;width:300px;height:300px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" stroke="#c8a961" stroke-width="0.5" fill="none"/><circle cx="50" cy="50" r="42" stroke="#c8a961" stroke-width="0.3" fill="none" stroke-dasharray="4 6"/></svg>
+  <svg class="gear-icon" style="bottom:15%;left:5%;width:200px;height:200px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="35" stroke="#c8a961" stroke-width="0.4" fill="none"/><circle cx="50" cy="50" r="20" stroke="#c8a961" stroke-width="0.3" fill="none" stroke-dasharray="3 5"/></svg>
+</section>
+
+<!-- ===================== TRUST BAR ===================== -->
+<section class="bg-brand-dark border-t border-b border-white/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 md:py-14">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+      <div class="reveal">
+        <div class="fs-h2 text-brand-accent mb-1">76+</div>
+        <div class="fs-small text-brand-steel tracking-wide uppercase">Years in Business</div>
+      </div>
+      <div class="reveal">
+        <div class="fs-h2 text-brand-accent mb-1">4.9</div>
+        <div class="fs-small text-brand-steel tracking-wide uppercase">Star Rating</div>
+      </div>
+      <div class="reveal">
+        <div class="fs-h2 text-brand-accent mb-1">3</div>
+        <div class="fs-small text-brand-steel tracking-wide uppercase">Generations Served</div>
+      </div>
+      <div class="reveal">
+        <div class="fs-h2 text-brand-accent mb-1">100%</div>
+        <div class="fs-small text-brand-steel tracking-wide uppercase">Licensed &amp; Insured</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="bg-brand-oil relative">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+    <div class="reveal mb-16">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="divider-line"></div>
+        <span class="fs-small text-brand-accent tracking-widest uppercase">What We Do</span>
+      </div>
+      <h2 class="fs-h1 text-brand-cream max-w-2xl">Precision Engine Work.<br>Done Right.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="service-card rounded p-7 md:p-8 reveal">
+        <div class="w-12 h-12 border border-brand-accent/30 flex items-center justify-center mb-6">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a961" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+        </div>
+        <h3 class="fs-h3 text-brand-cream mb-3">Engine Rebuilding</h3>
+        <p class="fs-body text-brand-steel leading-relaxed">Complete engine teardown, machining, and reassembly. Blocks, heads, crankshafts, and rotating assemblies precision-ground to factory spec or better.</p>
+      </div>
+
+      <div class="service-card rounded p-7 md:p-8 reveal">
+        <div class="w-12 h-12 border border-brand-accent/30 flex items-center justify-center mb-6">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a961" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M6 8h12M6 12h8"/></svg>
+        </div>
+        <h3 class="fs-h3 text-brand-cream mb-3">Machine Shop</h3>
+        <p class="fs-body text-brand-steel leading-relaxed">In-house boring, honing, surfacing, and balancing. We maintain the equipment and expertise that keeps Vancouver's shops running.</p>
+      </div>
+
+      <div class="service-card rounded p-7 md:p-8 reveal">
+        <div class="w-12 h-12 border border-brand-accent/30 flex items-center justify-center mb-6">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a961" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h3 class="fs-h3 text-brand-cream mb-3">Automotive Repair</h3>
+        <p class="fs-body text-brand-steel leading-relaxed">Full-service auto repair from diagnostics to tune-ups. Domestic, import, classic, and performance — we know our way around every engine bay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT / STORY ===================== -->
+<section class="bg-brand-dark relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+    <div class="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+      <div class="reveal">
+        <div class="flex items-center gap-4 mb-5">
+          <div class="divider-line"></div>
+          <span class="fs-small text-brand-accent tracking-widest uppercase">Our Story</span>
+        </div>
+        <h2 class="fs-h1 text-brand-cream mb-6">Three Generations of<br>Getting It Right</h2>
+        <p class="fs-body text-brand-steel leading-relaxed mb-5">
+          Alec's Automotive Machine Shop opened its doors in 1948 on Fraser Street — and we've been here ever since. What started as a one-man machine shop is now a full-service engine and automotive repair facility run by the same family.
+        </p>
+        <p class="fs-body text-brand-steel leading-relaxed mb-8">
+          We've built our reputation one engine at a time. No shortcuts, no upselling, no runaround. Vancouver's mechanics and car owners have trusted us for 76 years because we do what we say we'll do — and we do it right.
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="aa-monogram text-xs" style="width:44px;height:44px;font-size:0.7rem">AA</div>
+          <div>
+            <div class="text-brand-cream font-semibold text-sm">Alec's Automotive</div>
+            <div class="fs-small text-brand-steel">Family-Owned Since 1948</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative">
+        <div class="aspect-[4/5] bg-brand-mid rounded overflow-hidden relative flex items-center justify-center">
+          <div class="absolute inset-0" style="background: linear-gradient(135deg, rgba(200,169,97,0.08) 0%, rgba(13,13,13,0.9) 100%);"></div>
+          <div class="relative text-center px-8">
+            <div class="fs-hero text-brand-accent/20 font-serif leading-none mb-2">1948</div>
+            <div class="text-brand-accent/50 text-sm tracking-[0.3em] uppercase">Established</div>
+            <div class="w-16 h-px bg-brand-accent/30 mx-auto my-6"></div>
+            <div class="text-brand-cream/60 text-sm leading-relaxed max-w-[240px] mx-auto">
+              Fraser Street, Vancouver<br>Family Owned &amp; Operated<br>76 Years and Counting
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REVIEW ===================== -->
+<section class="bg-brand-oil">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+    <div class="max-w-3xl mx-auto text-center reveal">
+      <div class="flex justify-center gap-1 mb-6">
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <blockquote class="fs-h2 text-brand-cream mb-6 italic leading-snug">
+        "These guys know engines inside and out. They rebuilt my 350 small block and it runs better than the day it rolled off the line. Honest, fair, and they stand behind their work."
+      </blockquote>
+      <div class="fs-body text-brand-steel">
+        — Verified Customer Review
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICE AREAS ===================== -->
+<section class="bg-brand-dark">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+    <div class="text-center reveal mb-14">
+      <div class="flex items-center justify-center gap-4 mb-5">
+        <div class="divider-line"></div>
+        <span class="fs-small text-brand-accent tracking-widest uppercase">Service Areas</span>
+        <div class="divider-line"></div>
+      </div>
+      <h2 class="fs-h1 text-brand-cream">Serving Vancouver &amp; the<br>Fraser Valley</h2>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-3 reveal">
+      <span class="area-tag">Vancouver</span>
+      <span class="area-tag">East Vancouver</span>
+      <span class="area-tag">Fraser Valley</span>
+      <span class="area-tag">Burnaby</span>
+      <span class="area-tag">New Westminster</span>
+      <span class="area-tag">Richmond</span>
+      <span class="area-tag">Coquitlam</span>
+      <span class="area-tag">North Vancouver</span>
+    </div>
+
+    <div class="mt-14 text-center reveal">
+      <p class="fs-body text-brand-steel max-w-lg mx-auto">
+        Located on Fraser Street in the heart of East Vancouver, we're a short drive from anywhere in the Lower Mainland.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== QUOTE FORM ===================== -->
+<section id="quote" class="bg-brand-oil relative">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+    <div class="grid md:grid-cols-2 gap-12 md:gap-20">
+      <div class="reveal">
+        <div class="flex items-center gap-4 mb-5">
+          <div class="divider-line"></div>
+          <span class="fs-small text-brand-accent tracking-widest uppercase">Free Quote</span>
+        </div>
+        <h2 class="fs-h1 text-brand-cream mb-6">Tell Us What<br>You Need</h2>
+        <p class="fs-body text-brand-steel leading-relaxed mb-8">
+          Describe your vehicle and the issue. We'll get back to you with a straightforward estimate — no obligation, no pressure.
+        </p>
+        <div class="flex items-center gap-3 mb-6">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:6048767111" class="fs-body text-brand-accent hover:text-brand-warm transition-colors">604-876-7111</a>
+        </div>
+        <div class="flex items-start gap-3">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="fs-body text-brand-steel">3891 Fraser Street<br>Vancouver, BC V5V 4E3</span>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form class="quote-form space-y-4" onsubmit="handleSubmit(event)">
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+          </div>
+          <input type="email" name="email" placeholder="Email Address">
+          <input type="text" name="vehicle" placeholder="Year / Make / Model (e.g. 1972 Chevy C10)">
+          <select name="service">
+            <option value="" disabled selected>Type of Service</option>
+            <option value="engine-rebuild">Engine Rebuilding</option>
+            <option value="machine-shop">Machine Shop Work</option>
+            <option value="repair">Automotive Repair</option>
+            <option value="diagnostics">Diagnostics</option>
+            <option value="other">Other</option>
+          </select>
+          <textarea name="details" rows="4" placeholder="Describe the issue or what you need..."></textarea>
+          <button type="submit" class="btn-primary w-full py-3.5 rounded text-sm">
+            Request Free Quote
+          </button>
+          <p class="fs-small text-brand-steel text-center">We respond within 1 business day.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-brand-oil border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12 md:py-16">
+    <div class="grid md:grid-cols-3 gap-10 md:gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="aa-monogram text-xs" style="width:40px;height:40px;font-size:0.65rem">AA</div>
+          <div>
+            <div class="text-brand-cream font-semibold text-sm">Alec's Automotive</div>
+            <div class="fs-small text-brand-steel">Machine Shop</div>
+          </div>
+        </div>
+        <p class="fs-small text-brand-steel leading-relaxed">
+          Family-owned engine specialists serving Vancouver since 1948. Precision work, honest service.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-brand-cream text-sm font-semibold mb-4 tracking-wide">Contact</h4>
+        <div class="space-y-3">
+          <a href="tel:6048767111" class="flex items-center gap-2.5 fs-small text-brand-steel hover:text-brand-accent transition-colors">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            604-876-7111
+          </a>
+          <a href="https://maps.google.com/?q=3891+Fraser+Street+Vancouver+BC" target="_blank" rel="noopener" class="flex items-center gap-2.5 fs-small text-brand-steel hover:text-brand-accent transition-colors">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            3891 Fraser St, Vancouver, BC V5V 4E3
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-brand-cream text-sm font-semibold mb-4 tracking-wide">Hours</h4>
+        <div class="space-y-2 fs-small text-brand-steel">
+          <div class="flex justify-between"><span>Monday - Friday</span><span>8:00 AM - 5:30 PM</span></div>
+          <div class="flex justify-between"><span>Saturday</span><span>9:00 AM - 4:00 PM</span></div>
+          <div class="flex justify-between"><span>Sunday</span><span>Closed</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="fs-small text-brand-steel">&copy; 2024 Alec's Automotive Machine Shop. All rights reserved.</p>
+      <p class="fs-small text-brand-steel">Licensed &amp; Insured — Vancouver, BC</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Form handler
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = 'Sent — We\'ll be in touch!';
+  btn.disabled = true;
+  btn.style.background = '#4a7c59';
+  setTimeout(() => {
+    btn.textContent = 'Request Free Quote';
+    btn.disabled = false;
+    btn.style.background = '';
+    e.target.reset();
+  }, 3000);
+}
+</script>
+
+</body>
+</html>

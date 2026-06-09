@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lloydminster Roofing Ltd — 20-Year Family Roofing Business | AB/SK Border Region</title>
+  <meta name="description" content="Lloydminster's trusted family roofing business for 20+ years. Residential, commercial & agricultural roofing across Lloydminster, Vermilion, Wainwright, Elk Point & Kitscoty. Call 825-805-5595.">
+  <meta name="keywords" content="roofing Lloydminster, roof repair, roof installation, commercial roofing, agricultural roofing, Lloydminster Roofing Ltd">
+  <link rel="canonical" href="https://lloydminsterroofing.ca">
+  <meta property="og:title" content="Lloydminster Roofing Ltd — 20-Year Family Roofing Business">
+  <meta property="og:description" content="Trusted family roofing across the AB/SK border. 3,000+ roofs completed. Licensed, insured & local.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --clr-primary: #1a3a5c;
+      --clr-accent: #d97706;
+      --clr-accent-hover: #b45309;
+      --clr-surface: #f8fafc;
+      --clr-surface-alt: #f1f5f9;
+      --clr-text: #1e293b;
+      --clr-text-muted: #64748b;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--clr-text);
+      line-height: 1.6;
+      background: #ffffff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      line-height: 1.2;
+    }
+
+    .fs-hero {
+      font-size: clamp(2rem, 5vw + 1rem, 4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .fs-section {
+      font-size: clamp(1.5rem, 3vw + 0.5rem, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .fs-sub {
+      font-size: clamp(1rem, 1.5vw + 0.25rem, 1.25rem);
+      font-weight: 500;
+    }
+
+    .fs-body { font-size: clamp(0.9375rem, 1vw + 0.25rem, 1.0625rem); }
+
+    .fs-small { font-size: clamp(0.8125rem, 0.8vw + 0.125rem, 0.875rem); }
+
+    /* Hero background */
+    .hero-bg {
+      background:
+        linear-gradient(175deg, rgba(26,58,92,0.88) 0%, rgba(26,58,92,0.78) 50%, rgba(26,58,92,0.92) 100%),
+        url('img-1.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Prairie texture overlay */
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        repeating-linear-gradient(
+          90deg,
+          transparent,
+          transparent 120px,
+          rgba(255,255,255,0.015) 120px,
+          rgba(255,255,255,0.015) 121px
+        );
+      pointer-events: none;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Sticky mobile CTA */
+    .sticky-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(26,58,92,0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 0.75rem 1rem;
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sticky-cta.show { transform: translateY(0); }
+
+    @media (min-width: 769px) {
+      .sticky-cta { display: none !important; }
+    }
+
+    /* Star rating */
+    .stars { color: #f59e0b; letter-spacing: 2px; }
+
+    /* Card hover */
+    .card-hover {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -12px rgba(0,0,0,0.15);
+    }
+
+    /* Button styles */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      background: var(--clr-accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(217,119,6,0.3);
+    }
+    .btn-primary:hover {
+      background: var(--clr-accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(217,119,6,0.4);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      background: transparent;
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      border: 2px solid rgba(255,255,255,0.4);
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.7);
+      transform: translateY(-1px);
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      background: var(--clr-primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(26,58,92,0.3);
+    }
+    .btn-dark:hover {
+      background: #142d4a;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(26,58,92,0.4);
+    }
+
+    /* Form */
+    .form-input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9375rem;
+      background: #fff;
+      color: var(--clr-text);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .form-input:focus {
+      border-color: var(--clr-accent);
+      box-shadow: 0 0 0 3px rgba(217,119,6,0.15);
+    }
+    .form-input::placeholder { color: var(--clr-text-muted); }
+
+    /* Divider */
+    .section-divider {
+      width: 64px;
+      height: 3px;
+      background: var(--clr-accent);
+      border-radius: 2px;
+      margin: 0 auto 2rem;
+    }
+
+    /* Monogram */
+    .monogram {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: var(--clr-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.125rem;
+      color: #fff;
+      letter-spacing: 0.05em;
+      flex-shrink: 0;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--clr-surface); }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    /* Focus visible */
+    :focus-visible {
+      outline: 2px solid var(--clr-accent);
+      outline-offset: 2px;
+    }
+
+    /* Print */
+    @media print {
+      .no-print { display: none !important; }
+      body { font-size: 12pt; }
+      a { text-decoration: underline; }
+    }
+  </style>
+</head>
+<body class="bg-white">
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100" role="banner">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-18" aria-label="Main navigation">
+      <a href="#hero" class="flex items-center gap-3 no-underline" aria-label="Lloydminster Roofing Ltd — Home">
+        <div class="monogram" aria-hidden="true">LR</div>
+        <div class="hidden sm:block">
+          <span class="block text-sm font-bold text-slate-900 leading-tight tracking-tight">Lloydminster Roofing</span>
+          <span class="block text-xs text-slate-500 font-medium">Ltd — Est. 2006</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="fs-small font-medium text-slate-600 hover:text-slate-900 transition-colors no-underline">Services</a>
+        <a href="#about" class="fs-small font-medium text-slate-600 hover:text-slate-900 transition-colors no-underline">About</a>
+        <a href="#areas" class="fs-small font-medium text-slate-600 hover:text-slate-900 transition-colors no-underline">Service Areas</a>
+        <a href="#reviews" class="fs-small font-medium text-slate-600 hover:text-slate-900 transition-colors no-underline">Reviews</a>
+        <a href="#contact" class="fs-small font-medium text-slate-600 hover:text-slate-900 transition-colors no-underline">Contact</a>
+      </div>
+      <a href="tel:8258055595" class="btn-primary text-sm py-2 px-4 no-underline" aria-label="Call 825-805-5595">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span class="hidden lg:inline">825-805-5595</span>
+        <span class="lg:hidden">Call</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero-bg relative min-h-screen flex items-center pt-16 md:pt-0 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-slate-900/20 pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 mb-6 border border-white/10">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="fs-small text-white/90 font-medium">Serving Alberta &amp; Saskatchewan Since 2006</span>
+        </div>
+        <h1 class="fs-hero text-white mb-6">20-Year Family Roofing — Lloydminster &amp; Border Region</h1>
+        <p class="fs-sub text-white/80 mb-8 max-w-xl">Trusted residential, commercial, and agricultural roofing across the AB/SK border. Three generations of honest craftsmanship.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="#contact" class="btn-primary no-underline">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            Get Free Quote
+          </a>
+          <a href="tel:8258055595" class="btn-outline no-underline">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            825-805-5595
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Decorative prairie silhouette -->
+    <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="relative -mt-12 z-20 pb-16" aria-label="Trust indicators">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-100 p-6 md:p-8 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 reveal">
+        <div class="text-center">
+          <div class="flex justify-center mb-2">
+            <svg class="w-8 h-8 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="text-2xl md:text-3xl font-extrabold text-slate-900">20+</div>
+          <div class="fs-small text-slate-500 font-medium">Years in Business</div>
+        </div>
+        <div class="text-center">
+          <div class="flex justify-center mb-2">
+            <svg class="w-8 h-8 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+          </div>
+          <div class="text-2xl md:text-3xl font-extrabold text-slate-900">3,000+</div>
+          <div class="fs-small text-slate-500 font-medium">Roofs Completed</div>
+        </div>
+        <div class="text-center">
+          <div class="flex justify-center mb-2">
+            <svg class="w-8 h-8 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="text-2xl md:text-3xl font-extrabold text-slate-900">4.7</div>
+          <div class="fs-small text-slate-500 font-medium">Star Rating (35+)</div>
+        </div>
+        <div class="text-center">
+          <div class="flex justify-center mb-2">
+            <svg class="w-8 h-8 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div class="text-2xl md:text-3xl font-extrabold text-slate-900">100%</div>
+          <div class="fs-small text-slate-500 font-medium">Licensed &amp; Insured</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="py-20 md:py-28 bg-slate-50" aria-labelledby="services-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="section-divider"></div>
+        <h2 id="services-heading" class="fs-section text-slate-900 mb-4">Our Roofing Services</h2>
+        <p class="fs-body text-slate-600 max-w-2xl mx-auto">Complete roofing solutions for homes, businesses, and farmsteads across the Lloydminster border region.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+
+        <!-- Residential -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-1">
+          <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Residential Roofing</h3>
+          <p class="fs-body text-slate-600 mb-5">New installations, replacements, and repairs for homes of all sizes. We work with asphalt shingles, metal roofing, and cedar shakes.</p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Storm damage repair
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Eavestrough installation
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Attic ventilation
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Free inspections
+            </li>
+          </ul>
+        </div>
+
+        <!-- Commercial -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-2">
+          <div class="w-14 h-14 rounded-xl bg-indigo-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Commercial Roofing</h3>
+          <p class="fs-body text-slate-600 mb-5">Large-scale roofing for warehouses, retail, offices, and industrial buildings. Flat roof systems, TPO, EPDM, and metal panels.</p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Flat roof systems
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Preventive maintenance
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Warrantied installations
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Insurance claim support
+            </li>
+          </ul>
+        </div>
+
+        <!-- Agricultural -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-3">
+          <div class="w-14 h-14 rounded-xl bg-emerald-50 flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Agricultural Roofing</h3>
+          <p class="fs-body text-slate-600 mb-5">Built for Alberta and Saskatchewan's toughest conditions. Barns, shops, grain bins, and farmstead structures.</p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Metal panel systems
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Shop &amp; barn roofing
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Wind &amp; hail resistant
+            </li>
+            <li class="flex items-start gap-2 fs-small text-slate-600">
+              <svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Rural property expertise
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="py-20 md:py-28" aria-labelledby="about-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <div class="section-divider" style="margin-left:0"></div>
+          <h2 id="about-heading" class="fs-section text-slate-900 mb-6">A Family Business Built on Trust</h2>
+          <p class="fs-body text-slate-600 mb-5">For over 20 years, Lloydminster Roofing Ltd has been the border region's most trusted name in roofing. What started as a family commitment to honest work has grown into a team of 20+ skilled professionals serving thousands of satisfied customers.</p>
+          <p class="fs-body text-slate-600 mb-8">We understand the unique challenges of roofing in the prairie climate — from harsh winter storms to summer heat. Our solutions are built to last, backed by manufacturer warranties and our own workmanship guarantee.</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="text-xl font-extrabold text-slate-900">Family</div>
+              <div class="fs-small text-slate-500">Owned &amp; Operated</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="text-xl font-extrabold text-slate-900">20+</div>
+              <div class="fs-small text-slate-500">Years Experience</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="text-xl font-extrabold text-slate-900">20+</div>
+              <div class="fs-small text-slate-500">Team Members</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="text-xl font-extrabold text-slate-900">AB/SK</div>
+              <div class="fs-small text-slate-500">Licensed in Both</div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="bg-gradient-to-br from-slate-100 to-slate-50 rounded-2xl p-8 md:p-12 border border-slate-200">
+            <div class="w-full aspect-[4/3] bg-gradient-to-br from-slate-200 to-slate-300 rounded-xl flex items-center justify-center">
+              <div class="text-center">
+                <div class="monogram mx-auto mb-4" style="width:80px;height:80px;font-size:1.75rem;">LR</div>
+                <div class="text-sm font-bold text-slate-600">Family Since 2006</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE AREAS ===== -->
+  <section id="areas" class="py-20 md:py-28 bg-slate-900 text-white" aria-labelledby="areas-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="section-divider"></div>
+        <h2 id="areas-heading" class="fs-section text-white mb-4">Service Areas</h2>
+        <p class="fs-body text-slate-300 max-w-2xl mx-auto">Proudly serving communities across the Alberta-Saskatchewan border region.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 reveal">
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 text-center border border-white/5 hover:bg-white/15 transition-colors">
+          <svg class="w-6 h-6 text-amber-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+          <div class="font-bold text-white mb-0.5">Lloydminster</div>
+          <div class="fs-small text-slate-400">AB &amp; SK</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 text-center border border-white/5 hover:bg-white/15 transition-colors">
+          <svg class="w-6 h-6 text-amber-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+          <div class="font-bold text-white mb-0.5">Vermilion</div>
+          <div class="fs-small text-slate-400">Alberta</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 text-center border border-white/5 hover:bg-white/15 transition-colors">
+          <svg class="w-6 h-6 text-amber-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+          <div class="font-bold text-white mb-0.5">Wainwright</div>
+          <div class="fs-small text-slate-400">Alberta</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 text-center border border-white/5 hover:bg-white/15 transition-colors">
+          <svg class="w-6 h-6 text-amber-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+          <div class="font-bold text-white mb-0.5">Elk Point</div>
+          <div class="fs-small text-slate-400">Alberta</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 text-center border border-white/5 hover:bg-white/15 transition-colors">
+          <svg class="w-6 h-6 text-amber-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+          <div class="font-bold text-white mb-0.5">Kitscoty</div>
+          <div class="fs-small text-slate-400">Alberta</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section id="reviews" class="py-20 md:py-28" aria-labelledby="reviews-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="section-divider"></div>
+        <h2 id="reviews-heading" class="fs-section text-slate-900 mb-4">What Our Customers Say</h2>
+        <p class="fs-body text-slate-600 max-w-2xl mx-auto">Rated 4.7 stars with 35+ reviews. Real feedback from real homeowners and businesses.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-1">
+          <div class="flex items-center gap-1 mb-4 stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="fs-body text-slate-700 mb-6 italic">"Excellent work on our roof replacement. The crew was professional, clean, and finished ahead of schedule. The new roof looks fantastic. Highly recommend Lloydminster Roofing to anyone."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center text-sm font-bold text-slate-600">MR</div>
+            <div>
+              <div class="text-sm font-semibold text-slate-900">Michael R.</div>
+              <div class="fs-small text-slate-500">Homeowner — Lloydminster</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-2">
+          <div class="flex items-center gap-1 mb-4 stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="fs-body text-slate-700 mb-6 italic">"They handled our commercial warehouse roof with zero disruption to our operations. Fair pricing and excellent warranty. We've used them for three buildings now."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center text-sm font-bold text-slate-600">SL</div>
+            <div>
+              <div class="text-sm font-semibold text-slate-900">Sarah L.</div>
+              <div class="fs-small text-slate-500">Business Owner — Vermilion</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 card-hover reveal reveal-delay-3">
+          <div class="flex items-center gap-1 mb-4 stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="fs-body text-slate-700 mb-6 italic">"Great experience with our barn roof. They understood farm operations and worked around our schedule. The metal roofing they installed has held up perfectly through two harsh winters."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center text-sm font-bold text-slate-600">DK</div>
+            <div>
+              <div class="text-sm font-semibold text-slate-900">Doug K.</div>
+              <div class="fs-small text-slate-500">Farmer — Wainwright</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE FORM ===== -->
+  <section id="contact" class="py-20 md:py-28 bg-slate-50" aria-labelledby="contact-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+        <div class="reveal">
+          <div class="section-divider" style="margin-left:0"></div>
+          <h2 id="contact-heading" class="fs-section text-slate-900 mb-6">Get Your Free Quote</h2>
+          <p class="fs-body text-slate-600 mb-8">Tell us about your roofing project and we'll get back to you within one business day with a free, no-obligation estimate.</p>
+
+          <form id="quoteForm" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="firstName" class="block text-sm font-semibold text-slate-700 mb-1.5">First Name</label>
+                <input type="text" id="firstName" name="firstName" required class="form-input" placeholder="John">
+              </div>
+              <div>
+                <label for="lastName" class="block text-sm font-semibold text-slate-700 mb-1.5">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required class="form-input" placeholder="Smith">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="email" class="block text-sm font-semibold text-slate-700 mb-1.5">Email</label>
+                <input type="email" id="email" name="email" required class="form-input" placeholder="john@example.com">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1.5">Phone</label>
+                <input type="tel" id="phone" name="phone" required class="form-input" placeholder="825-805-5595">
+              </div>
+            </div>
+            <div>
+              <label for="service" class="block text-sm font-semibold text-slate-700 mb-1.5">Service Type</label>
+              <select id="service" name="service" required class="form-input appearance-none bg-[url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20fill%3D%22%2364748b%22%20d%3D%22M5.293%207.293a1%201%200%20011.414%200L10%2010.586l3.293-3.293a1%201%200%20111.414%201.414l-4%204a1%201%200%2001-1.414%200l-4-4a1%201%200%20010-1.414z%22%2F%3E%3C%2Fsvg%3E')] bg-no-repeat bg-[right_0.75rem_center] pr-10">
+                <option value="">Select a service</option>
+                <option value="residential">Residential Roofing</option>
+                <option value="commercial">Commercial Roofing</option>
+                <option value="agricultural">Agricultural Roofing</option>
+                <option value="repair">Roof Repair</option>
+                <option value="inspection">Roof Inspection</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-semibold text-slate-700 mb-1.5">Project Details</label>
+              <textarea id="message" name="message" rows="4" class="form-input resize-none" placeholder="Tell us about your project — roof type, approximate size, any concerns..."></textarea>
+            </div>
+            <button type="submit" class="btn-dark w-full text-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              Request Free Quote
+            </button>
+            <p class="fs-small text-slate-500 text-center">We respond within 1 business day. No spam, ever.</p>
+          </form>
+
+          <div id="formSuccess" class="hidden text-center py-12">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Quote Request Received!</h3>
+            <p class="fs-body text-slate-600">We'll contact you within 1 business day. For urgent needs, call <a href="tel:8258055595" class="text-amber-600 font-semibold underline">825-805-5595</a>.</p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 h-full">
+            <h3 class="text-lg font-bold text-slate-900 mb-6">Contact Information</h3>
+            <div class="space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 mb-0.5">Phone</div>
+                  <a href="tel:8258055595" class="fs-body text-slate-600 hover:text-amber-600 transition-colors no-underline font-medium">825-805-5595</a>
+                  <div class="fs-small text-slate-500">Toll-Free: 1-888-303-7689</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 mb-0.5">Address</div>
+                  <div class="fs-body text-slate-600">1501 50 Ave<br>Lloydminster, SK S9V 2H3</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 mb-0.5">Business Hours</div>
+                  <div class="fs-body text-slate-600">Mon – Fri: 7:00 AM – 6:00 PM<br>Sat: 8:00 AM – 4:00 PM<br>Sun: Closed</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100">
+              <h4 class="text-sm font-semibold text-slate-900 mb-3">Licensed &amp; Insured</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 rounded-full px-3 py-1 fs-small font-medium">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Licensed in Alberta
+                </span>
+                <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 rounded-full px-3 py-1 fs-small font-medium">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Licensed in Saskatchewan
+                </span>
+                <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 rounded-full px-3 py-1 fs-small font-medium">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Fully Insured
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-slate-900 text-slate-400 pt-16 pb-8" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 md:gap-8 mb-12">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="monogram">LR</div>
+            <div>
+              <span class="block text-sm font-bold text-white leading-tight">Lloydminster Roofing Ltd</span>
+              <span class="block text-xs text-slate-500">Est. 2006</span>
+            </div>
+          </div>
+          <p class="fs-body text-slate-400 max-w-md mb-5">20 years of honest, family-driven roofing across the Alberta-Saskatchewan border. Your roof is our reputation.</p>
+          <div class="flex items-center gap-1 stars fs-small" aria-label="4.7 stars">★★★★★ <span class="text-slate-400 ml-1">4.7 (35+ reviews)</span></div>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Services</h4>
+          <ul class="space-y-2">
+            <li><a href="#services" class="fs-small text-slate-400 hover:text-white transition-colors no-underline">Residential Roofing</a></li>
+            <li><a href="#services" class="fs-small text-slate-400 hover:text-white transition-colors no-underline">Commercial Roofing</a></li>
+            <li><a href="#services" class="fs-small text-slate-400 hover:text-white transition-colors no-underline">Agricultural Roofing</a></li>
+            <li><a href="#services" class="fs-small text-slate-400 hover:text-white transition-colors no-underline">Roof Repairs</a></li>
+            <li><a href="#contact" class="fs-small text-slate-400 hover:text-white transition-colors no-underline">Free Inspections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-2">
+            <li class="fs-small text-slate-400">1501 50 Ave</li>
+            <li class="fs-small text-slate-400">Lloydminster, SK S9V 2H3</li>
+            <li class="mt-3"><a href="tel:8258055595" class="fs-small text-amber-400 hover:text-amber-300 transition-colors no-underline font-medium">825-805-5595</a></li>
+            <li><a href="tel:18883037689" class="fs-small text-amber-400 hover:text-amber-300 transition-colors no-underline font-medium">1-888-303-7689</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="fs-small text-slate-500">&copy; 2006–<span id="year"></span> Lloydminster Roofing Ltd. All rights reserved.</p>
+        <div class="flex items-center gap-1 fs-small text-slate-500">
+          <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Licensed &amp; Insured — Alberta &amp; Saskatchewan
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== STICKY MOBILE CTA ===== -->
+  <div class="sticky-cta no-print" id="stickyCta" aria-label="Quick call button">
+    <div class="max-w-lg mx-auto flex items-center justify-between gap-3">
+      <div class="flex-1 min-w-0">
+        <div class="text-sm font-bold text-white truncate">Need a Roofer?</div>
+        <div class="fs-small text-slate-300">Free quotes &amp; inspections</div>
+      </div>
+      <a href="tel:8258055595" class="flex-shrink-0 inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-5 rounded-lg transition-colors no-underline shadow-lg shadow-amber-500/30">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Sticky CTA
+    const stickyCta = document.getElementById('stickyCta');
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y > 400 && y > lastScroll) {
+        stickyCta.classList.add('show');
+      } else if (y < 200) {
+        stickyCta.classList.remove('show');
+      }
+      lastScroll = y;
+    }, { passive: true });
+
+    // Form handling
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Sending...';
+
+      setTimeout(() => {
+        this.classList.add('hidden');
+        document.getElementById('formSuccess').classList.remove('hidden');
+      }, 1200);
+    });
+
+    // Smooth scroll offset for fixed header
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = 80;
+          const pos = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: pos, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

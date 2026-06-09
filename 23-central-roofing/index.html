@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Central Roofing (Calgary) Ltd | Flat Roofing Specialists — Commercial & Industrial</title>
+<meta name="description" content="Central Roofing (Calgary) Ltd — Calgary's flat roofing specialists with 30+ years of experience. Commercial & industrial flat roofing, built-up roofing, single-ply systems. Serving Calgary, Airdrie, Okotoks, Chestermere & Strathmore.">
+<meta name="keywords" content="flat roofing Calgary, commercial roofing, industrial roofing, built-up roofing, single-ply roofing, Central Roofing Calgary">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://centralroofingcalgary.com">
+<meta property="og:title" content="Central Roofing (Calgary) Ltd | Flat Roofing Specialists">
+<meta property="og:description" content="Calgary's trusted flat roofing specialists. 30+ years experience, 6,000+ commercial roofs completed.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
+      },
+      colors: {
+        brand: {
+          50: '#f0f4f8',
+          100: '#d9e2ec',
+          200: '#bcccdc',
+          300: '#9fb3c8',
+          400: '#829ab1',
+          500: '#627d98',
+          600: '#486581',
+          700: '#334e68',
+          800: '#243b53',
+          900: '#102a43',
+          950: '#0a1929',
+        },
+        accent: {
+          DEFAULT: '#d4a843',
+          light: '#e2c06e',
+          dark: '#b8912e',
+        },
+      },
+    },
+  },
+}
+</script>
+<style>
+  :root {
+    --clamp-hero: clamp(2.25rem, 1.5rem + 3vw, 4.5rem);
+    --clamp-sub: clamp(1rem, 0.75rem + 1.25vw, 1.5rem);
+    --clamp-h2: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+    --clamp-h3: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+    --clamp-body: clamp(0.95rem, 0.85rem + 0.4vw, 1.125rem);
+  }
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #102a43; overflow-x: hidden; }
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .hero-title { font-size: var(--clamp-hero); line-height: 1.08; letter-spacing: -0.02em; }
+  .hero-sub { font-size: var(--clamp-sub); }
+  .section-title { font-size: var(--clamp-h2); line-height: 1.15; letter-spacing: -0.01em; }
+  .card-title { font-size: var(--clamp-h3); }
+  .body-text { font-size: var(--clamp-body); line-height: 1.7; }
+
+  .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  .hero-bg {
+    background:
+        linear-gradient(135deg, rgba(10,25,41,0.88) 0%, rgba(26,58,92,0.82) 40%, rgba(36,59,83,0.85) 70%, rgba(16,42,67,0.9) 100%),
+        url('img-1.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+  }
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 120px;
+    background: linear-gradient(to top, #ffffff, transparent);
+  }
+
+  .monogram {
+    width: 56px;
+    height: 56px;
+    background: #d4a843;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #102a43;
+    letter-spacing: 0.05em;
+    box-shadow: 0 4px 14px rgba(212, 168, 67, 0.3);
+    flex-shrink: 0;
+  }
+
+  .stat-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: clamp(1.25rem, 1rem + 1vw, 2rem);
+  }
+
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: clamp(1.5rem, 1.25rem + 1vw, 2.25rem);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(16, 42, 67, 0.1);
+  }
+
+  .review-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  }
+
+  .area-pill {
+    background: #f0f4f8;
+    border: 1px solid #d9e2ec;
+    border-radius: 9999px;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #243b53;
+    transition: background 0.2s ease;
+  }
+  .area-pill:hover { background: #d9e2ec; }
+
+  .cta-btn {
+    background: #d4a843;
+    color: #102a43;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    font-size: 1.05rem;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 14px rgba(212, 168, 67, 0.3);
+  }
+  .cta-btn:hover { background: #e2c06e; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(212, 168, 67, 0.35); }
+
+  .cta-btn-outline {
+    border: 2px solid rgba(255,255,255,0.3);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 0.875rem 1.75rem;
+    font-size: 1.05rem;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .cta-btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.5); }
+
+  .sticky-call {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 60px;
+    height: 60px;
+    background: #d4a843;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(212, 168, 67, 0.4);
+    z-index: 50;
+    transition: transform 0.2s ease;
+    animation: pulse-ring 2s ease-out infinite;
+  }
+  .sticky-call:hover { transform: scale(1.1); }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(212, 168, 67, 0.5); }
+    70% { box-shadow: 0 0 0 14px rgba(212, 168, 67, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 168, 67, 0); }
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 1.5px solid #d9e2ec;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #102a43;
+    background: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    outline: none;
+  }
+  .form-input:focus { border-color: #d4a843; box-shadow: 0 0 0 3px rgba(212, 168, 67, 0.15); }
+  .form-input::placeholder { color: #829ab1; }
+
+  .check-icon {
+    width: 22px;
+    height: 22px;
+    background: #d4a843;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .roofing-icon {
+    width: 48px;
+    height: 48px;
+    background: #f0f4f8;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .star { color: #d4a843; }
+
+  @media (max-width: 640px) {
+    .hero-buttons { flex-direction: column; width: 100%; }
+    .hero-buttons .cta-btn, .hero-buttons .cta-btn-outline { width: 100%; justify-content: center; }
+  }
+
+  html { scroll-behavior: smooth; }
+  .nav-scrolled { background: rgba(10, 25, 41, 0.97); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.15); }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20">
+      <a href="#hero" class="flex items-center gap-3">
+        <div class="monogram">CR</div>
+        <div class="hidden sm:block">
+          <div class="font-display font-bold text-white text-lg leading-tight">Central Roofing</div>
+          <div class="text-brand-300 text-xs tracking-wide">Calgary Ltd</div>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-brand-200 hover:text-white transition text-sm font-medium">Services</a>
+        <a href="#about" class="text-brand-200 hover:text-white transition text-sm font-medium">About</a>
+        <a href="#reviews" class="text-brand-200 hover:text-white transition text-sm font-medium">Reviews</a>
+        <a href="#areas" class="text-brand-200 hover:text-white transition text-sm font-medium">Service Areas</a>
+        <a href="#contact" class="cta-btn text-sm py-2.5 px-5">Get Free Quote</a>
+      </div>
+      <a href="tel:5872874051" class="md:hidden flex items-center gap-2 text-white font-semibold text-sm">
+        <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        587-287-4051
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="hero" class="hero-bg min-h-screen flex items-center relative pt-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-16 sm:py-20">
+    <div class="max-w-3xl">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2 mb-6 sm:mb-8">
+        <div class="w-2 h-2 bg-accent rounded-full"></div>
+        <span class="text-brand-200 text-sm font-medium">Trusted Since 1993 — Licensed & Insured</span>
+      </div>
+      <h1 class="font-display font-bold text-white hero-title mb-6">
+        Calgary's Flat Roofing Specialists — Commercial & Industrial
+      </h1>
+      <p class="text-brand-200 hero-sub mb-10 max-w-2xl leading-relaxed">
+        For over three decades, Central Roofing has been Calgary's most trusted name in commercial flat roofing. From built-up systems to single-ply membranes, we protect your most valuable investment.
+      </p>
+      <div class="hero-buttons flex flex-wrap gap-4 mb-14">
+        <a href="tel:5872874051" class="cta-btn">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          587-287-4051
+        </a>
+        <a href="#contact" class="cta-btn-outline">
+          Request Free Estimate
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
+        <div class="stat-card">
+          <div class="font-display font-bold text-white text-2xl sm:text-3xl">30+</div>
+          <div class="text-brand-300 text-sm mt-1">Years in Calgary</div>
+        </div>
+        <div class="stat-card">
+          <div class="font-display font-bold text-white text-2xl sm:text-3xl">6,000+</div>
+          <div class="text-brand-300 text-sm mt-1">Commercial Roofs</div>
+        </div>
+        <div class="stat-card">
+          <div class="flex items-center gap-1 mb-1">
+            <span class="text-accent text-xl font-bold">4.8</span>
+            <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <div class="text-brand-300 text-sm">45+ Reviews</div>
+        </div>
+        <div class="stat-card">
+          <div class="font-display font-bold text-white text-2xl sm:text-3xl">24/7</div>
+          <div class="text-brand-300 text-sm mt-1">Emergency Service</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <div class="inline-flex items-center gap-2 bg-brand-50 rounded-full px-4 py-2 mb-4">
+        <div class="w-2 h-2 bg-accent rounded-full"></div>
+        <span class="text-brand-600 text-sm font-semibold tracking-wide uppercase">Our Services</span>
+      </div>
+      <h2 class="font-display font-bold text-brand-900 section-title mb-4">
+        Complete Flat Roofing Solutions
+      </h2>
+      <p class="body-text text-brand-500 max-w-2xl mx-auto">
+        From new construction to emergency repairs, we deliver engineered roofing systems built to withstand Calgary's demanding climate.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <!-- Service 1 -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Flat Roofing Systems</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Complete flat roof installations using proven materials and methods. We engineer every system for long-term performance in Alberta's extreme weather conditions.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            New construction flat roofs
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Re-roofing & tear-off
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Preventive maintenance plans
+          </li>
+        </ul>
+      </div>
+      <!-- Service 2 -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Commercial Roofing</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Large-scale commercial roofing solutions for warehouses, retail centres, office buildings, and industrial facilities throughout Southern Alberta.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Warehouses & distribution
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Retail & office buildings
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Industrial facilities
+          </li>
+        </ul>
+      </div>
+      <!-- Service 3 -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Built-Up Roofing (BUR)</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Time-tested multi-layer roofing systems using asphalt and reinforcing fabrics. The gold standard for low-slope commercial applications.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Multi-ply systems
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Gravel & cap-sheet finishes
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            High-traffic durability
+          </li>
+        </ul>
+      </div>
+      <!-- Service 4 -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Single-Ply Membranes</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Modern TPO and EPDM membrane systems offering superior energy efficiency, flexibility, and long-term weather protection.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            TPO & EPDM systems
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Cool roof options
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Energy-efficient membranes
+          </li>
+        </ul>
+      </div>
+      <!-- Service 5 -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Roof Repairs & Maintenance</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Fast response for leak detection, emergency repairs, and ongoing maintenance programs to extend your roof's lifespan.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Emergency leak repair
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Waterproofing & sealing
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Annual inspection programs
+          </li>
+        </ul>
+      </div>
+      <!-- Service 6 -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="roofing-icon mb-5">
+          <svg class="w-7 h-7 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-brand-900 card-title mb-3">Roof Consulting & Inspections</h3>
+        <p class="body-text text-brand-500 mb-4">
+          Independent roof assessments, condition reports, and consulting services to help you make informed decisions about your roofing investment.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Detailed condition reports
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Lifecycle cost analysis
+          </li>
+          <li class="flex items-center gap-2 text-sm text-brand-600">
+            <div class="check-icon"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            Warranty documentation
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / TRUST SECTION -->
+<section id="about" class="py-20 sm:py-28 bg-brand-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div class="reveal">
+        <div class="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 mb-6 shadow-sm">
+          <div class="w-2 h-2 bg-accent rounded-full"></div>
+          <span class="text-brand-600 text-sm font-semibold tracking-wide uppercase">Why Choose Us</span>
+        </div>
+        <h2 class="font-display font-bold text-brand-900 section-title mb-6">
+          Three Decades of Proven Excellence
+        </h2>
+        <p class="body-text text-brand-500 mb-8">
+          Since 1993, Central Roofing (Calgary) Ltd has been the trusted flat roofing partner for businesses across Southern Alberta. Our reputation is built on quality craftsmanship, honest pricing, and lasting relationships.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-6 mb-8">
+          <div class="flex items-start gap-3">
+            <div class="check-icon mt-0.5"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Licensed & Insured</div>
+              <div class="text-brand-500 text-sm">Full WCB coverage & liability insurance</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="check-icon mt-0.5"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Manufacturer Certified</div>
+              <div class="text-brand-500 text-sm">Authorized installer for top membrane brands</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="check-icon mt-0.5"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Local Family Business</div>
+              <div class="text-brand-500 text-sm">Calgary-owned and operated since 1993</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="check-icon mt-0.5"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+            <div>
+              <div class="font-semibold text-brand-900 text-sm">Warranty Backed</div>
+              <div class="text-brand-500 text-sm">Comprehensive workmanship & material warranties</div>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="cta-btn">
+          Discuss Your Project
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+      <div class="relative reveal reveal-delay-2">
+        <div class="bg-brand-800 rounded-2xl p-8 sm:p-10 text-white">
+          <div class="grid grid-cols-2 gap-6">
+            <div class="text-center">
+              <div class="font-display font-bold text-accent text-4xl sm:text-5xl mb-1">30+</div>
+              <div class="text-brand-300 text-sm">Years of Experience</div>
+            </div>
+            <div class="text-center">
+              <div class="font-display font-bold text-accent text-4xl sm:text-5xl mb-1">6K+</div>
+              <div class="text-brand-300 text-sm">Roofs Completed</div>
+            </div>
+            <div class="text-center">
+              <div class="font-display font-bold text-accent text-4xl sm:text-5xl mb-1">100%</div>
+              <div class="text-brand-300 text-sm">Licensed & Insured</div>
+            </div>
+            <div class="text-center">
+              <div class="font-display font-bold text-accent text-4xl sm:text-5xl mb-1">24/7</div>
+              <div class="text-brand-300 text-sm">Emergency Response</div>
+            </div>
+          </div>
+          <div class="mt-8 pt-8 border-t border-brand-700">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="monogram" style="width:44px;height:44px;font-size:1.1rem;">CR</div>
+              <div>
+                <div class="font-semibold">Central Roofing (Calgary) Ltd</div>
+                <div class="text-brand-300 text-sm">Serving Southern Alberta since 1993</div>
+              </div>
+            </div>
+            <p class="text-brand-200 text-sm leading-relaxed">
+              "We take pride in every roof we install. Our commitment to quality and customer satisfaction has made us one of Calgary's most respected flat roofing contractors."
+            </p>
+          </div>
+        </div>
+        <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-accent/10 rounded-full blur-3xl"></div>
+        <div class="absolute -top-4 -left-4 w-24 h-24 bg-accent/10 rounded-full blur-2xl"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <div class="inline-flex items-center gap-2 bg-brand-50 rounded-full px-4 py-2 mb-4">
+        <div class="w-2 h-2 bg-accent rounded-full"></div>
+        <span class="text-brand-600 text-sm font-semibold tracking-wide uppercase">Client Testimonials</span>
+      </div>
+      <h2 class="font-display font-bold text-brand-900 section-title mb-4">
+        Trusted by Businesses Across Calgary
+      </h2>
+      <div class="flex items-center justify-center gap-2 mb-4">
+        <div class="flex">
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <span class="font-bold text-brand-900 text-lg">4.8</span>
+        <span class="text-brand-500 text-sm">out of 5 — 45+ reviews</span>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <div class="review-card reveal reveal-delay-1">
+        <div class="flex items-center gap-1 mb-3">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="body-text text-brand-600 mb-4">
+          "Central Roofing replaced our entire warehouse flat roof in just 5 days. Professional crew, excellent communication, and the new membrane system has eliminated all our leak issues. Highly recommend for any commercial property."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-brand-200 rounded-full flex items-center justify-center font-semibold text-brand-700 text-sm">MJ</div>
+          <div>
+            <div class="font-semibold text-brand-900 text-sm">Mike J.</div>
+            <div class="text-brand-400 text-xs">Warehouse Manager, SE Calgary</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-2">
+        <div class="flex items-center gap-1 mb-3">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="body-text text-brand-600 mb-4">
+          "We've used Central Roofing for three separate properties now. Their maintenance program has saved us thousands by catching small issues before they became major problems. Always on time, always on budget."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-brand-200 rounded-full flex items-center justify-center font-semibold text-brand-700 text-sm">SL</div>
+          <div>
+            <div class="font-semibold text-brand-900 text-sm">Sarah L.</div>
+            <div class="text-brand-400 text-xs">Property Manager, Downtown Calgary</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-3">
+        <div class="flex items-center gap-1 mb-3">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="body-text text-brand-600 mb-4">
+          "Had an emergency leak during a rainstorm. Central Roofing had a crew on-site within 2 hours. Temporary fix same day, permanent repair scheduled for the next week. That kind of response time is rare."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-brand-200 rounded-full flex items-center justify-center font-semibold text-brand-700 text-sm">DK</div>
+          <div>
+            <div class="font-semibold text-brand-900 text-sm">David K.</div>
+            <div class="text-brand-400 text-xs">Restaurant Owner, Airdrie</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section id="areas" class="py-20 sm:py-28 bg-brand-900 text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-5">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/></pattern></defs><rect width="100%" height="100%" fill="url(#grid)"/></svg>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div class="reveal">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+          <div class="w-2 h-2 bg-accent rounded-full"></div>
+          <span class="text-brand-200 text-sm font-semibold tracking-wide uppercase">Service Areas</span>
+        </div>
+        <h2 class="font-display font-bold text-white section-title mb-6">
+          Serving Southern Alberta Communities
+        </h2>
+        <p class="text-brand-200 body-text mb-8">
+          From our home base in SE Calgary, we provide flat roofing services throughout the region. Whether you're in the city or surrounding communities, our team is ready to help.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-10">
+          <div class="area-pill bg-white/10 border-white/20 text-white font-semibold px-5 py-2.5">
+            <svg class="w-4 h-4 inline mr-1.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Calgary
+          </div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Airdrie</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Okotoks</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Chestermere</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Strathmore</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Cochrane</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">High River</div>
+          <div class="area-pill bg-white/10 border-white/20 text-white">Leduc</div>
+        </div>
+        <a href="tel:5872874051" class="cta-btn">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          Call for Your Area
+        </a>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 sm:p-10">
+          <div class="grid grid-cols-2 gap-6">
+            <div class="text-center">
+              <div class="w-14 h-14 bg-accent/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <div class="font-display font-bold text-white text-xl">150km</div>
+              <div class="text-brand-300 text-sm">Service Radius</div>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-accent/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div class="font-display font-bold text-white text-xl">Same Day</div>
+              <div class="text-brand-300 text-sm">Emergency Response</div>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-accent/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div class="font-display font-bold text-white text-xl">Full</div>
+              <div class="text-brand-300 text-sm">WCB Coverage</div>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-accent/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+              </div>
+              <div class="font-display font-bold text-white text-xl">Free</div>
+              <div class="text-brand-300 text-sm">Estimates</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / QUOTE FORM -->
+<section id="contact" class="py-20 sm:py-28 bg-brand-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+      <div class="reveal">
+        <div class="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 mb-6 shadow-sm">
+          <div class="w-2 h-2 bg-accent rounded-full"></div>
+          <span class="text-brand-600 text-sm font-semibold tracking-wide uppercase">Get in Touch</span>
+        </div>
+        <h2 class="font-display font-bold text-brand-900 section-title mb-6">
+          Request a Free Roofing Estimate
+        </h2>
+        <p class="body-text text-brand-500 mb-8">
+          Whether you need a new roof, repairs, or a maintenance plan, our team is ready to provide a detailed estimate. No pressure, no obligation — just honest advice from flat roofing experts.
+        </p>
+        <div class="space-y-5 mb-10">
+          <a href="tel:5872874051" class="flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center group-hover:bg-accent/20 transition">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-brand-900">587-287-4051</div>
+              <div class="text-brand-500 text-sm">Call us — available 24/7 for emergencies</div>
+            </div>
+          </a>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-brand-900">4007 Ogden Rd SE</div>
+              <div class="text-brand-500 text-sm">Calgary, AB T2G 4N6</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold text-brand-900">Mon – Fri: 7am – 6pm</div>
+              <div class="text-brand-500 text-sm">Emergency service available 24/7</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="bg-white rounded-2xl shadow-lg shadow-brand-900/5 p-6 sm:p-8 border border-brand-100">
+          <h3 class="font-display font-bold text-brand-900 text-xl mb-6">Get Your Free Quote</h3>
+          <form id="quote-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <input type="text" name="name" placeholder="Full Name" required class="form-input">
+              <input type="email" name="email" placeholder="Email Address" required class="form-input">
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <input type="tel" name="phone" placeholder="Phone Number" required class="form-input">
+              <select name="service" class="form-input">
+                <option value="">Select Service</option>
+                <option value="flat-roofing">Flat Roofing System</option>
+                <option value="commercial">Commercial Roofing</option>
+                <option value="bur">Built-Up Roofing</option>
+                <option value="single-ply">Single-Ply Membrane</option>
+                <option value="repair">Roof Repair</option>
+                <option value="maintenance">Maintenance Program</option>
+                <option value="inspection">Roof Inspection</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <input type="text" name="property" placeholder="Property Address" class="form-input">
+            <textarea name="message" rows="4" placeholder="Tell us about your project..." class="form-input"></textarea>
+            <button type="submit" class="cta-btn w-full justify-center text-base py-3.5">
+              Submit Request
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+            <p class="text-brand-400 text-xs text-center">We respond within 2 business hours. No spam, ever.</p>
+          </form>
+          <div id="form-success" class="hidden text-center py-10">
+            <div class="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <h4 class="font-display font-bold text-brand-900 text-xl mb-2">Request Received</h4>
+            <p class="text-brand-500 text-sm">We'll be in touch within 2 business hours to discuss your project.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-brand-950 text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div class="sm:col-span-2 lg:col-span-1">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="monogram">CR</div>
+          <div>
+            <div class="font-display font-bold text-white text-lg leading-tight">Central Roofing</div>
+            <div class="text-brand-400 text-xs tracking-wide">Calgary Ltd</div>
+          </div>
+        </div>
+        <p class="text-brand-400 text-sm leading-relaxed">
+          Calgary's trusted flat roofing specialists since 1993. Licensed, insured, and committed to quality craftsmanship.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-4 text-sm">Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#services" class="text-brand-400 hover:text-accent transition text-sm">Flat Roofing</a></li>
+          <li><a href="#services" class="text-brand-400 hover:text-accent transition text-sm">Commercial Roofing</a></li>
+          <li><a href="#services" class="text-brand-400 hover:text-accent transition text-sm">Built-Up Roofing</a></li>
+          <li><a href="#services" class="text-brand-400 hover:text-accent transition text-sm">Single-Ply Membranes</a></li>
+          <li><a href="#services" class="text-brand-400 hover:text-accent transition text-sm">Repairs & Maintenance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-4 text-sm">Company</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#about" class="text-brand-400 hover:text-accent transition text-sm">About Us</a></li>
+          <li><a href="#reviews" class="text-brand-400 hover:text-accent transition text-sm">Reviews</a></li>
+          <li><a href="#areas" class="text-brand-400 hover:text-accent transition text-sm">Service Areas</a></li>
+          <li><a href="#contact" class="text-brand-400 hover:text-accent transition text-sm">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-4 text-sm">Contact</h4>
+        <ul class="space-y-2.5">
+          <li><a href="tel:5872874051" class="text-brand-400 hover:text-accent transition text-sm">587-287-4051</a></li>
+          <li><span class="text-brand-400 text-sm">4007 Ogden Rd SE</span></li>
+          <li><span class="text-brand-400 text-sm">Calgary, AB T2G 4N6</span></li>
+          <li><span class="text-brand-400 text-sm">Mon – Fri: 7am – 6pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-brand-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-brand-500 text-sm">&copy; 2024 Central Roofing (Calgary) Ltd. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5 text-brand-500 text-xs">
+          <svg class="w-4 h-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Licensed & Insured
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-brand-500 text-xs">
+          <svg class="w-4 h-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          WCB Covered
+        </span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY CALL BUTTON (MOBILE) -->
+<a href="tel:5872874051" class="sticky-call" aria-label="Call Central Roofing" id="sticky-call">
+  <svg class="w-7 h-7 text-brand-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+</a>
+
+<script>
+// Navbar scroll effect
+const navbar = document.getElementById('navbar');
+const stickyCall = document.getElementById('sticky-call');
+let lastScroll = 0;
+
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  if (scrollY > 50) {
+    navbar.classList.add('nav-scrolled');
+  } else {
+    navbar.classList.remove('nav-scrolled');
+  }
+  // Hide sticky call when near top
+  if (scrollY < 400) {
+    stickyCall.style.opacity = '0';
+    stickyCall.style.pointerEvents = 'none';
+  } else {
+    stickyCall.style.opacity = '1';
+    stickyCall.style.pointerEvents = 'auto';
+  }
+  lastScroll = scrollY;
+});
+
+// Scroll reveal
+const revealElements = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+revealElements.forEach(el => observer.observe(el));
+
+// Form handling
+document.getElementById('quote-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const form = this;
+  const btn = form.querySelector('button[type="submit"]');
+  const originalText = btn.innerHTML;
+  
+  btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Submitting...';
+  btn.disabled = true;
+  
+  setTimeout(() => {
+    form.style.display = 'none';
+    document.getElementById('form-success').classList.remove('hidden');
+  }, 1500);
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>

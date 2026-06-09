@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Great Lakes Roofers — Roofing in Regina, SK | Trusted Since 2018</title>
+<meta name="description" content="Great Lakes Roofers provides professional roofing services in Regina, Southern Saskatchewan and surrounding areas. Licensed, insured, and trusted for over 7 years. Call (863) 415-1402.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   Great Lakes Roofers — The Standard v1
+   ═══════════════════════════════════════════ */
+:root {
+  --primary: #0A192F;
+  --primary-dark: #060F1A;
+  --accent: #64FFDA;
+  --hero-overlay-rgb: 10,25,47;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --white: #fff;
+  --off-white: #f8f8f6;
+  --gray-100: #f3f3f1;
+  --gray-200: #e5e5e3;
+  --gray-300: #d4d4d2;
+  --gray-500: #737373;
+  --gray-700: #404040;
+  --gray-900: #171717;
+  --section-space: clamp(60px, 10vw, 120px);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--gray-900);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ── NAV ──────────────────────────────── */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.nav-brand svg { flex-shrink: 0; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+.nav-phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-phone svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+/* ── HERO ──────────────────────────────── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('img-1.jpg') center/cover no-repeat;
+  background-color: var(--primary-dark);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10,25,47, 0.92) 0%,
+    rgba(10,25,47, 0.7) 50%,
+    rgba(0,0,0,0.5) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 120px 24px 80px;
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 100px;
+  padding: 6px 16px;
+  color: rgba(255,255,255,0.9);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-badge svg { width: 14px; height: 14px; stroke: var(--accent); fill: none; stroke-width: 2; }
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--white);
+  letter-spacing: -0.03em;
+  max-width: 800px;
+  margin-bottom: 24px;
+}
+
+.hero h1 span { color: var(--accent); }
+
+.hero-sub {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: rgba(255,255,255,0.75);
+  max-width: 520px;
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 14px 28px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--primary-dark);
+}
+
+.btn-primary:hover { background: color-mix(in srgb, var(--accent) 85%, white); }
+
+.btn-outline {
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+  border: 2px solid rgba(255,255,255,0.3);
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.5);
+}
+
+.btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+/* ── STATS BAR ────────────────────────── */
+.stats-bar {
+  background: var(--primary-dark);
+  padding: 40px 24px;
+}
+
+.stats-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.stat { color: var(--white); }
+
+.stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.6);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── SERVICES ─────────────────────────── */
+.services {
+  padding: var(--section-space) 24px;
+  background: var(--off-white);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 56px;
+}
+
+.section-header .eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--primary-dark);
+}
+
+.services-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 32px 28px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  border: 1px solid var(--gray-200);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.service-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: color-mix(in srgb, var(--accent) 10%, white);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-icon svg {
+  width: 24px;
+  height: 24px;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  letter-spacing: -0.01em;
+}
+
+/* ── ABOUT / DIFFERENTIATOR ───────────── */
+.about-section {
+  padding: var(--section-space) 24px;
+  background: var(--white);
+}
+
+.about-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-photo {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(10,25,47, 0.15), transparent);
+}
+
+.about-text .eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.about-text h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: var(--gray-700);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.about-features {
+  list-style: none;
+  margin-top: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+.about-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  color: var(--primary-dark);
+  font-size: 0.95rem;
+}
+
+.about-features li svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+/* ── REVIEWS ──────────────────────────── */
+.reviews {
+  padding: var(--section-space) 24px;
+  background: var(--primary);
+  color: var(--white);
+}
+
+.reviews .section-header .eyebrow { color: rgba(255,255,255,0.5); }
+.reviews .section-header h2 { color: var(--white); }
+
+.reviews-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.review-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 32px;
+  transition: transform 0.2s;
+}
+
+.review-card:hover { transform: translateY(-3px); }
+
+.review-stars {
+  color: var(--accent);
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.review-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+.review-author {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.5);
+}
+
+/* ── SERVICE AREA ─────────────────────── */
+.area {
+  padding: var(--section-space) 24px;
+  background: var(--off-white);
+  text-align: center;
+}
+
+.area-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.area h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--primary-dark);
+  margin-bottom: 16px;
+}
+
+.area p {
+  color: var(--gray-700);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.area-town {
+  display: inline-block;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 8px 18px;
+  margin: 4px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--primary-dark);
+}
+
+/* ── QUOTE FORM ───────────────────────── */
+.quote {
+  padding: var(--section-space) 24px;
+  background: var(--white);
+}
+
+.quote-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.quote h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--primary-dark);
+  margin-bottom: 12px;
+}
+
+.quote p {
+  color: var(--gray-700);
+  margin-bottom: 32px;
+  font-size: 1.05rem;
+}
+
+.quote-form {
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.quote-form label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 6px;
+}
+
+.quote-form input,
+.quote-form textarea,
+.quote-form select {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: 2px solid var(--gray-200);
+  border-radius: 8px;
+  background: var(--off-white);
+  color: var(--gray-900);
+  transition: border-color 0.2s;
+}
+
+.quote-form input:focus,
+.quote-form textarea:focus,
+.quote-form select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.quote-form textarea { resize: vertical; min-height: 100px; }
+
+.btn-submit {
+  width: 100%;
+  padding: 16px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  background: var(--primary-dark);
+}
+
+/* ── FOOTER ───────────────────────────── */
+.footer {
+  background: var(--primary-dark);
+  color: rgba(255,255,255,0.5);
+  padding: 48px 24px 24px;
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer-about { font-size: 0.9rem; line-height: 1.7; }
+
+.footer h4 {
+  color: var(--white);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.footer ul {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.footer ul a {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.footer ul a:hover { color: var(--accent); }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-badges {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.7);
+}
+
+.badge svg { width: 12px; height: 12px; stroke: var(--accent); fill: none; stroke-width: 2; }
+
+/* ── STICKY MOBILE CTA ────────────────── */
+.mobile-cta {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: var(--primary-dark);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 12px 16px;
+  gap: 8px;
+}
+
+.mobile-cta a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.mobile-cta a svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+.mobile-cta-call {
+  background: var(--accent);
+  color: var(--primary-dark);
+}
+
+.mobile-cta-quote {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ── SCROLL REVEAL ────────────────────── */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+[data-reveal].revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── RESPONSIVE ───────────────────────── */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .mobile-cta { display: flex; }
+
+  .hero-content { padding: 100px 20px 60px; }
+
+  .stats-inner {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-photo { order: -1; }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero-sub { font-size: 0.95rem; }
+  .btn { padding: 12px 20px; font-size: 0.9rem; }
+  .stats-inner { grid-template-columns: repeat(2, 1fr); padding: 0; }
+  .stat-num { font-size: 1.8rem; }
+  body { font-size: 15px; }
+}
+
+/* ── PRINT ────────────────────────────── */
+@media print {
+  .nav, .mobile-cta, .hero-bg, .hero-overlay { display: none; }
+  .hero { min-height: auto; padding: 24px; }
+  .hero-content { padding: 0; }
+  body { color: #000; }
+}
+
+/* ── NO-JS FALLBACK ───────────────────── */
+.no-js [data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+</style>
+</head>
+<body class="no-js">
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+  <symbol id="icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="icon-thermometer" viewBox="0 0 24 24"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></symbol>
+  <symbol id="icon-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="icon-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="icon-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+</svg>
+
+<!-- NAVIGATION -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" style="width:48px;height:48px">
+        <rect width="60" height="60" rx="8" fill="#64FFDA"/>
+        <text x="30" y="38" text-anchor="middle" font-family="Fraunces,serif" font-size="22" font-weight="700" fill="#0A192F">GL</text>
+    </svg>
+      <span>Great Lakes Roofers</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#quote">Get Quote</a></li>
+      <li>
+        <a href="tel:8634151402" class="nav-phone">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          (863) 415-1402
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" role="img" aria-label="Roofing professionals at work"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24"><use href="#icon-shield"/></svg>
+      Licensed & Insured
+    </div>
+    <h1>Professional <span>Roofing for Regina & Beyond</span></h1>
+    <p class="hero-sub">Professional roofing services for Regina and the Southern Saskatchewan region. Over 7 years of trusted work — licensed, insured, and guaranteed.</p>
+    <div class="hero-ctas">
+      <a href="#quote" class="btn btn-primary">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="13" x2="8" y2="13" stroke-linecap="round"/><line x1="16" y1="17" x2="8" y2="17" stroke-linecap="round"/></svg>
+        Get a Free Quote
+      </a>
+      <a href="tel:8634151402" class="btn btn-outline">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Call (863) 415-1402
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat">
+      <div class="stat-num">7+</div>
+      <div class="stat-label">Years in Business</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">1,057+</div>
+      <div class="stat-label">Jobs Completed</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Licensed & Insured</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">5-Star</div>
+      <div class="stat-label">Average Rating</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header">
+    <div class="eyebrow">What We Do</div>
+    <h2>Roofing Services Built for Regina</h2>
+  </div>
+  <div class="services-grid">
+    
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-cloud"/></svg>
+            </div>
+            <h3>Roof Inspection</h3>
+        </div>
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-thermometer"/></svg>
+            </div>
+            <h3>Flat Roof Repair</h3>
+        </div>
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-wrench"/></svg>
+            </div>
+            <h3>Eavestrough Installation</h3>
+        </div>
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-layers"/></svg>
+            </div>
+            <h3>Storm Damage Repair</h3>
+        </div>
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-star"/></svg>
+            </div>
+            <h3>Flashing Repair</h3>
+        </div>
+        <div class="service-card" data-reveal>
+            <div class="service-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-cpu"/></svg>
+            </div>
+            <h3>Shingle Replacement</h3>
+        </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-photo">
+      <img src="img-2.jpg" alt="Roofing work by Great Lakes Roofers" loading="lazy" width="800" height="600">
+    </div>
+    <div class="about-text">
+      <div class="eyebrow">Why Great Lakes Roofers</div>
+      <h2>Roofing Work That Speaks for Itself</h2>
+      <p>For over 7 years, Great Lakes Roofers has been the team Regina homeowners trust for roofing that's done right the first time. We're not the cheapest quote on the list — we're the one you don't have to call twice.</p>
+      <p>Every job comes with our written guarantee, full licensing, and insurance that protects your property from start to finish.</p>
+      <ul class="about-features">
+        <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-linecap="round" stroke-linejoin="round"/></svg> Fully licensed & insured in SK</li>
+        <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-linecap="round" stroke-linejoin="round"/></svg> Written guarantee on all work</li>
+        <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-linecap="round" stroke-linejoin="round"/></svg> Same-day emergency service</li>
+        <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-linecap="round" stroke-linejoin="round"/></svg> Transparent, upfront pricing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section-header">
+    <div class="eyebrow">Customer Reviews</div>
+    <h2>Regina Trusts Great Lakes Roofers</h2>
+  </div>
+  <div class="reviews-grid">
+    
+        <div class="review-card" data-reveal>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Storm tore off half our shingles. They were on-site next morning, tarped everything, and had a full replacement done by end of week. Impressive."</p>
+            <p class="review-author">— Karen W., Regina</p>
+        </div>
+        <div class="review-card" data-reveal>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Three neighbours used them after seeing our new roof. Clean crew, great communication, and the warranty gives us real peace of mind."</p>
+            <p class="review-author">— Tom H., Regina</p>
+        </div>
+        <div class="review-card" data-reveal>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The inspection report was thorough with photos of every issue. No surprises on the quote. The work speaks for itself — no leaks after two heavy rain seasons."</p>
+            <p class="review-author">— Fatima S., Regina</p>
+        </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="area" id="area">
+  <div class="area-inner">
+    <h2>Serving Southern Saskatchewan & Beyond</h2>
+    <p>Great Lakes Roofers provides roofing services across a wide area. If you're in or near any of these communities, we're your team.</p>
+    <div style="margin-top:24px">
+      <span class="area-town">Regina</span><span class="area-town">Red Deer</span><span class="area-town">Victoria</span><span class="area-town">Kingston</span><span class="area-town">Sydney</span><span class="area-town">Guelph</span>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section class="quote" id="quote">
+  <div class="quote-inner">
+    <h2>Get Your Free Quote</h2>
+    <p>Tell us what you need and we'll get back to you within 24 hours — usually much sooner.</p>
+    <form class="quote-form" action="mailto:info@greatlakesroofers.ca" method="post" enctype="text/plain">
+      <div class="form-row">
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div>
+          <label for="phone-input">Phone</label>
+          <input type="tel" id="phone-input" name="phone" placeholder="Your phone number" required>
+        </div>
+      </div>
+      <div>
+        <label for="email-input">Email</label>
+        <input type="email" id="email-input" name="email" placeholder="you@example.com" required>
+      </div>
+      <div>
+        <label for="service">Service Needed</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service...</option>
+          <option value="Roof Inspection">Roof Inspection</option>  <option value="Flat Roof Repair">Flat Roof Repair</option>  <option value="Eavestrough Installation">Eavestrough Installation</option>  <option value="Storm Damage Repair">Storm Damage Repair</option>  <option value="Flashing Repair">Flashing Repair</option>  <option value="Shingle Replacement">Shingle Replacement</option>
+          <option value="Other">Other / Not sure</option>
+        </select>
+      </div>
+      <div>
+        <label for="message">Tell Us About Your Project</label>
+        <textarea id="message" name="message" placeholder="Describe the work you need done..." required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Send Quote Request</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" style="width:48px;height:48px">
+        <rect width="60" height="60" rx="8" fill="#64FFDA"/>
+        <text x="30" y="38" text-anchor="middle" font-family="Fraunces,serif" font-size="22" font-weight="700" fill="#0A192F">GL</text>
+    </svg>
+        <span>Great Lakes Roofers</span>
+      </div>
+      <p class="footer-about">Professional roofing services for Regina, Southern Saskatchewan and surrounding areas. Licensed, insured, and committed to quality since 2018.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#area">Service Area</a></li>
+        <li><a href="#quote">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:8634151402">(863) 415-1402</a></li>
+        <li><a href="mailto:info@greatlakesroofers.ca">info@greatlakesroofers.ca</a></li>
+        <li>5798 Commerce Blvd, Regina, SK L4R 0Q0</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Great Lakes Roofers. All rights reserved.</span>
+    <div class="footer-badges">
+      <span class="badge"><svg viewBox="0 0 24 24"><use href="#icon-shield"/></svg> Licensed</span>
+      <span class="badge"><svg viewBox="0 0 24 24"><use href="#icon-shield"/></svg> Insured</span>
+      <span class="badge"><svg viewBox="0 0 24 24"><use href="#icon-check-circle"/></svg> Guaranteed</span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="mobile-cta" aria-label="Quick contact">
+  <a href="tel:8634151402" class="mobile-cta-call">
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Call Now
+  </a>
+  <a href="#quote" class="mobile-cta-quote">
+    <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Free Quote
+  </a>
+</div>
+
+<script>
+// Remove no-js class
+document.body.classList.remove('no-js');
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('[data-reveal]');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('revealed');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+revealEls.forEach(el => revealObserver.observe(el));
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// Form handling
+document.querySelector('.quote-form')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const btn = this.querySelector('.btn-submit');
+  const originalText = btn.textContent;
+  btn.textContent = 'Quote Request Sent!';
+  btn.style.background = '#059669';
+  setTimeout(() => {
+    btn.textContent = originalText;
+    btn.style.background = '';
+    this.reset();
+  }, 3000);
+});
+</script>
+</body>
+</html>

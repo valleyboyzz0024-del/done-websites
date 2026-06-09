@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Climatisation Agl Inc. | Réfrigération Commerciale & Climatisation — Saint-Jérôme, QC</title>
+<meta name="description" content="Services de réfrigération commerciale et climatisation pour entreprises dans les Laurentides. Saint-Jérôme, Mirabel, Sainte-Thérèse, Blainville, Laval. 438-338-3592.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        heading: ['"Space Grotesk"', 'sans-serif'],
+        body: ['"Inter"', 'sans-serif'],
+      },
+      colors: {
+        agl: {
+          50: '#eef8ff',
+          100: '#d9efff',
+          200: '#bce3ff',
+          300: '#8ed3ff',
+          400: '#59b9ff',
+          500: '#3398ff',
+          600: '#1a78f5',
+          700: '#1362e1',
+          800: '#164fb6',
+          900: '#18448f',
+          950: '#142b57',
+        },
+        ice: {
+          50: '#f0fdfa',
+          100: '#ccfbf1',
+          200: '#99f6e4',
+          300: '#5eead4',
+          400: '#2dd4bf',
+          500: '#14b8a6',
+          600: '#0d9488',
+          700: '#0f766e',
+          800: '#115e59',
+          900: '#134e4a',
+        }
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+
+  .clamp-hero {
+    font-size: clamp(2.25rem, 5vw + 1rem, 4.5rem);
+    line-height: 1.05;
+    font-weight: 700;
+  }
+  .clamp-sub {
+    font-size: clamp(1rem, 2vw + 0.25rem, 1.5rem);
+    line-height: 1.5;
+  }
+  .clamp-h2 {
+    font-size: clamp(1.75rem, 3vw + 0.5rem, 3rem);
+    line-height: 1.1;
+    font-weight: 700;
+  }
+  .clamp-h3 {
+    font-size: clamp(1.25rem, 2vw + 0.25rem, 1.75rem);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  .clamp-body {
+    font-size: clamp(0.95rem, 1vw + 0.35rem, 1.125rem);
+    line-height: 1.7;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .sticky-call {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+  .sticky-call.show { transform: translateY(0); }
+
+  .hero-bg {
+    background:
+      linear-gradient(135deg, rgba(20,43,87,0.88) 0%, rgba(26,120,245,0.82) 50%, rgba(13,148,136,0.85) 100%),
+      url('img-1.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .monogram-bg {
+    background: linear-gradient(135deg, #1a78f5, #14b8a6);
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+  .float { animation: float 4s ease-in-out infinite; }
+
+  .form-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(26, 120, 245, 0.3);
+  }
+
+  .star-rating { letter-spacing: 2px; }
+</style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+<!-- ===== STICKY CALL BAR ===== -->
+<div class="sticky-call" id="stickyBar">
+  <div class="bg-agl-900 text-white px-4 py-3 flex items-center justify-between shadow-lg">
+    <a href="tel:4383383592" class="flex items-center gap-3">
+      <span class="inline-flex items-center justify-center w-10 h-10 bg-ice-500 rounded-full">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      </span>
+      <div class="text-left">
+        <p class="font-semibold text-sm leading-tight">438-338-3592</p>
+        <p class="text-xs text-agl-200">Appelez maintenant</p>
+      </div>
+    </a>
+    <a href="#quote" class="bg-ice-500 hover:bg-ice-600 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors">Devis gratuit</a>
+  </div>
+</div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="fixed top-0 left-0 right-0 z-40 bg-agl-950/90 backdrop-blur-md border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <div class="flex items-center gap-3">
+        <div class="monogram-bg w-10 h-10 rounded-lg flex items-center justify-center shadow-lg">
+          <span class="text-white font-heading font-bold text-lg tracking-tight">CA</span>
+        </div>
+        <div>
+          <span class="font-heading font-semibold text-white text-sm sm:text-base leading-tight block">Climatisation Agl</span>
+          <span class="text-agl-300 text-xs hidden sm:block">Réfrigération Commerciale</span>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-sm text-gray-300 hover:text-white transition-colors">Services</a>
+        <a href="#about" class="text-sm text-gray-300 hover:text-white transition-colors">À propos</a>
+        <a href="#areas" class="text-sm text-gray-300 hover:text-white transition-colors">Zones</a>
+        <a href="#reviews" class="text-sm text-gray-300 hover:text-white transition-colors">Avis</a>
+        <a href="tel:4383383592" class="text-sm font-semibold text-white bg-agl-600 hover:bg-agl-700 px-4 py-2 rounded-lg transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          438-338-3592
+        </a>
+      </div>
+      <a href="tel:4383383592" class="md:hidden text-white">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== 01 HERO ===== -->
+<section class="hero-bg relative min-h-screen flex items-center overflow-hidden pt-16">
+  <div class="absolute inset-0 pointer-events-none">
+    <svg class="absolute top-20 left-10 w-64 h-64 text-white/5 float" viewBox="0 0 200 200" fill="currentColor"><circle cx="100" cy="100" r="80"/></svg>
+    <svg class="absolute bottom-20 right-10 w-48 h-48 text-white/5 float" style="animation-delay: 1s" viewBox="0 0 200 200" fill="currentColor"><rect x="30" y="30" width="140" height="140" rx="20"/></svg>
+    <!-- Frost pattern SVG -->
+    <svg class="absolute top-1/4 right-1/4 w-96 h-96 text-white/[0.03]" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1">
+      <line x1="200" y1="0" x2="200" y2="400"/>
+      <line x1="0" y1="200" x2="400" y2="200"/>
+      <line x1="50" y1="50" x2="350" y2="350"/>
+      <line x1="350" y1="50" x2="50" y2="350"/>
+      <circle cx="200" cy="200" r="100" stroke-width="0.5"/>
+      <circle cx="200" cy="200" r="150" stroke-width="0.5"/>
+    </svg>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-0">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 mb-6 border border-white/20">
+          <svg class="w-4 h-4 text-ice-400" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V5h2v4z"/></svg>
+          <span class="text-sm text-agl-100">Services commerciaux — Laurentides</span>
+        </div>
+        <h1 class="clamp-hero font-heading text-white mb-6">
+          Réfrigération Commerciale <span class="text-ice-400">&</span> Climatisation
+        </h1>
+        <p class="clamp-sub text-agl-200 mb-8 max-w-xl mx-auto lg:mx-0">
+          Solutions de réfrigération et de climatisation pour commerces, restaurants et industries dans les Laurentides et la région de Laval.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8">
+          <a href="tel:4383383592" class="inline-flex items-center justify-center gap-2 bg-ice-500 hover:bg-ice-600 text-white font-semibold px-8 py-4 rounded-xl transition-all hover:scale-105 shadow-lg shadow-ice-500/25">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            438-338-3592
+          </a>
+          <a href="#quote" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-xl transition-all border border-white/20 backdrop-blur-sm">
+            Demander un devis
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-6 justify-center lg:justify-start text-sm text-agl-200">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-ice-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span>4.8 étoiles — 33+ avis</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-ice-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>Licencié &amp; assuré</span>
+          </div>
+        </div>
+      </div>
+      <!-- Hero Illustration -->
+      <div class="hidden lg:flex justify-center">
+        <svg class="w-full max-w-lg float" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Commercial freezer unit -->
+          <rect x="80" y="80" width="200" height="260" rx="12" fill="#e0f2fe" stroke="#1a78f5" stroke-width="2"/>
+          <rect x="90" y="90" width="180" height="120" rx="8" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.5"/>
+          <rect x="90" y="225" width="180" height="105" rx="8" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.5"/>
+          <!-- Frost lines -->
+          <path d="M120 130h40M130 145h60M120 160h50M130 175h40M120 190h55" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M120 260h50M130 275h40M120 290h60" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Handle -->
+          <rect x="260" y="140" width="8" height="50" rx="4" fill="#1a78f5"/>
+          <rect x="260" y="270" width="8" height="40" rx="4" fill="#1a78f5"/>
+          <!-- AC unit -->
+          <rect x="320" y="100" width="140" height="80" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+          <rect x="330" y="110" width="120" height="40" rx="6" fill="#ccfbf1" stroke="#5eead4" stroke-width="1"/>
+          <!-- Vent lines -->
+          <line x1="345" y1="130" x2="435" y2="130" stroke="#14b8a6" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="345" y1="138" x2="435" y2="138" stroke="#14b8a6" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Snowflake -->
+          <circle cx="390" cy="60" r="20" fill="#bae6fd" opacity="0.5"/>
+          <path d="M390 40v40M370 55l20-10-20-10M410 55l-20-10 20-10M380 45l10 10-10 10M400 45l-10 10 10 10" stroke="#1a78f5" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Temperature gauge -->
+          <circle cx="400" cy="240" r="35" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+          <path d="M400 215v25" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
+          <path d="M400 240l12 15" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="400" y="258" text-anchor="middle" fill="#0d9488" font-size="8" font-family="Inter">°C</text>
+          <!-- Drip pan -->
+          <ellipse cx="200" cy="350" rx="120" ry="8" fill="#1a78f5" opacity="0.1"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 SERVICES ===== -->
+<section id="services" class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-ice-600 font-semibold text-sm uppercase tracking-wider mb-3">Nos Services</span>
+      <h2 class="clamp-h2 font-heading text-agl-950 mb-4">Solutions Complètes pour Votre Commerce</h2>
+      <p class="clamp-body text-gray-600 max-w-2xl mx-auto">De l'installation à la maintenance, nous assurons le bon fonctionnement de vos systèmes de réfrigération et de climatisation.</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Service 1 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
+        <div class="w-14 h-14 rounded-xl bg-agl-50 flex items-center justify-center mb-5 group-hover:bg-agl-500 transition-colors">
+          <svg class="w-7 h-7 text-agl-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <h3 class="font-heading font-semibold text-agl-950 text-lg mb-3">Réfrigération Commerciale</h3>
+        <p class="clamp-body text-gray-600">Installation et maintenance de systèmes frigorifiques pour entrepôts, entrepôts et chambres froides commerciales.</p>
+      </div>
+      <!-- Service 2 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
+        <div class="w-14 h-14 rounded-xl bg-ice-50 flex items-center justify-center mb-5 group-hover:bg-ice-500 transition-colors">
+          <svg class="w-7 h-7 text-ice-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </div>
+        <h3 class="font-heading font-semibold text-agl-950 text-lg mb-3">Climatisation Commerciale</h3>
+        <p class="clamp-body text-gray-600">Systèmes de climatisation sur mesure pour bureaux, commerces et espaces de travail. Confort optimal garanti.</p>
+      </div>
+      <!-- Service 3 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
+        <div class="w-14 h-14 rounded-xl bg-orange-50 flex items-center justify-center mb-5 group-hover:bg-orange-500 transition-colors">
+          <svg class="w-7 h-7 text-orange-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+        </div>
+        <h3 class="font-heading font-semibold text-agl-950 text-lg mb-3">Restaurants & Hôtellerie</h3>
+        <p class="clamp-body text-gray-600">Solutions spécialisées pour la restauration : vitrines réfrigérées, climatisation de salle et cuisine professionnelle.</p>
+      </div>
+      <!-- Service 4 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
+        <div class="w-14 h-14 rounded-xl bg-purple-50 flex items-center justify-center mb-5 group-hover:bg-purple-500 transition-colors">
+          <svg class="w-7 h-7 text-purple-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <h3 class="font-heading font-semibold text-agl-950 text-lg mb-3">Commerce de Détail</h3>
+        <p class="clamp-body text-gray-600">Vitrines réfrigérées, systèmes HVAC pour épiceries, boulangeries et commerces de détail. Maintenance préventive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 ABOUT / TRUST ===== -->
+<section id="about" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Stats -->
+      <div class="reveal">
+        <span class="inline-block text-ice-600 font-semibold text-sm uppercase tracking-wider mb-3">À Propos</span>
+        <h2 class="clamp-h2 font-heading text-agl-950 mb-6">L'Expertise Locale au Service de Votre Entreprise</h2>
+        <p class="clamp-body text-gray-600 mb-10">
+          Depuis plus de 15 ans, Climatisation Agl Inc. fournit des solutions fiables de réfrigération et de climatisation aux entreprises des Laurentides. Notre équipe certifiée connaît les besoins spécifiques de votre secteur.
+        </p>
+        <div class="grid grid-cols-2 gap-8 mb-10">
+          <div>
+            <p class="font-heading font-bold text-agl-700 text-4xl lg:text-5xl">15+</p>
+            <p class="text-gray-600 text-sm mt-1 font-medium">Années d'expérience</p>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-ice-600 text-4xl lg:text-5xl">2 500+</p>
+            <p class="text-gray-600 text-sm mt-1 font-medium">Installations complétées</p>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-agl-700 text-4xl lg:text-5xl">4.8</p>
+            <p class="text-gray-600 text-sm mt-1 font-medium">Étoiles Google</p>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-ice-600 text-4xl lg:text-5xl">24h</p>
+            <p class="text-gray-600 text-sm mt-1 font-medium">Service d'urgence</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-4">
+          <div class="flex items-center gap-2 bg-agl-50 rounded-lg px-4 py-2 border border-agl-100">
+            <svg class="w-5 h-5 text-agl-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span class="text-sm font-medium text-agl-800">Licencié</span>
+          </div>
+          <div class="flex items-center gap-2 bg-ice-50 rounded-lg px-4 py-2 border border-ice-100">
+            <svg class="w-5 h-5 text-ice-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span class="text-sm font-medium text-ice-800">Assuré</span>
+          </div>
+          <div class="flex items-center gap-2 bg-gray-50 rounded-lg px-4 py-2 border border-gray-200">
+            <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span class="text-sm font-medium text-gray-800">Urgence 24/7</span>
+          </div>
+        </div>
+      </div>
+      <!-- Image / Illustration -->
+      <div class="reveal relative">
+        <div class="bg-gradient-to-br from-agl-50 to-ice-50 rounded-3xl p-8 lg:p-12 border border-agl-100">
+          <svg class="w-full max-w-md mx-auto" viewBox="0 0 400 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Building -->
+            <rect x="80" y="60" width="240" height="250" rx="8" fill="#e0f2fe" stroke="#1a78f5" stroke-width="2"/>
+            <rect x="100" y="80" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <rect x="175" y="80" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <rect x="250" y="80" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <rect x="100" y="140" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <rect x="175" y="140" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <rect x="250" y="140" width="50" height="40" rx="4" fill="#bae6fd"/>
+            <!-- Door -->
+            <rect x="170" y="220" width="60" height="80" rx="6" fill="#1a78f5" stroke="#1362e1" stroke-width="1.5"/>
+            <circle cx="218" cy="260" r="4" fill="#bae6fd"/>
+            <!-- AC unit on roof -->
+            <rect x="140" y="30" width="80" height="35" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+            <rect x="150" y="36" width="60" height="12" rx="3" fill="#ccfbf1"/>
+            <line x1="160" y1="42" x2="200" y2="42" stroke="#14b8a6" stroke-width="1.5" stroke-linecap="round"/>
+            <!-- Snowflake -->
+            <path d="M320 50v30M305 60l15-10-15-10M335 60l-15-10 15-10M310 52l10 8-10 8M330 52l-10 8 10 8" stroke="#1a78f5" stroke-width="2" stroke-linecap="round"/>
+            <!-- Sign -->
+            <rect x="120" y="200" width="160" height="14" rx="3" fill="#1a78f5"/>
+            <text x="200" y="211" text-anchor="middle" fill="white" font-size="8" font-weight="bold" font-family="Inter">CLIMATISATION AGL</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 SERVICE AREAS ===== -->
+<section id="areas" class="py-20 lg:py-28 bg-agl-950 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-ice-400 font-semibold text-sm uppercase tracking-wider mb-3">Zones de Service</span>
+      <h2 class="clamp-h2 font-heading text-white mb-4">Nous Servons les Laurentides et Au-delà</h2>
+      <p class="clamp-body text-agl-300 max-w-2xl mx-auto">Notre équipe intervient rapidement dans toute la région des Laurentides et la rive nord de Montréal.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 reveal">
+      <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 transition-all">
+        <svg class="w-8 h-8 text-ice-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <h3 class="font-heading font-semibold text-base">Saint-Jérôme</h3>
+        <p class="text-agl-400 text-xs mt-1">Siège social</p>
+      </div>
+      <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 transition-all">
+        <svg class="w-8 h-8 text-ice-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <h3 class="font-heading font-semibold text-base">Mirabel</h3>
+        <p class="text-agl-400 text-xs mt-1">Aéroport YUL</p>
+      </div>
+      <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 transition-all">
+        <svg class="w-8 h-8 text-ice-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <h3 class="font-heading font-semibold text-base">Sainte-Thérèse</h3>
+        <p class="text-agl-400 text-xs mt-1">Rive nord</p>
+      </div>
+      <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 transition-all">
+        <svg class="w-8 h-8 text-ice-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <h3 class="font-heading font-semibold text-base">Blainville</h3>
+        <p class="text-agl-400 text-xs mt-1">Nord de Laval</p>
+      </div>
+      <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 transition-all">
+        <svg class="w-8 h-8 text-ice-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <h3 class="font-heading font-semibold text-base">Laval</h3>
+        <p class="text-agl-400 text-xs mt-1">Rive nord</p>
+      </div>
+    </div>
+    <div class="mt-12 text-center reveal">
+      <div class="inline-flex items-center gap-3 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl px-6 py-4">
+        <svg class="w-5 h-5 text-ice-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <span class="text-agl-200 text-sm">Et tous les secteurs environnants dans les Laurentides</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 REVIEWS ===== -->
+<section id="reviews" class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block text-ice-600 font-semibold text-sm uppercase tracking-wider mb-3">Avis Clients</span>
+      <h2 class="clamp-h2 font-heading text-agl-950 mb-4">Ce que Disent Nos Clients</h2>
+      <div class="flex items-center justify-center gap-2 mt-4">
+        <div class="star-rating text-amber-400 text-xl">★★★★★</div>
+        <span class="font-semibold text-agl-900">4.8/5</span>
+        <span class="text-gray-500 text-sm">— 33+ avis Google</span>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Review 1 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+        <p class="clamp-body text-gray-700 mb-6">"Service exceptionnel pour notre installation frigorifique. L'équipe est arrivée à l'heure, le travail était impeccable. Nos produits sont bien conservés maintenant. Je recommande vivement!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-agl-100 flex items-center justify-center">
+            <span class="font-heading font-bold text-agl-700 text-sm">ML</span>
+          </div>
+          <div>
+            <p class="font-semibold text-sm text-agl-900">Marc Lefebvre</p>
+            <p class="text-gray-500 text-xs">Restaurateur, Saint-Jérôme</p>
+          </div>
+        </div>
+      </div>
+      <!-- Review 2 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+        <p class="clamp-body text-gray-700 mb-6">"Notre climatisation a cédé en plein été. Climatisation Agl est venu le jour même. Réparation rapide et prix honnête. Maintenant on les appelle pour l'entretien annuel."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-ice-100 flex items-center justify-center">
+            <span class="font-heading font-bold text-ice-700 text-sm">ST</span>
+          </div>
+          <div>
+            <p class="font-semibold text-sm text-agl-900">Sylvie Tremblay</p>
+            <p class="text-gray-500 text-xs">Gérante d'épicerie, Mirabel</p>
+          </div>
+        </div>
+      </div>
+      <!-- Review 3 -->
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+        <p class="clamp-body text-gray-700 mb-6">"Professionnalisme et réactivité. Ils ont installé tout le système de réfrigération pour notre nouveau commerce. Travail de qualité, je suis très satisfait du résultat."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center">
+            <span class="font-heading font-bold text-orange-700 text-sm">JD</span>
+          </div>
+          <div>
+            <p class="font-semibold text-sm text-agl-900">Jean-Pierre Dubé</p>
+            <p class="text-gray-500 text-xs">Propriétaire, Laval</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 QUOTE FORM ===== -->
+<section id="quote" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+      <div class="reveal">
+        <span class="inline-block text-ice-600 font-semibold text-sm uppercase tracking-wider mb-3">Devis Gratuit</span>
+        <h2 class="clamp-h2 font-heading text-agl-950 mb-6">Obtenez Votre Devis en 24h</h2>
+        <p class="clamp-body text-gray-600 mb-10">Décrivez votre projet et nous vous fournirons un devis détaillé sans engagement. Service rapide et prix compétitifs.</p>
+        <div class="space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-agl-50 flex items-center justify-center flex-shrink-0 border border-agl-100">
+              <svg class="w-6 h-6 text-agl-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-heading font-semibold text-agl-900 text-lg">Appelez-nous</h3>
+              <p class="text-gray-600 text-sm mt-1">Pour une estimation immédiate</p>
+              <a href="tel:4383383592" class="text-agl-600 font-semibold text-lg mt-2 inline-block hover:text-agl-700 transition-colors">438-338-3592</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-ice-50 flex items-center justify-center flex-shrink-0 border border-ice-100">
+              <svg class="w-6 h-6 text-ice-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-heading font-semibold text-agl-900 text-lg">Visitez-nous</h3>
+              <p class="text-gray-600 text-sm mt-1">Sur rendez-vous</p>
+              <p class="text-gray-700 text-sm mt-1">1153 Ch De la Riviere du Nord<br>Saint-Jérôme, QC J7Y 5H1</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center flex-shrink-0 border border-orange-100">
+              <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-heading font-semibold text-agl-900 text-lg">Urgence 24/7</h3>
+              <p class="text-gray-600 text-sm mt-1">Service d'urgence disponible</p>
+              <p class="text-gray-700 text-sm mt-1">Appuyez sur le bouton pour une intervention rapide</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="reveal bg-gray-50 rounded-3xl p-8 lg:p-10 border border-gray-200 shadow-sm">
+        <h3 class="font-heading font-semibold text-agl-950 text-xl mb-6">Demandez Votre Devis</h3>
+        <form id="quoteForm" class="space-y-5">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-700 mb-1.5">Nom complet</label>
+            <input type="text" id="name" name="name" required class="form-input w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-gray-900 text-sm focus:border-agl-500 transition-colors" placeholder="Votre nom">
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="phone" class="block text-sm font-medium text-gray-700 mb-1.5">Téléphone</label>
+              <input type="tel" id="phone" name="phone" required class="form-input w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-gray-900 text-sm focus:border-agl-500 transition-colors" placeholder="438-338-3592">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-1.5">Courriel</label>
+              <input type="email" id="email" name="email" class="form-input w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-gray-900 text-sm focus:border-agl-500 transition-colors" placeholder="votre@courriel.com">
+            </div>
+          </div>
+          <div>
+            <label for="service" class="block text-sm font-medium text-gray-700 mb-1.5">Type de service</label>
+            <select id="service" name="service" required class="form-input w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-gray-900 text-sm focus:border-agl-500 transition-colors">
+              <option value="">Sélectionnez un service</option>
+              <option value="refrigeration">Réfrigération commerciale</option>
+              <option value="climatisation">Climatisation</option>
+              <option value="restaurant">Restaurant / Hôtellerie</option>
+              <option value="retail">Commerce de détail</option>
+              <option value="maintenance">Entretien / Maintenance</option>
+              <option value="urgence">Urgence</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-700 mb-1.5">Décrivez votre besoin</label>
+            <textarea id="message" name="message" rows="4" required class="form-input w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-gray-900 text-sm focus:border-agl-500 transition-colors resize-none" placeholder="Décrivez votre projet ou votre problème..."></textarea>
+          </div>
+          <button type="submit" class="w-full bg-agl-600 hover:bg-agl-700 text-white font-semibold py-3.5 px-6 rounded-xl transition-all hover:scale-[1.02] shadow-lg shadow-agl-600/25 flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+            Envoyer la demande
+          </button>
+          <p class="text-center text-gray-500 text-xs">Réponse sous 24 heures. Sans engagement.</p>
+        </form>
+        <div id="formSuccess" class="hidden text-center py-12">
+          <div class="w-16 h-16 rounded-full bg-ice-100 flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-ice-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <h3 class="font-heading font-semibold text-agl-950 text-xl mb-2">Demande envoyée!</h3>
+          <p class="text-gray-600">Nous vous contacterons dans les plus brefs délais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-agl-950 text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="monogram-bg w-10 h-10 rounded-lg flex items-center justify-center">
+            <span class="text-white font-heading font-bold text-lg">CA</span>
+          </div>
+          <div>
+            <span class="font-heading font-semibold text-white text-base leading-tight block">Climatisation Agl</span>
+            <span class="text-agl-400 text-xs">Inc.</span>
+          </div>
+        </div>
+        <p class="text-agl-400 text-sm leading-relaxed">Solutions de réfrigération commerciale et de climatisation pour les entreprises des Laurentides depuis 2009.</p>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Services</h4>
+        <ul class="space-y-3">
+          <li><a href="#services" class="text-agl-400 text-sm hover:text-white transition-colors">Réfrigération Commerciale</a></li>
+          <li><a href="#services" class="text-agl-400 text-sm hover:text-white transition-colors">Climatisation</a></li>
+          <li><a href="#services" class="text-agl-400 text-sm hover:text-white transition-colors">Restaurants & Hôtellerie</a></li>
+          <li><a href="#services" class="text-agl-400 text-sm hover:text-white transition-colors">Commerce de Détail</a></li>
+          <li><a href="#quote" class="text-agl-400 text-sm hover:text-white transition-colors">Urgence 24/7</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Zones</h4>
+        <ul class="space-y-3">
+          <li><a href="#areas" class="text-agl-400 text-sm hover:text-white transition-colors">Saint-Jérôme</a></li>
+          <li><a href="#areas" class="text-agl-400 text-sm hover:text-white transition-colors">Mirabel</a></li>
+          <li><a href="#areas" class="text-agl-400 text-sm hover:text-white transition-colors">Sainte-Thérèse</a></li>
+          <li><a href="#areas" class="text-agl-400 text-sm hover:text-white transition-colors">Blainville</a></li>
+          <li><a href="#areas" class="text-agl-400 text-sm hover:text-white transition-colors">Laval</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Contact</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="tel:4383383592" class="flex items-center gap-2 text-agl-400 text-sm hover:text-white transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              438-338-3592
+            </a>
+          </li>
+          <li class="text-agl-400 text-sm">
+            <svg class="w-4 h-4 inline mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            1153 Ch De la Riviere du Nord<br>Saint-Jérôme, QC J7Y 5H1
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-agl-500 text-xs">&copy; 2026 Climatisation Agl Inc. Tous droits réservés.</p>
+      <div class="flex items-center gap-4">
+        <span class="text-agl-500 text-xs">Licencié & Assuré</span>
+        <span class="text-agl-600">|</span>
+        <span class="text-agl-500 text-xs">Service 24/7</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+
+// Sticky call bar
+const stickyBar = document.getElementById('stickyBar');
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y > 600 && y < document.body.scrollHeight - window.innerHeight - 200) {
+    stickyBar.classList.add('show');
+  } else {
+    stickyBar.classList.remove('show');
+  }
+  lastScroll = y;
+}, { passive: true });
+
+// Form handling
+document.getElementById('quoteForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  this.style.display = 'none';
+  document.getElementById('formSuccess').classList.remove('hidden');
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
